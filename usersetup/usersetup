@@ -174,7 +174,7 @@ getsysteminfo() {
   homedir="$(grep -e "^$user:.*$" $pwfile | cut -d : -f 6 )"
   shell="$(grep -e "^$user:.*$" $pwfile | cut -d : -f 7 )"
   group="$(groups "$user" | sed -e 's/^.* : \(.*\)$/\1/' | cut -d \  -f 1 )"
-  membership="$(groups "$user" | sed -e 's/^.* : \(.*\)$/\1/' | cut -d \  -f 2- )"
+  membership="$(groups "$user" | sed -e 's/^.* : \(.*\)$/\1/' | cut -s -d \  -f 2- )"
   expirydays="$(grep -e "^$user:.*$" $shadowfile | cut -d : -f 8 )"
   if [ "$expirydays" ]; then
     expiry="$(date -u --date "Jan 1, 1970 + $expirydays days" +%Y-%m-%d)" # usermod date format
