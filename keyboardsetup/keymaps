@@ -15,7 +15,6 @@ br-abnt|br||
 br-latin1-abnt2|br||
 br-latin1-us|br||
 by|by||
-by|by||
 cf|ca||
 croat|hr||
 cz-cp1250|cz||
@@ -61,14 +60,12 @@ jp106|jp||
 la-latin1|latam||
 lt.baltic|lt|std|
 lt.l4|lt|std|
-lt|lt|std|
 lt|lt||
 mk-cp1251|mk||
 mk-utf|mk||
 mk0|mk||
 mk|mk||
 nl2|nl||
-nl|nl||
 nl|nl||
 no-latin1|no||
 no|no||
@@ -105,7 +102,6 @@ sr-cy|rs|yz|
 sv-latin1|se||
 tr_f-latin5|tr|f|
 tr_q-latin5|tr|crh|
-tralt|tr||
 tralt|tr||
 trq|tr||
 ua-utf-ws|us,ua||grp:switch,grp:alt_shift_toggle,grp_led:scroll
