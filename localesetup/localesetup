@@ -29,6 +29,16 @@ is_utf8(){
 	LC_ALL="$1" locale -k charmap 2>/dev/null | grep -q UTF-8
 }
 
+# replace the lines of file $1 that start with pattern $2 with $3, or append
+# it if there are none
+set_line(){
+	if grep -q "$2" "$1" 2>/dev/null; then
+		sed -i "s/$2.*/$3/" "$1"
+	else
+		echo "$3" >> "$1"
+	fi
+}
+
 if [ $# -gt 1 ]; then
 	gettext -s "ERROR: Too many arguments"
 	usage
@@ -112,7 +122,7 @@ fi
 
 # set locale
 if [ "$locale" ]; then
-	sed -i "s/^ *\(export LANG=\).*$/\1$locale/" /etc/profile.d/lang.sh
+	set_line /etc/profile.d/lang.sh "^ *export LANG=" "export LANG=$locale"
 	/bin/bash /etc/profile.d/lang.sh
 	locale_noutf8=`echo $locale | sed "s/.utf8//"`
 	if [ -f /etc/kde/kdm/kdmrc ]; then
