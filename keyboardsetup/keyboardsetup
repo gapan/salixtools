@@ -112,7 +112,7 @@ checkoptions(){
 		fi
 		if [ $flag = "k" ]; then
 			setkeymap=1
-			if [ `grep "^$OPTARG|" $salixtoolsdir/keymaps` ]; then
+			if grep "^[^#].*|" $salixtoolsdir/keymaps | cut -d"|" -f1 | grep -qxF -- "$OPTARG"; then
 				key="$OPTARG"
 				keymap="$OPTARG.map"
 			else
