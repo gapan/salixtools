@@ -24,12 +24,6 @@ init(){
 
 	HWCLOCK_CONF=/etc/hardwareclock
 
-	hour="$(date +%H)"
-	min="$(date +%M)"
-	sec="$(date +%S)"
-	month="$(date +%m)"
-	day="$(date +%d)"
-	year="$(date +%Y)"
 	if [ -L /etc/localtime ]; then
 		zone=$(ls -l /etc/localtime | sed -n 's/^.*->.*zoneinfo\/\(.*\)$/\1/p')
 	else
@@ -169,7 +163,7 @@ timemenu(){
 	--cancel-label "`eval_gettext 'Cancel'`" \
 	--timebox \
 	"`eval_gettext 'Please set the time...'`" \
-	0 0 $hour $min $sec )
+	0 0 $(date "+%H %M %S") )
 
 	clock="$(echo $answer | cut -d " " -f1)"
 	hour="$(echo $clock | cut -d ":" -f1)"
@@ -177,7 +171,8 @@ timemenu(){
 	sec="$(echo $clock | cut -d ":" -f3)"
 
 	if [ "${hour}${min}${sec}" ]; then
-		date ${month}${day}${hour}${min}${year}.${sec}
+		# keep the current date
+		date -s "$(date +%Y-%m-%d) ${hour}:${min}:${sec}"
 		hwclock --systoh
 	fi
 }
@@ -190,7 +185,7 @@ datemenu(){
 	--cancel-label "`eval_gettext 'Cancel'`" \
 	--calendar \
 	"`eval_gettext 'Please set the date...'`" \
-	0 0 $day $month $year )
+	0 0 $(date "+%d %m %Y") )
 
 	date="$(echo $answer | cut -d " " -f1)"
 	day="$(echo $date | cut -d "/" -f1)"
@@ -198,7 +193,8 @@ datemenu(){
 	year="$(echo $date | cut -d "/" -f3)"
 
 	if [ "${day}${month}${year}" ]; then
-		date ${month}${day}${hour}${min}${year}.${sec}
+		# keep the current time
+		date -s "${year}-${month}-${day} $(date +%H:%M:%S)"
 		hwclock --systoh
 	fi
 }
