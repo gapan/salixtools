@@ -822,7 +822,7 @@ while [ "1" = "1" ] ; do
                 delgroups
                 if [ "$group" ]; then
                   if [ "$group" == "root" ]; then
-                    $dialog --title "`eval_gettext 'Warning'`" --msgbox --auto-placement "\n `eval_gettext 'You cannot delete the group'`\ $group...  \n" 0 0 &
+                    $dialog --title "`eval_gettext 'Warning'`" --msgbox "\n `eval_gettext 'You cannot delete the group'` $group...  \n" 0 0
                   else
 		    $dialog --title "`eval_gettext 'Confirm group deletion'`" \
 		    --yes-label "`eval_gettext 'Delete'`" \
