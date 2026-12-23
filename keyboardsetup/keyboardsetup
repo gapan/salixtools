@@ -356,7 +356,7 @@ applykeyboard(){
 	if [ $applynow -eq 1 ]; then
 		/usr/bin/loadkeys -u $keymap 1>&2 2>/dev/null
 		[[ $DISPLAY ]] && [ -x /usr/bin/setxkbmap ] && \
-		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "$xkboptions" 1>&2 2>/dev/null
+		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "" -option "$xkboptions" 1>&2 2>/dev/null
 	fi
 	sed -i "s/\(^[ \t]*\/usr\/bin\/loadkeys\)[[:space:]].*$/\1 -u $keymap/" /etc/rc.d/rc.keymap
 	# rc.keymap only runs at boot if it is executable
