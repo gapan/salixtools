@@ -256,6 +256,9 @@ timezonemenu(){
 	"`eval_gettext 'Please select your time zone...'`" \
 	0 50 20 `gettimezones` )
 
+	# Do nothing if the dialog was cancelled
+	[ -z "$answer" ] && return
+
 	zone="$(echo $answer | cut -d " " -f1)"
 	
 	(	
