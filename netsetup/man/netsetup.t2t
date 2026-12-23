@@ -18,31 +18,74 @@ netsetup - a script to do basic network configuration
 
 = DESCRIPTION =
 
-**netsetup** is a tool that helps setup basic network configuration. It
+**netsetup** is a tool that helps set up basic network configuration. It
 uses __dialog__ to present the user with a series of questions to
-answer. The program will then edit the rc.inet1.conf file.
+answer and then writes the network configuration files. It needs to be
+run as root.
 
-You will also need kernel support for your network card. The **netsetup**
-program can probe your system for a network card and enable it. Or you
-can edit ///etc/rc.d/rc.modules// and select your card.
+It asks for the hostname and the domain name of the machine, an optional
+VLAN ID and the type of network setup to use. Nothing is written until
+the settings are confirmed at the end.
 
-You can, of course, edit the network configuration files by hand. They
-are ///etc/rc.d/rc.inet1.conf// and ///etc/rc.d/rc.inet2//, which are
-discussed in greater detail below.
+**netsetup** only configures the first ethernet interface, //eth0//. For
+anything more, like additional interfaces, bonding or bridges, edit
+///etc/rc.d/rc.inet1.conf// by hand.
 
-**netsetup** is as a fork of the stock Slackware script **netconfig**.
-In fact the two are identical, except for the fact that **netsetup** is
-internationalized.
+Kernel support for the network card is also needed. **netsetup** does
+not detect network cards or load modules for them. This is normally done
+automatically at boot time, but if a module has to be loaded by hand, it
+can be added to ///etc/rc.d/rc.modules//.
+
+**netsetup** is a fork of the stock Slackware script **netconfig**. The
+main difference is that **netsetup** is internationalized.
 
 **netsetup** is part of the **salixtools** package.
 
 
-= DHCP SUPPORT =
+= NETWORK SETUP TYPES =
 
-**netsetup** will ask if you want to use DHCP for your network setup. Or
-you can edit //rc.inet1.conf// to run **/sbin/dhcpd** for you. Be sure
-that you have kernel support for your network card enabled
-(**netsetup** can do this for you).
+: **static IP**
+Use one or more static IPv4 and/or IPv6 addresses. Addresses are entered
+as a space delimited list, in the //address/netmask// format, with the
+netmask in CIDR style, for example //192.168.1.10/24//. If it is left
+out, 24 is used for IPv4 and 64 for IPv6. The gateways and a nameserver
+can also be set.
+
+: **DHCP**
+Get the network settings from a DHCP server, using DHCPv4, DHCPv6 or
+both. A DHCP hostname can be set, if the network provider requires one.
+
+: **NetworkManager**
+Let the NetworkManager daemon handle all wired and wireless network
+interfaces. This is only available if NetworkManager is installed.
+Selecting it makes ///etc/rc.d/rc.networkmanager// executable, so that
+it starts at boot. Selecting any other type makes it non-executable.
+
+: **SLAAC**
+Use Stateless Address Autoconfiguration. This is for IPv6 only.
+
+: **loopback**
+Only set up the loopback interface, for machines with no network card.
+:
+
+The VLAN ID, a number from 1 to 4094, is only used with the static IP,
+DHCP and SLAAC types.
+
+
+= FILES =
+
+**netsetup** replaces the following files. Any changes that were made to
+them by hand are lost.
+
+- ///etc/HOSTNAME//
+- ///etc/hosts//
+- ///etc/networks//
+- ///etc/resolv.conf//
+- ///etc/rc.d/rc.inet1.conf//
+
+
+If ///etc/NetworkManager/NetworkManager.conf// exists and sets a
+hostname, the hostname is updated there too.
 
 
 = rc.inet1 =
@@ -52,41 +95,41 @@ sets up your routing. Essentially, **rc.inet1** is the file that gives
 you a network in the first place, reading config options from its config
 file: //rc.inet1.conf//.
 
-This configuration file is pretty simple, it supports up to 3 different
-networking devices. For each device there's a section like the
-following:
+For each network interface there's a section like the following:
 
 ```
-# Config information for eth0:
-IPADDR[0]=""
-NETMASK[0]=""
+# IPv4 config options for eth0:
+IPADDRS[0]="192.168.1.10/24"
 USE_DHCP[0]=""
+# IPv6 config options for eth0:
+IP6ADDRS[0]=""
+USE_SLAAC[0]=""
+USE_DHCP6[0]=""
+# Generic options for eth0:
 DHCP_HOSTNAME[0]=""
 ```
 
-Your IP address (//IPADDR//) you can get from your network
-administrator.  The netmask is almost always going to be
-//255.255.255.0//, unless your machine is at the top of the subnet (in
-which case you probably don't need this page). //USE_DHCP// and
-//DHCP_HOSTNAME// are used if you lease an IP address from a DHCP
-server.
+//IPADDRS// and //IP6ADDRS// are space delimited lists of the static
+addresses of the interface. //USE_DHCP//, //USE_DHCP6// and //USE_SLAAC//
+are set to "yes" to get an address from a DHCP server or with SLAAC
+instead. //DHCP_HOSTNAME// is the hostname to send to the DHCP server.
+If a VLAN ID is used, there is also an //IFNAME// option with the full
+name of the interface, for example //eth0.10//.
 
-At the bottom of rc.inet1.conf you'll find:
+The default gateways and the debugging option are set separately:
 
 ```
-# Default gateway IP address:
-GATEWAY=""
+# IPv4 default gateway IP address:
+GATEWAY="192.168.1.1"
+# IPv6 default gateway IP address:
+GATEWAY6=""
 
-# Change this to "yes" for debugging output to stdout. Unfortunately,
-# /sbin/hotplug seems to disable stdout so you'll only see debugging
-# output
-# when rc.inet1 is called directly.
+# Change this to "yes" for debugging output to syslog (if available,
+# stdout if not).
 DEBUG_ETH_UP="no"
 ```
 
-//GATEWAY// is usually going to be the first machine on your subnet
-(though it may not be... ask your network admin.). //DEBUG_ETH_UP// can
-be used for debugging purposes.
+See **rc.inet1.conf**(5) for all the available options.
 
 
 = rc.inet2 =
@@ -101,6 +144,11 @@ get called from **rc.inet2**.
 Other daemons (httpd, mysql, samba, etc) get called by init scripts run
 from **rc.M**, so that's where you may want to look at, if you need to
 disable them (or see how it works ;-) ).
+
+
+= SEE ALSO =
+
+**rc.inet1**(8), **rc.inet1.conf**(5), **dhcpcd**(8)
 
 
 = AUTHORS =
