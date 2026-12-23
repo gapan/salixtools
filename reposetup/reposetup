@@ -23,6 +23,10 @@ init(){
 
 	# create temp dir
 	TEMPDIR="$(mktemp -d -p /tmp reposetup.XXXXXXXX)"
+
+	# remove the temp dir on any type of exit
+	trap cleanup EXIT
+
 	cd $TEMPDIR
 
 	# Path to the salixtools shared files
@@ -151,7 +155,6 @@ interactive(){
 	# Don't do anything if Cancel or the close button was pressed
 	retval=$?
 	if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
-		cleanup
 		exit 0
 	fi
 }
@@ -241,13 +244,11 @@ checkoptions(){
 		# if switch is unknown or if its argument is missing
 		if [ "$flag" = "?" ] || [ "$flag" = ":" ]; then
 			usage >&2
-			cleanup
 			exit 1
 		fi
 		# if asking for help
 		if [ "$flag" = "h" ]; then
 			usage
-			cleanup
 			exit 0
 		fi
 		if [ $flag = "m" ]; then
@@ -264,7 +265,6 @@ checkoptions(){
 				repo="`echo \"$OPTARG\" | sed 's|/*$||g'`"
 			else
 				usage
-				cleanup
 				exit 1
 			fi
 		fi
@@ -277,10 +277,8 @@ checkoptions(){
 		if [ $flag = "p" ]; then
 			if [[ -n $CURRENTREPO ]]; then
 				echo $CURRENTREPO
-				cleanup
 				exit 0
 			else
-				cleanup
 				exit 1
 			fi
 		fi
@@ -293,7 +291,6 @@ checkoptions(){
 	if [ $# -gt 0 ]; then
 		echo "`eval_gettext 'ERROR: Too many arguments'`" >&2
 		usage
-		cleanup
 		exit 1
 	fi
 }
@@ -393,6 +390,5 @@ configslaptsrc
 # Update package caches
 [ $UPDATE -eq 1 ] && updatecache
 
-# clean up
-cleanup
+exit 0
 
