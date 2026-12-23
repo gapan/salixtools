@@ -42,7 +42,8 @@ one and their status (on or off).
 
 : **servicename**
 The name of the service to //start//, //stop// or //restart//. You can
-get a list of available service names by running **service list**.
+get a list of available service names by running **service list**. System
+scripts that are not included in that list are not accepted.
 
 
 = AUTHORS =

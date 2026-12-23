@@ -22,7 +22,7 @@ wireless:Standard single network Wifi startup script:null
 snmpd:The Simple Network Management Protocol service:snmpd
 pop3d:The PostOfficeProtocol version 3 service:pop3d
 crond:Background/timed job scheduling system:crond
-messagebus:The DBUS system:dbus-daemon
+messagebus:The DBUS system:null
 numlock:Activate numlock on startup:null
 uwd:Udev Watchdog Daemon for removable devices:uwd
 qemu:The QEMU Accelerator module:null

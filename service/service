@@ -35,9 +35,26 @@ serviceinfo(){
 sed -n "s/^${1}:\(.*\):.*$/\1/p" $descdir/*.txt
 }
 
+# refuse to act on the scripts that are hidden from the list, like rc.S or rc.6
+check_blacklist(){
+if [ "$(blacklist $rcdir/rc.${servicename})" ]; then
+	echo -e "`eval_gettext 'No ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
+	exit 1
+fi
+}
+
 getdaemon(){
-  daemon=$(sed -n "s/^${actionname}:.*:\(.*\)$/\1/p" $descdir/*.txt)
+  daemon=$(sed -n "s/^${1}:.*:\(.*\)$/\1/p" $descdir/*.txt)
   /sbin/pidof -x $daemon
+}
+
+# wait for up to 10 seconds for the daemon of a service to exit
+waitdaemon(){
+  count=0
+  while [ "$(getdaemon $1)" ] && [ $count -lt 10 ]; do
+    sleep 1
+    count=$((count + 1))
+  done
 }
 
 start() {
@@ -56,7 +73,6 @@ stop() {
     echo -e "`eval_gettext '${BOLDYELLOW}Stopping${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
     /bin/sh $rcdir/rc.${servicename} stop 1>&2 2>/dev/null
     sleep 1
-    kill -9 $(getdaemon ${servicename}) 1>&2 2>/dev/null 
     chmod 644 $rcdir/rc.${servicename} 
   else
       echo -e "`eval_gettext 'No ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
@@ -67,13 +83,14 @@ restart() {
   chmod 755 $rcdir/rc.${servicename}
   if [ -r $rcdir/rc.${servicename} ]; then
     echo -e "`eval_gettext '${BOLDCYAN}Restarting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`" 
-    if grep -q "^[^#]*['\"]restart[\"'][[:space:]]*)[[:space:]]*$" $rcdir/rc.${servicename} ; then
+    # look for a case pattern that has restart as one of its alternatives
+    if grep -Eq "^[[:space:]]*\(?([^#()]*\|)?[[:space:]]*['\"]?restart['\"]?[[:space:]]*(\|[^#()]*)?\)" $rcdir/rc.${servicename} ; then
     	/bin/sh $rcdir/rc.${servicename} restart 1>&2 2>/dev/null &
     	sleep 2
     else
 		/bin/sh $rcdir/rc.${servicename} stop 1>&2 2>/dev/null 
 		sleep 2
-		kill -9 $(getdaemon ${servicename}) 1>&2 2>/dev/null 
+		waitdaemon ${servicename}
 		/bin/sh $rcdir/rc.${servicename} start 1>&2 2>/dev/null 
     fi
   else
@@ -98,14 +115,17 @@ list() {
 case "${actionname}" in
 'start')
   check_for_root
+  check_blacklist
   start ${servicename}
   ;;
 'stop')
   check_for_root
+  check_blacklist
   stop ${servicename}
   ;;
 'restart')
   check_for_root
+  check_blacklist
   restart ${servicename}
   ;;
 'list')
