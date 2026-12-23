@@ -28,7 +28,7 @@ are done to system configuration files so they become the system
 default.
 
 **keyboardsetup** can also be used to set IBus to be enabled or disabled, if
-IBus or is installed. IBus is an input platforms for Chinese, Japanese, Korean
+IBus is installed. IBus is an input platform for Chinese, Japanese, Korean
 and many other languages when using a graphical environment. IBus settings
 require the system to be restarted to take effect, or at the very least for the
 user to logout of his X session, log back in again and start IBus manually.
