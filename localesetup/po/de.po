@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:07+0200\n"
+"POT-Creation-Date: 2026-12-23 13:13+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: Thorsten\n"
 "Language-Team: German (http://www.transifex.com/gapan/salixtools/language/"
@@ -19,9 +19,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
-msgid "-s"
-msgstr ""
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "ANWENDUNG: localesetup [Sprache]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "BEISPIEL: localesetup de_DE"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "FEHLER: Zu viele Argumente"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Sie benötigen Root-Rechte, um dies auszuführen"
 
 #: localesetup:70
 #, sh-format
@@ -57,19 +73,3 @@ msgstr "Momentan ist die Sprache auf $currentlocale gesetzt."
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Bitte wählen Sie ihre bevorzugte Sprache:"
-
-#, sh-format
-#~ msgid "USAGE: localesetup [locale]"
-#~ msgstr "ANWENDUNG: localesetup [Sprache]"
-
-#, sh-format
-#~ msgid "EXAMPLE: localesetup en_US"
-#~ msgstr "BEISPIEL: localesetup de_DE"
-
-#, sh-format
-#~ msgid "ERROR: Too many arguments"
-#~ msgstr "FEHLER: Zu viele Argumente"
-
-#, sh-format
-#~ msgid "You need root privileges to run this"
-#~ msgstr "Sie benötigen Root-Rechte, um dies auszuführen"

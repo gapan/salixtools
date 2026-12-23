@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:07+0200\n"
+"POT-Creation-Date: 2026-12-23 13:13+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -20,9 +20,25 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
-msgid "-s"
-msgstr ""
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "ВИКОРИСТАННЯ: localesetup [локаль]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "ПРИКЛАД: localesetup uk_UA"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ПОМИЛКА: Забагато аргументів"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Вам потрібно права суперкористувача для запуску цього"
 
 #: localesetup:70
 #, sh-format
@@ -58,19 +74,3 @@ msgstr "Поточна локаль є $currentlocale."
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Будь ласка, виберіть Вашу улюблену системну мову:"
-
-#, sh-format
-#~ msgid "USAGE: localesetup [locale]"
-#~ msgstr "ВИКОРИСТАННЯ: localesetup [локаль]"
-
-#, sh-format
-#~ msgid "EXAMPLE: localesetup en_US"
-#~ msgstr "ПРИКЛАД: localesetup uk_UA"
-
-#, sh-format
-#~ msgid "ERROR: Too many arguments"
-#~ msgstr "ПОМИЛКА: Забагато аргументів"
-
-#, sh-format
-#~ msgid "You need root privileges to run this"
-#~ msgstr "Вам потрібно права суперкористувача для запуску цього"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:07+0200\n"
+"POT-Creation-Date: 2026-12-23 13:13+0200\n"
 "PO-Revision-Date: 2017-09-19 10:49+0000\n"
 "Last-Translator: Lukasz Kaminski <elpikej@gmail.com>\n"
 "Language-Team: Polish (http://www.transifex.com/gapan/salixtools/language/"
@@ -22,9 +22,25 @@ msgstr ""
 "%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n"
 "%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 
-#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
-msgid "-s"
-msgstr ""
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "ZASTOSOWANIE: localesetup [lokalizacja]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "PRZYKŁAD: localesetup en_US"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "BŁĄD: Zbyt wiele argumentów"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Musisz mieć uprawnienia administratora aby to uruchomić "
 
 #: localesetup:70
 #, sh-format
@@ -60,19 +76,3 @@ msgstr "Lokalizacją jest $currentlocale."
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Proszę wybrać preferowany język systemu:"
-
-#, sh-format
-#~ msgid "USAGE: localesetup [locale]"
-#~ msgstr "ZASTOSOWANIE: localesetup [lokalizacja]"
-
-#, sh-format
-#~ msgid "EXAMPLE: localesetup en_US"
-#~ msgstr "PRZYKŁAD: localesetup en_US"
-
-#, sh-format
-#~ msgid "ERROR: Too many arguments"
-#~ msgstr "BŁĄD: Zbyt wiele argumentów"
-
-#, sh-format
-#~ msgid "You need root privileges to run this"
-#~ msgstr "Musisz mieć uprawnienia administratora aby to uruchomić "

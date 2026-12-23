@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:07+0200\n"
+"POT-Creation-Date: 2026-12-23 13:13+0200\n"
 "PO-Revision-Date: 2010-11-30 12:18+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
 "Language-Team: Indonesian (http://app.transifex.com/gapan/salixtools/"
@@ -19,9 +19,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
-msgid "-s"
-msgstr ""
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "PENGGUNAAN: localesetup [locale]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "CONTOH: localesetup en_US"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "KESALAHAN: Terlalu banyak argumen"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Anda memerlukan hak akses root untuk menjalankan ini"
 
 #: localesetup:70
 #, sh-format
@@ -57,19 +73,3 @@ msgstr "Locale saat ini adalah $currentlocale."
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Silakan pilih bahasa sistem pilihan Anda:"
-
-#, sh-format
-#~ msgid "USAGE: localesetup [locale]"
-#~ msgstr "PENGGUNAAN: localesetup [locale]"
-
-#, sh-format
-#~ msgid "EXAMPLE: localesetup en_US"
-#~ msgstr "CONTOH: localesetup en_US"
-
-#, sh-format
-#~ msgid "ERROR: Too many arguments"
-#~ msgstr "KESALAHAN: Terlalu banyak argumen"
-
-#, sh-format
-#~ msgid "You need root privileges to run this"
-#~ msgstr "Anda memerlukan hak akses root untuk menjalankan ini"

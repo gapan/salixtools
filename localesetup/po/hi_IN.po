@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:07+0200\n"
+"POT-Creation-Date: 2026-12-23 13:13+0200\n"
 "PO-Revision-Date: 2020-06-26 13:07+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -19,9 +19,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
-msgid "-s"
-msgstr ""
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "उपयोग : localesetup [स्थानिकी]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "उदाहरण : localesetup hi_IN"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "त्रुटि : अनावश्यक मानदंड"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
 #: localesetup:70
 #, sh-format
@@ -57,19 +73,3 @@ msgstr "वर्तमान स्थानिकी $currentlocale है।"
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "कृपया इच्छित सिस्टम भाषा चुनें :"
-
-#, sh-format
-#~ msgid "USAGE: localesetup [locale]"
-#~ msgstr "उपयोग : localesetup [स्थानिकी]"
-
-#, sh-format
-#~ msgid "EXAMPLE: localesetup en_US"
-#~ msgstr "उदाहरण : localesetup hi_IN"
-
-#, sh-format
-#~ msgid "ERROR: Too many arguments"
-#~ msgstr "त्रुटि : अनावश्यक मानदंड"
-
-#, sh-format
-#~ msgid "You need root privileges to run this"
-#~ msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
