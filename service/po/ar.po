@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:44+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Arabic (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,46 +23,45 @@ msgstr ""
 #: service:25
 #, sh-format
 msgid "This action requires root privileges."
-msgstr ""
+msgstr "يتطلب هذا الإجراء صلاحيات الجذر."
 
-#: service:46
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "لا توجد خدمة ${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:63
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}يبدأ${COLOR_RESET} ال ${BOLDWHITE}${servicename}${COLOR_RESET} "
-"خدمة"
+"${BOLDCYAN}بدء${COLOR_RESET} خدمة ${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:50 service:62 service:80
-#, sh-format
-msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "لا  ${BOLDWHITE}${servicename}${COLOR_RESET} خدمة"
-
-#: service:56
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDYELLOW}إيقاف${COLOR_RESET} ال ${BOLDWHITE}${servicename}${COLOR_RESET} "
-"الخدمة"
+"${BOLDYELLOW}إيقاف${COLOR_RESET} خدمة "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}إعادة تشغيل ${COLOR_RESET} ال "
-"${BOLDWHITE}${servicename}${COLOR_RESET} خدمة"
+"${BOLDCYAN}إعادة تشغيل${COLOR_RESET} خدمة "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
-msgstr "خدمة $service "
+msgstr "خدمة $service"
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
-msgstr "الإستخدام : خدمة بدأ|إيقاف|إعادة تشغيل|رصد [أسم الخدمة ]"
+msgstr "الاستعمال : service start|stop|restart|list [اسم_الخدمة]"

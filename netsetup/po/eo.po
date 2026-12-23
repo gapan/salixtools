@@ -1,0 +1,690 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "La tajpita IP-adreso ne estas valida."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr "Devas esti $ArG2 grupoj de nombroj apartigitaj per punktoj, ekzemple:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "Bonvolu korekti erarojn en la IP-adreso."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "NEVALIDA IP-ADRESO"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "Reen"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "Bonvolu tajpi validan IPv6-adreson."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "NENIUJ IPv4-ADRESOJ"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Neniu IP-adreso indikita en la enigo:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "NEVALIDA RETMASKO"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Nevalida retmasko indikita por la enigo:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Validaj retmaskoj estas en la intervalo 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "NENIUJ IPv6-ADRESOJ"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "NEVALIDA PREFIKSO"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Nevalida prefikso indikita por la enigo:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Validaj prefiksoj estas en la intervalo 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "VLAN-identigilo"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Tio ne ŝajnas esti valida VLAN-identigilo."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "Unue ni bezonas la nomon, kiun vi volas doni al via komputilo."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "Nun necesas nur la baza komputilnomo - ne la domajno."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "Tajpu la komputilnomon:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "TAJPU LA KOMPUTILNOMON"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "Eliri"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "Nun ni bezonas la domajnan nomon de ĉi tiu maŝino, ekzemple:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "Ne tajpu komencan '.'"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "Tajpu la domajnan nomon por"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "TAJPU LA DOMAJNAN NOMON"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr ""
+"Iuj altnivelaj retaj aranĝoj postulas VLAN-identigilon por konektiĝi al la "
+"reto."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "Ĉu vi volas agordi VLAN-identigilon nun?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "Se vi ne certas, ke vi bezonas VLAN-identigilon, elektu 'Ne'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "KONEKTIĜI PER VLAN"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "Preterpasi"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "Tajpu la VLAN-identigilon uzatan en ĉi tiu reto:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "TIPO DE AGORDO POR"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "Nun ni bezonas scii, kiel via maŝino konektiĝas al la reto."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"Se vi havas internan retkarton kaj asignitajn IP-adreson, kluzon kaj DNS, "
+"uzu la elekton 'static IP' por tajpi tiujn valorojn."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"Se vian IP-adreson asignas DHCP-servilo (ofte uzata de servoj per "
+"kablomodemo kaj DSL), elektu 'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"Elektu 'NetworkManager', se vi volas, ke la demono NetworkManager aŭtomate "
+"mastrumu viajn kablajn kaj sendratajn retajn interfacojn (tio estas simpla "
+"kaj kutime funkcias)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"IPv6-retoj povas ankaŭ uzi SLAAC (Stateless Address Autoconfiguration) por "
+"asigni adreson surbaze de Router Advertisements."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "Se vi ne havas retkarton, elektu 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "Kiun tipon de reta agordo vi volas?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "Uzi statikan IP-adreson por agordi eterreton"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "Uzi DHCP-servilon por agordi eterreton"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "Aŭtomate agordi la reton per NetworkManager"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "Uzi SLAAC por agordi eterreton (nur IPv6)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "Starigi retrokonekton (modemo aŭ neniu reto)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "Bonvolu elekti la tipon de DHCP por agordi vian reton."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"Elektu 'DHCPv4' por agordi IPv4-reton (tio estas la plej ofta tipo de reto "
+"kaj la sekura elekto)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"Elektu 'DHCPv6' por pura IPv6-reto, aŭ 'Ambaŭ' por provi starigi ambaŭ "
+"tipojn de reto."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "ELEKTU LA TIPON DE DHCP"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "Reto bazita sur IPv4, sen IPv6-agordo"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "Reto bazita sur IPv6, sen IPv4-agordo"
+
+#: netsetup:704
+msgid "Both"
+msgstr "Ambaŭ"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "Kombino de IPv4- kaj IPv6-retoj"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr ""
+"Iuj retprovizantoj postulas, ke la DHCP-komputilnomo estu agordita por "
+"konektiĝi."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"Se jes, ili asignis komputilnomon al via maŝino, kiu povas aspekti kiel CC-"
+"NUMBER-A (tio dependas de via retprovizanto)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "Se oni asignis al vi DHCP-komputilnomon, bonvolu tajpi ĝin sube."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr ""
+"Se vi ne havas DHCP-komputilnomon, lasu ĝin malplena aŭ elektu 'Preterpasi'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "AGORDU LA DHCP-KOMPUTILNOMON"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "Tajpu la IPv4-adresojn de ĉi tiu komputilo."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"Vi povas listigi unu aŭ plurajn IPv4-adresojn kun retmaskoj, apartigitajn "
+"per spacetoj, en la formo:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "IP-adreso"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "CIDR-retmasko"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "Ekzemple:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "aŭ"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "La malnovstila retmasko 255.255.255.0 egalas al 24 en CIDR-stilo."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "Se retmasko ne estas indikita, la defaŭlta 24 estos uzata."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr ""
+"La unua tajpita adreso fariĝos la ĉefa IPv4-adreso de ĉi tiu komputilo."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr ""
+"Se vi ne volas agordi statikan IPv4-adreson, lasu ĝin malplena aŭ elektu "
+"'Preterpasi'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "TAJPU IPv4-ADRESOJN"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "TAJPU LA ADRESON DE LA IPv4-KLUZO"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "Tajpu la adreson de la IPv4-kluzo en via reto, ekzemple:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Se vi ne havas IPv4-kluzon en via reto, lasu ĝin malplena aŭ elektu "
+"'Preterpasi'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "Tajpu la adreson de la IPv4-kluzo:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "TAJPU IPv6-ADRESOJN"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "Tajpu la IPv6-adresojn de ĉi tiu komputilo."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"Vi povas listigi unu aŭ plurajn IPv6-adresojn kun iliaj prefiksoj, "
+"apartigitajn per spacetoj, en la formo:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "prefikso"
+
+#: netsetup:830
+msgid "For example"
+msgstr "Ekzemple"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "Se prefikso ne estas indikita, la defaŭlta 64 estos uzata."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"Se vi ne volas agordi statikan IPv6-adreson aŭ ne scias, kion tajpi, lasu "
+"ĝin malplena aŭ elektu 'Preterpasi'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "TAJPU LA ADRESON DE LA IPv6-KLUZO"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "Tajpu la adreson de la IPv6-kluzo en via reto, ekzemple:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Se vi ne havas IPv6-kluzon en via reto, lasu ĝin malplena aŭ elektu "
+"'Preterpasi'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "Tajpu la adreson de la IPv6-kluzo:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "NENIUJ IP-ADRESOJ"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"Vi agordis neniun IP-adreson por ĉi tiu komputilo. Ĉu vi certe volas daŭrigi "
+"sen IP-adresoj?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "ĈU UZI NOMSERVILON?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "Ĉu vi uzos nomservilon?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "TAJPU LA IP-ADRESON DE LA NOMSERVILO"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "Bonvolu doni la IP-adreson de la uzota nomservilo, ekzemple"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "Vi povas poste aldoni pliajn nomservilojn redaktante"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "Uzota ĉefa nomservilo:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "ĈU SERĈI RETKARTON?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"Se vi volas, ni povas kontroli, kian retkarton vi havas en via maŝino, kaj "
+"se ni trovos ĝin, krei skripton /etc/rc.d/rc.netdevice, kiu ŝargos ĝian "
+"modulon dum la startigo.  Estas eta risko, ke la sondado kaŭzos problemojn, "
+"sed ĝi preskaŭ ĉiam funkcias.  Se vi preferas agordi vian sistemon permane, "
+"vi povas preterpasi la sondadon kaj poste redakti /etc/rc.d/rc.modules aŭ /"
+"etc/modules.conf, por ke ĝi ŝargu la ĝustan modulon."
+
+#: netsetup:988
+msgid "probe"
+msgstr "sondi"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "serĉi agordeblajn retkartojn"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "preterpasi"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "sen sondado;  redaktu /etc/rc.d/rc.modules poste"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "KARTO TROVITA"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "Estis trovita retkarto, kiu uzas la modulon $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "NENIU KARTO TROVITA"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"Bedaŭrinde neniu retkarto estis trovita en via sistemo.  Por iuj kartoj "
+"(kiel ne-PCI-aj NE2000) necesas indiki la uzotan eneligan adreson, kaj oni "
+"ne povas sekure sondi ilin. Vi devos provi agordi la karton poste, "
+"redaktante /etc/rc.d/rc.modules aŭ rekompilante vian kernon."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "LA RETA AGORDO ESTAS PRETA"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "Via reta sistemo nun estas agordita por uzi retrokonekton:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "IP-adresoj"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr "Ĉu tio ĝustas?  Premu 'Jes' por daŭrigi, aŭ 'Ne' por forlasi."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"Via reta sistemo nun estas agordita por uzi NetworkManager por mastrumi "
+"kablajn kaj sendratajn retojn."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"Por agordi sendratajn retojn kaj vidi la staton, aldonu la fenestraĵon de "
+"retmastrumado el la stirpanelo al via labortablo."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr "Ĉu tio ĝustas?  Premu 'Jes' por konfirmi, aŭ 'Ne' por forlasi."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "Via sistemo nun estas agordita por aŭtomate agordi IPv6-adreson:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "Komputilnomo"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "Domajna nomo"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "neniu"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "uzi IPv6 SLAAC"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "Nomservilo"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr "Se tio ĝustas, premu 'Jes' por konfirmi, aŭ 'Ne' por forlasi."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "KONFIRMU LA RETAN AGORDON"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "Akcepti"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "Redakti"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "Forlasi"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "Jen la agordoj, kiujn vi tajpis."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "Por akcepti ilin kaj fini la retan agordon, premu ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"Se vi bezonas fari ŝanĝojn, vi povas fari tion nun per 'Redakti' (aŭ "
+"reagordi poste per 'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "Domajna nomo"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "IPv4-adresoj"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "IPv4-kluzo"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "IPv6-adresoj"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "IPv6-kluzo"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "KONFIRMU LA FINON DE LA AGORDO"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "Via reta sistemo nun estas agordita por uzi DHCP"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "DHCP-komputilnomo"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "uzi DHCP-servilon"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "Retmasko kaj prefikso"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "Kluzoj"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr "Ĉu tio ĝustas?  Premu 'Jes' por daŭrigi, aŭ 'Ne' por reagordi."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "La agordoj estis akceptitaj.  La baza reta agordo estas preta."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"La agordoj estis forĵetitaj.  Rulu la komandon 'netsetup' denove, se vi "
+"bezonas reagordi viajn retajn agordojn."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "ĈU AGORDI LA RETON?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "Ĉu vi volas agordi vian reton?"

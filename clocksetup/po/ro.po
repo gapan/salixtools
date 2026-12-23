@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-22 15:56+0000\n"
 "Last-Translator: GabiT. <splanckx@gmail.com>\n"
 "Language-Team: Romanian (http://www.transifex.com/gapan/salixtools/language/"
@@ -22,159 +22,169 @@ msgstr ""
 #: clocksetup:7
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Aveți nevoie de privilegii root pentru a rula "
+msgstr "Aveți nevoie de privilegii root pentru a rula aceasta"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "FOLOSIRE:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPȚIUNI:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "arată doar dialogul de configurare al ceasului hardware"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "arată doar dialogul de configurare al datei"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "arată doar dialogul de configurare al timpului"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "arată doar dialogul de configurare al fusului orar"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "acest mesaj de ajutor"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "EROARE: Prea multe argumente"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Ieșire"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Configurarea ceasului de sistem"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
-msgstr "Ceasurile sunt setate pe:"
+msgstr "Ceasul este setat în prezent la:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Alegeți o opțiune:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Setează timpul manual"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
-msgstr "Seteaza data manual"
+msgstr "Setează data manual"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Setează fusul orar"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Configurează ceasul hardware"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Sincronizează cu Network Time Protocol (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Ajustează ceasul"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Renunță"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Vă rugăm să setați ora..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Ajustare dată"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Vă rugăm să setați data..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Configurare fus orar"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Vă rugăm să selectați fusul orar..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Eroare"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
-msgstr "Ceva nu e în regulă.Timpul nu e ajustat."
+msgstr "Ceva nu e în regulă. Timpul nu a fost ajustat."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ajustează ceasul"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Renunță"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Vă rugăm să setați ora..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Ajustare dată"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Vă rugăm să setați data..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Configurare fus orar"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Vă rugăm să selectați fusul orar..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Atenție"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
-msgstr "Deja folosiți serviciul ntpd și ceasul trebuie corectat."
+msgstr "Folosiți deja serviciul ntpd și ceasul ar trebui să fie corect."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Da"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Nu"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Setați ceasul hardware pe UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -183,26 +193,16 @@ msgid ""
 "what this is, you should answer NO here."
 msgstr ""
 "Este setat ceasul hardware pe Coordinated Universal Time (UTC/GMT)? Dacă "
-"este,selectați DA aici. Dacă ceasul hardware este setat pe timpul local (cum "
-"e setat pe majoritatea PC-urilor),atunci selectați NU.Dacă nu sunteți siguri,"
-"trebuie să alegeți NU."
+"este, selectați DA aici. Dacă ceasul hardware este setat pe timpul local "
+"(cum e setat pe majoritatea PC-urilor), atunci selectați NU. Dacă nu sunteți "
+"siguri, trebuie să alegeți NU."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Nu"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Ceasul hardware e setat pe timpul local"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Da"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Ceasul hardware este setat pe UTC"

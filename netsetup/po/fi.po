@@ -1,0 +1,691 @@
+# Finnish translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "Tämän suorittamiseen tarvitaan pääkäyttäjän oikeudet"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "Syöttämäsi IP-osoite ei ole kelvollinen."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr ""
+"Osoitteessa on oltava $ArG2 pisteillä erotettua numeroryhmää, esimerkiksi:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "Korjaa IP-osoitteessa olevat virheet."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "VIRHEELLINEN IP"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "Takaisin"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "Ole hyvä ja syötä kelvollinen IPv6-osoite."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "EI IPv4-OSOITTEITA"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "IP-osoite puuttuu kohdasta:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "VIRHEELLINEN VERKKOMASKI"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Virheellinen verkkomaski kohdassa:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Kelvolliset verkkomaskit ovat välillä 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "EI IPv6-OSOITTEITA"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "VIRHEELLINEN ETULIITE"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Virheellinen etuliite kohdassa:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Kelvolliset etuliitteet ovat välillä 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "VLAN-tunnus"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Virheellinen VLAN-tunnus."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "Ensin tarvitaan nimi, jonka haluat antaa koneellesi."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "Nyt tarvitaan vain pelkkä konenimi, ei verkkotunnusta."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "Syötä konenimi:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "SYÖTÄ KONENIMI"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "Poistu"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "Seuraavaksi tarvitaan koneen verkkotunnus, kuten:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "Älä kirjoita alkuun pistettä '.'"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "Syötä verkkotunnus koneelle"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "SYÖTÄ VERKKOTUNNUS"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr ""
+"Jotkin edistyneet verkot vaativat VLAN-tunnuksen yhteyden muodostamiseen."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "Haluatko määrittää VLAN-tunnuksen nyt?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "Jos et ole varma, että tarvitset VLAN-tunnuksen, valitse 'Ei'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "YHDISTÄ VLANIN KAUTTA"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "Ohita"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "Syötä verkon VLAN-tunnus:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "ASETUSTYYPPI KONEELLE"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "Nyt tarvitaan tieto siitä, miten koneesi yhdistää verkkoon."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"Jos koneessa on verkkokortti ja sinulle on annettu IP-osoite, yhdyskäytävä "
+"ja DNS, syötä ne valitsemalla 'static IP'."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"Jos IP-osoitteen antaa DHCP-palvelin (yleistä kaapeli- ja DSL-yhteyksissä), "
+"valitse 'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"Valitse 'NetworkManager', jos haluat NetworkManager-taustaprosessin hoitavan "
+"langalliset ja langattomat verkkoliitännät automaattisesti (tämä on helppoa "
+"ja yleensä toimii)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"IPv6-verkot voivat myös antaa osoitteen reitittimen mainosten perusteella "
+"SLAAC-menetelmällä (Stateless Address Autoconfiguration)."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "Jos sinulla ei ole verkkokorttia, valitse 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "Millaisen verkkoasetuksen haluat?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "Määritä ethernet kiinteällä IP-osoitteella"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "Määritä ethernet DHCP-palvelimen avulla"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "Määritä verkko automaattisesti NetworkManagerilla"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "Määritä ethernet SLAAC-menetelmällä (vain IPv6)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "Määritä loopback-yhteys (modeemi tai ei verkkoa)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "Valitse, millä DHCP-tyypillä verkko määritetään."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"Valitse 'DHCPv4' IPv4-verkolle (yleisin verkkotyyppi ja turvallinen valinta)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"Valitse 'DHCPv6' pelkälle IPv6-verkolle tai 'Molemmat' kokeillaksesi "
+"kumpaakin."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "VALITSE DHCP-TYYPPI"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "IPv4-verkko ilman IPv6-määrityksiä"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "IPv6-verkko ilman IPv4-määrityksiä"
+
+#: netsetup:704
+msgid "Both"
+msgstr "Molemmat"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "IPv4- ja IPv6-verkkojen yhdistelmä"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr ""
+"Jotkin verkon tarjoajat vaativat DHCP-konenimen yhteyden muodostamiseen."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"Tällöin he ovat antaneet koneellesi nimen, joka voi olla muotoa CC-NUMBER-A "
+"(riippuu palveluntarjoajasta)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "Jos sait DHCP-konenimen, syötä se alle."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr "Jos sinulla ei ole DHCP-konenimeä, jätä tyhjäksi tai valitse 'Ohita'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "ASETA DHCP-KONENIMI"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "Syötä tämän koneen IPv4-osoitteet."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"Voit antaa välilyönnein erotettuina yhden tai useamman IPv4-osoitteen "
+"verkkomaskeineen muodossa:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "IP-osoite"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "CIDR-verkkomaski"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "Esimerkiksi:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "tai"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "Vanhan tyylin verkkomaski 255.255.255.0 on CIDR-muodossa 24."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "Jos verkkomaskia ei anneta, käytetään oletusarvoa 24."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "Ensimmäisestä osoitteesta tulee koneen ensisijainen IPv4-osoite."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr ""
+"Jos et halua kiinteää IPv4-osoitetta, jätä tyhjäksi tai valitse 'Ohita'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "SYÖTÄ IPv4-OSOITTEET"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "SYÖTÄ IPv4-YHDYSKÄYTÄVÄN OSOITE"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "Syötä verkkosi IPv4-yhdyskäytävän osoite, kuten:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Jos verkossasi ei ole IPv4-yhdyskäytävää, jätä tyhjäksi tai valitse 'Ohita'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "Syötä IPv4-yhdyskäytävän osoite:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "SYÖTÄ IPv6-OSOITTEET"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "Syötä tämän koneen IPv6-osoitteet."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"Voit antaa välilyönnein erotettuina yhden tai useamman IPv6-osoitteen "
+"etuliitteineen muodossa:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "etuliite"
+
+#: netsetup:830
+msgid "For example"
+msgstr "Esimerkiksi"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "Jos etuliitettä ei anneta, käytetään oletusarvoa 64."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"Jos et halua määrittää kiinteää IPv6-osoitetta tai et tiedä, mitä syöttää, "
+"jätä tyhjäksi tai valitse 'Ohita'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "SYÖTÄ IPv6-YHDYSKÄYTÄVÄN OSOITE"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "Syötä verkkosi IPv6-yhdyskäytävän osoite, kuten:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Jos verkossasi ei ole IPv6-yhdyskäytävää, jätä tyhjäksi tai valitse 'Ohita'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "Syötä IPv6-yhdyskäytävän osoite:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "EI IP-OSOITTEITA"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"Koneelle ei ole määritetty IP-osoitteita. Haluatko varmasti jatkaa ilman "
+"niitä?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "KÄYTETÄÄNKÖ NIMIPALVELINTA?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "Käytätkö nimipalvelinta?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "SYÖTÄ NIMIPALVELIMEN IP-OSOITE"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "Anna käytettävän nimipalvelimen IP-osoite, kuten"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "Voit lisätä nimipalvelimia myöhemmin muokkaamalla tiedostoa"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "Ensisijainen nimipalvelin:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "ETSITÄÄNKÖ VERKKOKORTTIA?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"Halutessasi voidaan tutkia, millainen verkkokortti koneessasi on, ja jos "
+"sellainen löytyy, luoda komentosarja /etc/rc.d/rc.netdevice, joka lataa sen "
+"moduulin käynnistyksen yhteydessä.  Etsintä voi pienellä todennäköisyydellä "
+"aiheuttaa ongelmia, mutta se toimii lähes aina.  Jos määrität järjestelmän "
+"mieluummin käsin, voit ohittaa etsinnän ja muokata myöhemmin tiedostoa /etc/"
+"rc.d/rc.modules tai /etc/modules.conf, jotta oikea moduuli ladataan."
+
+#: netsetup:988
+msgid "probe"
+msgstr "etsi"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "etsi määritettäviä verkkokortteja"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "ohita"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "ohita etsintä;  muokkaa /etc/rc.d/rc.modules myöhemmin"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "KORTTI LÖYTYI"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "Löytyi verkkokortti, joka käyttää moduulia $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "KORTTIA EI LÖYTYNYT"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"Valitettavasti järjestelmästäsi ei löytynyt verkkokorttia.  Joillekin "
+"korteille (kuten muille kuin PCI-väylän NE2000-korteille) on annettava "
+"käytettävä I/O-osoite, eikä niitä voi etsiä turvallisesti. Määritä kortti "
+"myöhemmin muokkaamalla tiedostoa /etc/rc.d/rc.modules tai kääntämällä ydin "
+"uudelleen."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "VERKKOASETUKSET VALMIIT"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "Verkkojärjestelmä on nyt määritetty käyttämään loopback-yhteyttä:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "IP-osoitteet"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr ""
+"Onko tämä oikein?  Jatka valitsemalla 'Kyllä' tai hylkää valitsemalla 'Ei'."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"Verkkojärjestelmä on nyt määritetty käyttämään NetworkManageria langallisten "
+"ja langattomien verkkojen hallintaan."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"Määritä langattomat verkot ja seuraa tilaa lisäämällä verkonhallinnan "
+"paneelisovelma työpöydälle."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Onko tämä oikein?  Vahvista valitsemalla 'Kyllä' tai hylkää valitsemalla "
+"'Ei'."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "Järjestelmä määrittää nyt IPv6-osoitteen automaattisesti:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "Konenimi"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "Verkkotunnus"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "ei mitään"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "käytä IPv6 SLAACia"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "Nimipalvelin"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Jos tiedot ovat oikein, vahvista valitsemalla 'Kyllä' tai hylkää "
+"valitsemalla 'Ei'."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "VAHVISTA VERKKOASETUKSET"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "Hyväksy"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "Muokkaa"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "Hylkää"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "Olet syöttänyt seuraavat asetukset."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "Hyväksy ne ja viimeistele verkon määritys painamalla ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"Jos haluat tehdä muutoksia, voit tehdä ne nyt valitsemalla 'Muokkaa' (tai "
+"myöhemmin komennolla 'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "Verkkotunnus"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "IPv4-osoitteet"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "IPv4-yhdyskäytävä"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "IPv6-osoitteet"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "IPv6-yhdyskäytävä"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "VAHVISTA ASETUKSET"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "Verkkojärjestelmä on nyt määritetty käyttämään DHCP:tä"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "DHCP-konenimi"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "käytä DHCP-palvelinta"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "Verkkomaski ja etuliite"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "Yhdyskäytävät"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr ""
+"Onko tämä oikein?  Jatka valitsemalla 'Kyllä' tai määritä uudelleen "
+"valitsemalla 'Ei'."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "Asetukset hyväksytty.  Verkon perusmääritys on valmis."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"Asetukset hylätty.  Jos haluat määrittää verkon uudelleen, suorita komento "
+"'netsetup'."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "MÄÄRITETÄÄNKÖ VERKKO?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "Haluatko määrittää verkon?"

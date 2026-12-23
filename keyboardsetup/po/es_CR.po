@@ -1,0 +1,133 @@
+# Spanish translations for salixtools package
+# Traducciones al español para el paquete PACKAGE.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es_CR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: keyboardsetup:16
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Necesita privilegios de administrador para ejecutar esto"
+
+#: keyboardsetup:62
+#, sh-format
+msgid "USAGE:"
+msgstr "USO:"
+
+#: keyboardsetup:64
+#, sh-format
+msgid "OPTIONS:"
+msgstr "OPCIONES:"
+
+#: keyboardsetup:66
+#, sh-format
+msgid "a valid keyboard map"
+msgstr "un mapa de teclado válido"
+
+#: keyboardsetup:67
+#, sh-format
+msgid "the numlock state, on or off"
+msgstr "el estado de Bloq Num, on u off"
+
+#: keyboardsetup:68
+#, sh-format
+msgid "the IBus state, on or off"
+msgstr "el estado de IBus, on u off"
+
+#: keyboardsetup:69
+#, sh-format
+msgid "do not apply changes on the fly, only edit settings files"
+msgstr ""
+"no aplicar los cambios al instante, solo editar los archivos de configuración"
+
+#: keyboardsetup:112
+#, sh-format
+msgid ""
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"ERROR: $OPTARG no es un mapa de teclado válido. Puede consultar "
+"$salixtoolsdir/keymaps para ver la lista de mapas de teclado válidos"
+
+#: keyboardsetup:126 keyboardsetup:135
+#, sh-format
+msgid "ERROR: $OPTARG is not a valid option."
+msgstr "ERROR: $OPTARG no es una opción válida."
+
+#: keyboardsetup:150
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERROR: Demasiados argumentos"
+
+#: keyboardsetup:202
+#, sh-format
+msgid "Keyboard configuration"
+msgstr "Configuración del teclado"
+
+#: keyboardsetup:204
+#, sh-format
+msgid "OK"
+msgstr "Aceptar"
+
+#: keyboardsetup:205
+#, sh-format
+msgid "Exit"
+msgstr "Salir"
+
+#: keyboardsetup:207
+#, sh-format
+msgid "Please select your preferred keyboard map:"
+msgstr "Por favor, seleccione su mapa de teclado preferido:"
+
+#: keyboardsetup:230
+#, sh-format
+msgid "Numlock configuration"
+msgstr "Configuración de Bloq Num"
+
+#: keyboardsetup:231 keyboardsetup:256
+#, sh-format
+msgid "Enabled"
+msgstr "Habilitado"
+
+#: keyboardsetup:232 keyboardsetup:257
+#, sh-format
+msgid "Disabled"
+msgstr "Deshabilitado"
+
+#: keyboardsetup:235
+#, sh-format
+msgid "Do you want to have numlock enabled or disabled by default?"
+msgstr ""
+"¿Desea que Bloq Num esté habilitado o deshabilitado de forma predeterminada?"
+
+#: keyboardsetup:255
+#, sh-format
+msgid "IBus configuration"
+msgstr "Configuración de IBus"
+
+#: keyboardsetup:260
+#, sh-format
+msgid ""
+"IBus is an input platform for Chinese, Japanese, Korean and many other "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"take effect."
+msgstr ""
+"IBus es una plataforma de entrada para chino, japonés, coreano y muchos "
+"otros idiomas al usar un entorno gráfico. ¿Desea que esté habilitado o "
+"deshabilitado en el arranque?\\n\\nDeberá reiniciar el sistema para que el "
+"cambio surta efecto."

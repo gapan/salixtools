@@ -1,0 +1,475 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usersetup:18
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: usersetup:43
+#, sh-format
+msgid "Select"
+msgstr "Elekti"
+
+#: usersetup:44
+#, sh-format
+msgid "Exit user setup"
+msgstr "Eliri el la agordilo"
+
+#: usersetup:45
+#, sh-format
+msgid "Users accounts management"
+msgstr "Mastrumado de uzantkontoj"
+
+#: usersetup:47
+#, sh-format
+msgid "Please choose an option..."
+msgstr "Bonvolu elekti eblon..."
+
+#: usersetup:49
+#, sh-format
+msgid "Create a new account"
+msgstr "Krei novan konton"
+
+#: usersetup:50
+#, sh-format
+msgid "Create a new account (advanced mode)"
+msgstr "Krei novan konton (altnivela reĝimo)"
+
+#: usersetup:51
+#, sh-format
+msgid "Modify account properties"
+msgstr "Modifi ecojn de konto"
+
+#: usersetup:52
+#, sh-format
+msgid "Change account password"
+msgstr "Ŝanĝi pasvorton de konto"
+
+#: usersetup:53
+#, sh-format
+msgid "Delete accounts"
+msgstr "Forigi kontojn"
+
+#: usersetup:54
+#, sh-format
+msgid "List groups and memberships"
+msgstr "Listigi grupojn kaj membrecojn"
+
+#: usersetup:55
+#, sh-format
+msgid "Create a new group"
+msgstr "Krei novan grupon"
+
+#: usersetup:56
+#, sh-format
+msgid "Change group name"
+msgstr "Ŝanĝi nomon de grupo"
+
+#: usersetup:57
+#, sh-format
+msgid "Delete groups"
+msgstr "Forigi grupojn"
+
+#: usersetup:73 usersetup:196
+#, sh-format
+msgid "Account properties"
+msgstr "Ecoj de konto"
+
+#: usersetup:74 usersetup:243
+#, sh-format
+msgid "Properties"
+msgstr "Ecoj"
+
+#: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
+#: usersetup:161 usersetup:198 usersetup:244
+#, sh-format
+msgid "Back"
+msgstr "Reen"
+
+#: usersetup:77
+#, sh-format
+msgid "Select an account to view its properties..."
+msgstr "Elektu konton por vidi ĝiajn ecojn..."
+
+#: usersetup:90
+#, sh-format
+msgid "Account deletion"
+msgstr "Forigo de konto"
+
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
+#, sh-format
+msgid "Delete"
+msgstr "Forigi"
+
+#: usersetup:94
+#, sh-format
+msgid "Select an account to delete..."
+msgstr "Elektu forigotan konton..."
+
+#: usersetup:107
+#, sh-format
+msgid "Change password"
+msgstr "Ŝanĝi pasvorton"
+
+#: usersetup:108
+#, sh-format
+msgid "Change"
+msgstr "Ŝanĝi"
+
+#: usersetup:111
+#, sh-format
+msgid "Select an account to change password for..."
+msgstr "Elektu konton, kies pasvorton ŝanĝi..."
+
+#: usersetup:124
+#, sh-format
+msgid "Group memberships"
+msgstr "Membrecoj en grupoj"
+
+#: usersetup:125
+#, sh-format
+msgid "Memberships"
+msgstr "Membrecoj"
+
+#: usersetup:128
+#, sh-format
+msgid "Select a group to view memberships for..."
+msgstr "Elektu grupon por vidi ĝiajn membrojn..."
+
+#: usersetup:141 usersetup:631
+#, sh-format
+msgid "Group name"
+msgstr "Nomo de grupo"
+
+#: usersetup:142 usersetup:197
+#, sh-format
+msgid "Modify"
+msgstr "Modifi"
+
+#: usersetup:145
+#, sh-format
+msgid "Select group name to modify..."
+msgstr "Elektu la modifotan grupon..."
+
+#: usersetup:159
+#, sh-format
+msgid "Group deletion"
+msgstr "Forigo de grupo"
+
+#: usersetup:163
+#, sh-format
+msgid "Select a group to delete..."
+msgstr "Elektu forigotan grupon..."
+
+#: usersetup:200
+#, sh-format
+msgid "Detailed information for account"
+msgstr "Detalaj informoj pri la konto"
+
+#: usersetup:202 usersetup:553 usersetup:686
+#, sh-format
+msgid "Full name"
+msgstr "Plena nomo"
+
+#: usersetup:203 usersetup:286 usersetup:662
+#, sh-format
+msgid "Account name"
+msgstr "Nomo de konto"
+
+#: usersetup:204 usersetup:666
+#, sh-format
+msgid "Main Group"
+msgstr "Ĉefgrupo"
+
+#: usersetup:205 usersetup:392 usersetup:670
+#, sh-format
+msgid "Home directory"
+msgstr "Hejma dosierujo"
+
+#: usersetup:206 usersetup:429 usersetup:678
+#, sh-format
+msgid "Shell"
+msgstr "Ŝelo"
+
+#: usersetup:207 usersetup:674
+#, sh-format
+msgid "Other groups"
+msgstr "Aliaj grupoj"
+
+#: usersetup:208 usersetup:682
+#, sh-format
+msgid "Expiry"
+msgstr "Eksvalidiĝo"
+
+#: usersetup:209 usersetup:690
+#, sh-format
+msgid "Office"
+msgstr "Oficejo"
+
+#: usersetup:210 usersetup:591 usersetup:694
+#, sh-format
+msgid "Work phone"
+msgstr "Labora telefono"
+
+#: usersetup:211 usersetup:610 usersetup:698
+#, sh-format
+msgid "Home phone"
+msgstr "Hejma telefono"
+
+#: usersetup:242 usersetup:252
+#, sh-format
+msgid "Group members"
+msgstr "Membroj de grupo"
+
+#: usersetup:246
+#, sh-format
+msgid "Members of group"
+msgstr "Membroj de la grupo"
+
+#: usersetup:254
+#, sh-format
+msgid "There are no accounts in group"
+msgstr "Neniuj kontoj estas en la grupo"
+
+#: usersetup:265
+#, sh-format
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Nomo de konto ne povas enhavi spaceton, bonvolu korekti ĝin..."
+
+#: usersetup:267
+#, sh-format
+msgid "The account name $user already exists, please choose another name..."
+msgstr "La kontonomo $user jam ekzistas, bonvolu elekti alian nomon..."
+
+#: usersetup:269
+#, sh-format
+msgid "The account name is empty, please correct it..."
+msgstr "La nomo de la konto estas malplena, bonvolu korekti ĝin..."
+
+#: usersetup:271
+#, sh-format
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "Nomo de konto ne povas komenciĝi per cifero, bonvolu korekti ĝin..."
+
+#: usersetup:273
+#, sh-format
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr "Nomo de konto ne povas enhavi majusklojn, bonvolu korekti ĝin..."
+
+#: usersetup:275
+#, sh-format
+msgid "An account name cannot contain punctuation marks, please correct it..."
+msgstr ""
+"Nomo de konto ne povas enhavi interpunkciajn signojn, bonvolu korekti ĝin..."
+
+#: usersetup:288
+#, sh-format
+msgid "Enter the new account name..."
+msgstr "Tajpu la novan nomon de la konto..."
+
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
+msgid "Failed to modify account"
+msgstr "Ne eblis modifi la konton"
+
+#: usersetup:323
+#, sh-format
+msgid "Failed to create account"
+msgstr "Ne eblis krei la konton"
+
+#: usersetup:344
+#, sh-format
+msgid "Group membership"
+msgstr "Membreco en grupo"
+
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
+#, sh-format
+msgid "OK"
+msgstr "Bone"
+
+#: usersetup:348
+#, sh-format
+msgid "Enter the main group for account"
+msgstr "Tajpu la ĉefgrupon de la konto"
+
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
+#, sh-format
+msgid "Warning"
+msgstr "Averto"
+
+#: usersetup:395
+#, sh-format
+msgid "Enter the home directory for account"
+msgstr "Tajpu la hejman dosierujon de la konto"
+
+#: usersetup:404
+#, sh-format
+msgid ""
+"The home directory was changed, but no files were moved and file ownership "
+"was not modified."
+msgstr ""
+"La hejma dosierujo estis ŝanĝita, sed neniuj dosieroj estis movitaj kaj la "
+"posedanto de dosieroj ne estis modifita."
+
+#: usersetup:433
+#, sh-format
+msgid "Enter the shell interpreter for account"
+msgstr "Tajpu la ŝelinterpretilon de la konto"
+
+#: usersetup:454
+#, sh-format
+msgid "Additional group membership"
+msgstr "Aldona membreco en grupoj"
+
+#: usersetup:457
+#, sh-format
+msgid "Add some additional group to the list..."
+msgstr "Aldonu pliajn grupojn al la listo..."
+
+#: usersetup:484
+#, sh-format
+msgid "Expiry date"
+msgstr "Dato de eksvalidiĝo"
+
+#: usersetup:486
+#, sh-format
+msgid "Never"
+msgstr "Neniam"
+
+#: usersetup:489
+#, sh-format
+msgid "Set the account expiry date..."
+msgstr "Agordu la daton de eksvalidiĝo de la konto..."
+
+#: usersetup:522
+#, sh-format
+msgid "Enter password for account"
+msgstr "Tajpu pasvorton por la konto"
+
+#: usersetup:523
+#, sh-format
+msgid "Passwords do not match, please try again..."
+msgstr "La pasvortoj ne kongruas, bonvolu reprovi..."
+
+#: usersetup:526
+#, sh-format
+msgid ""
+"Password is too short (${minlength} chars minimum), please try another one..."
+msgstr ""
+"La pasvorto estas tro mallonga (minimume ${minlength} signoj), bonvolu provi "
+"alian..."
+
+#: usersetup:529
+#, sh-format
+msgid "Enter password again for account"
+msgstr "Retajpu la pasvorton por la konto"
+
+#: usersetup:537
+#, sh-format
+msgid "Failed to set password for account"
+msgstr "Ne eblis agordi pasvorton por la konto"
+
+#: usersetup:556
+#, sh-format
+msgid "Enter the full name of the user"
+msgstr "Tajpu la plenan nomon de la uzanto"
+
+#: usersetup:572
+#, sh-format
+msgid "Office information"
+msgstr "Informoj pri oficejo"
+
+#: usersetup:575
+#, sh-format
+msgid "Enter office information for the user"
+msgstr "Tajpu informojn pri la oficejo de la uzanto"
+
+#: usersetup:594
+#, sh-format
+msgid "Enter the work phone number of the user"
+msgstr "Tajpu la laboran telefonnumeron de la uzanto"
+
+#: usersetup:613
+#, sh-format
+msgid "Enter the home phone number of the user"
+msgstr "Tajpu la hejman telefonnumeron de la uzanto"
+
+#: usersetup:634
+#, sh-format
+msgid "Enter the new group name"
+msgstr "Tajpu la novan nomon de la grupo"
+
+#: usersetup:639
+#, sh-format
+msgid "Failed to rename group"
+msgstr "Ne eblis renomi la grupon"
+
+#: usersetup:644
+#, sh-format
+msgid "Failed to create group"
+msgstr "Ne eblis krei la grupon"
+
+#: usersetup:765
+#, sh-format
+msgid "You cannot delete the account"
+msgstr "Vi ne povas forigi la konton"
+
+#: usersetup:767
+#, sh-format
+msgid "Confirm user deletion"
+msgstr "Konfirmu la forigon de uzanto"
+
+#: usersetup:769 usersetup:837
+#, sh-format
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: usersetup:771
+#, sh-format
+msgid "Are you sure you want to delete user $user?"
+msgstr "Ĉu vi certe volas forigi la uzanton $user?"
+
+#: usersetup:775
+#, sh-format
+msgid "Failed to delete account"
+msgstr "Ne eblis forigi la konton"
+
+#: usersetup:833
+#, sh-format
+msgid "You cannot delete the group"
+msgstr "Vi ne povas forigi la grupon"
+
+#: usersetup:835
+#, sh-format
+msgid "Confirm group deletion"
+msgstr "Konfirmu la forigon de grupo"
+
+#: usersetup:839
+#, sh-format
+msgid "Are you sure you want to delete the $group group?"
+msgstr "Ĉu vi certe volas forigi la grupon $group?"
+
+#: usersetup:843
+#, sh-format
+msgid "Failed to delete group"
+msgstr "Ne eblis forigi la grupon"

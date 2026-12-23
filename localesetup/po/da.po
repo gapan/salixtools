@@ -26,7 +26,7 @@ msgstr "BRUG: localesetup [lokalitet]"
 #: localesetup:23
 #, sh-format
 msgid "EXAMPLE: localesetup en_US"
-msgstr "EKSEMPEL: localesetup da"
+msgstr "EKSEMPEL: localesetup da_DK"
 
 #: localesetup:52
 #, sh-format
@@ -36,7 +36,7 @@ msgstr "FEJL: For mange argumenter"
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Du skal have root-rettigheder for at køre dette"
 
 #: localesetup:70
 #, sh-format

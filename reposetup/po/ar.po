@@ -1,0 +1,133 @@
+# Arabic translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: reposetup:8
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "تحتاج إلى صلاحيات الجذر لتشغيل هذا"
+
+#: reposetup:147
+#, sh-format
+msgid "Select repository mirror"
+msgstr "اختيار مرآة المستودع"
+
+#: reposetup:149
+#, sh-format
+msgid "Select"
+msgstr "حدد"
+
+#: reposetup:150
+#, sh-format
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"Please select your preferred repository mirror. The country code of where "
+"the mirror is located is shown on the right. Your selection will be applied "
+"to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
+msgstr ""
+"المرجو اختيار مرآة المستودع المفضلة. يظهر على اليمين رمز البلد الذي توجد فيه "
+"المرآة. سيطبق اختيارك على الملفين /etc/slapt-get/slapt-getrc و /etc/slapt-"
+"get/slapt-srcrc:"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"WARNING: Any changes you have manually made in the SOURCE lines of those "
+"files will be lost!"
+msgstr ""
+"تحذير: ستفقد كل التغييرات التي أجريتها يدويا في أسطر SOURCE في هذين الملفين!"
+
+#: reposetup:166
+#, sh-format
+msgid "Update package caches?"
+msgstr "تحديث ذاكرة الحزم المؤقتة؟"
+
+#: reposetup:167
+#, sh-format
+msgid "Update"
+msgstr "تحديث"
+
+#: reposetup:168
+#, sh-format
+msgid "Do not update"
+msgstr "عدم التحديث"
+
+#: reposetup:169
+#, sh-format
+msgid "Would you like to update the package and SlackBuild caches now?"
+msgstr "هل تريد تحديث ذاكرة الحزم و SlackBuild المؤقتة الآن؟"
+
+#: reposetup:231
+#, sh-format
+msgid "USAGE:"
+msgstr "استعمال:"
+
+#: reposetup:231
+#, sh-format
+msgid "mirror"
+msgstr "مرآة"
+
+#: reposetup:233
+#, sh-format
+msgid "OPTIONS:"
+msgstr "خيارات:"
+
+#: reposetup:234
+#, sh-format
+msgid "Specify a repository mirror manually"
+msgstr "تحديد مرآة المستودع يدويا"
+
+#: reposetup:235
+#, sh-format
+msgid "Use local mirror list and do not download a new one"
+msgstr "استعمال قائمة المرايا المحلية دون تنزيل قائمة جديدة"
+
+#: reposetup:236
+#, sh-format
+msgid "Do not update/ask for updating the package caches"
+msgstr "عدم تحديث ذاكرة الحزم المؤقتة أو السؤال عن تحديثها"
+
+#: reposetup:237
+#, sh-format
+msgid "Print currently selected mirror"
+msgstr "طباعة المرآة المحددة حاليا"
+
+#: reposetup:238
+#, sh-format
+msgid "This help message"
+msgstr "رسالة المساعدة هذه"
+
+#: reposetup:292
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "خطأ: عدد المعطيات أكثر من اللازم"
+
+#: reposetup:315 reposetup:336
+#, sh-format
+msgid "Refreshing mirror list from"
+msgstr "تحديث قائمة المرايا من"
+
+#: reposetup:322 reposetup:344
+#, sh-format
+msgid "Getting mirror list failed"
+msgstr "تعذر جلب قائمة المرايا"

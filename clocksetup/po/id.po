@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2010-11-30 12:19+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
 "Language-Team: Indonesian (http://app.transifex.com/gapan/salixtools/"
@@ -24,157 +24,167 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Anda memerlukan hak akses root untuk menjalankan ini"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "PENGGUNAAN:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPSI:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "hanya tampilkan dialog konfigurasi jam perangkat keras"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "hanya tampilkan dialog konfigurasi tanggal"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "hanya tampilkan dialog konfigurasi waktu"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "hanya tampilkan dialog konfigurasi zona waktu"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "pesan bantuan ini"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "KESALAHAN: Terlalu banyak argumen"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Keluar"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Konfigurasi jam sistem"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Saat ini jam diatur ke:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Silakan pilih sebuah opsi:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Atur waktu secara manual"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Atur tanggal secara manual"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Atur zona waktu"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Konfigurasikan jam perangkat keras"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Sinkronkan dengan Network Time Protocol (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Penyesuaian jam"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Batal"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Silakan atur waktu..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Penyesuaian tanggal"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Silakan atur tanggal..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Konfigurasi zona waktu"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Silakan pilih zona waktu Anda..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Kesalahan"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Terjadi kesalahan. Waktu tidak disesuaikan."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Penyesuaian jam"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Batal"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Silakan atur waktu..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Penyesuaian tanggal"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Silakan atur tanggal..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Konfigurasi zona waktu"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Silakan pilih zona waktu Anda..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Peringatan"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "Anda sudah menggunakan layanan ntpd dan jam seharusnya sudah benar."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Ya"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Tidak"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Jam perangkat keras diatur ke UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -187,22 +197,12 @@ msgstr ""
 "saat ini (seperti pengaturan kebanyakan PC), maka pilih TIDAK di sini. Jika "
 "Anda tidak yakin apa maksudnya, sebaiknya Anda menjawab TIDAK di sini."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Tidak"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Jam perangkat keras diatur ke waktu lokal"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Ya"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Jam perangkat keras diatur ke UTC"

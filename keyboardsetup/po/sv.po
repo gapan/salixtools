@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Ingemar Karlsson <ingemar@ingk.se>\n"
 "Language-Team: Swedish (http://www.transifex.com/gapan/salixtools/language/"
@@ -37,88 +37,88 @@ msgstr "ALTERNATIV:"
 #: keyboardsetup:66
 #, sh-format
 msgid "a valid keyboard map"
-msgstr "en giltig tangentbords layout"
+msgstr "en giltig tangentbordslayout"
 
 #: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
-msgstr "numlock status, on eller off"
+msgstr "numlock-status, on eller off"
 
 #: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
-msgstr "IBus status, på eller av"
+msgstr "IBus-status, on eller off"
 
 #: keyboardsetup:69
 #, sh-format
 msgid "do not apply changes on the fly, only edit settings files"
-msgstr "verkställ inte ändringar direkt, redigera bara inställnings filen"
+msgstr "verkställ inte ändringar direkt, redigera bara inställningsfilerna"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
 "for a list of valid keymaps"
 msgstr ""
-"FEL: $OPTARG är inte ett giltigt tangentlayout. Du kan titta i "
+"FEL: $OPTARG är inte en giltig tangentbordslayout. Du kan titta i "
 "$salixtoolsdir/keymaps för en lista med giltiga tangentuppsättningar"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "FEL: $OPTARG är inte ett giltigt alternativ."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "FEL: För många argument"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
-msgstr "Tangentbords konfiguration"
+msgstr "Tangentbordskonfiguration"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "Avsluta"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
-msgstr "Välj din önskade tangentbords layout:"
+msgstr "Välj din önskade tangentbordslayout:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
-msgstr "Numlock konfiguration"
+msgstr "Numlock-konfiguration"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "Aktiverad"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "Avaktiverad"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "Vill du ha numlock aktiverad eller avaktiverad som standard?"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
-msgstr "IBus konfiguration"
+msgstr "IBus-konfiguration"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -126,11 +126,10 @@ msgid ""
 "or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
 msgstr ""
-"IBus är en inmatnings plattform för kinesiska, japanska, koreanska och många "
+"IBus är en inmatningsplattform för kinesiska, japanska, koreanska och många "
 "andra språk när du använder en grafisk miljö. Vill du ha det aktiverat eller "
-"inaktiverat vid uppstart?\n"
-"\n"
-"Du måste starta om datorn för att detta ska börja gälla."
+"inaktiverat vid uppstart?\\n\\nDu måste starta om datorn för att detta ska "
+"börja gälla."
 
 #, sh-format
 #~ msgid "the SCIM state, on or off"

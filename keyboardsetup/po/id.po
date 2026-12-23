@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2010-11-30 12:19+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
 "Language-Team: Indonesian (http://app.transifex.com/gapan/salixtools/"
@@ -42,12 +42,12 @@ msgstr "peta keyboard yang valid"
 #: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
-msgstr "status numlock, aktif atau nonaktif"
+msgstr "status numlock, on atau off"
 
 #: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
-msgstr "status IBus, aktif atau nonaktif"
+msgstr "status IBus, on atau off"
 
 #: keyboardsetup:69
 #, sh-format
@@ -55,7 +55,7 @@ msgid "do not apply changes on the fly, only edit settings files"
 msgstr ""
 "jangan terapkan perubahan secara langsung, hanya edit berkas pengaturan"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
@@ -64,63 +64,63 @@ msgstr ""
 "KESALAHAN: $OPTARG bukan peta keyboard yang valid. Anda dapat melihat di "
 "$salixtoolsdir/keymaps untuk daftar peta keyboard yang valid"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "KESALAHAN: $OPTARG bukan opsi yang valid."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "KESALAHAN: Terlalu banyak argumen"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Konfigurasi keyboard"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "Keluar"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "Silakan pilih peta keyboard pilihan Anda:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Konfigurasi numlock"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "Diaktifkan"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "Dinonaktifkan"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr ""
 "Apakah Anda ingin numlock diaktifkan atau dinonaktifkan secara default?"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "Konfigurasi IBus"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -130,9 +130,8 @@ msgid ""
 msgstr ""
 "IBus adalah platform input untuk bahasa Tionghoa, Jepang, Korea, dan banyak "
 "bahasa lainnya saat menggunakan lingkungan grafis. Apakah Anda ingin "
-"mengaktifkan atau menonaktifkannya saat boot?\\\n"
-"\\\n"
-"Anda harus memulai ulang sistem Anda agar ini berlaku."
+"mengaktifkan atau menonaktifkannya saat boot?\\n\\nAnda harus memulai ulang "
+"sistem Anda agar ini berlaku."
 
 #, sh-format
 #~ msgid "the SCIM state, on or off"

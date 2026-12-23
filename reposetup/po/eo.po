@@ -1,0 +1,133 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: reposetup:8
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: reposetup:147
+#, sh-format
+msgid "Select repository mirror"
+msgstr "Elektu deponejan spegulon"
+
+#: reposetup:149
+#, sh-format
+msgid "Select"
+msgstr "Elekti"
+
+#: reposetup:150
+#, sh-format
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"Please select your preferred repository mirror. The country code of where "
+"the mirror is located is shown on the right. Your selection will be applied "
+"to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
+msgstr ""
+"Bonvolu elekti vian preferatan deponejan spegulon. La landokodo de la loko "
+"de la spegulo estas montrata dekstre. Via elekto estos aplikita al la "
+"dosieroj /etc/slapt-get/slapt-getrc kaj /etc/slapt-get/slapt-srcrc:"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"WARNING: Any changes you have manually made in the SOURCE lines of those "
+"files will be lost!"
+msgstr ""
+"AVERTO: Ĉiuj ŝanĝoj, kiujn vi permane faris en la SOURCE-linioj de tiuj "
+"dosieroj, perdiĝos!"
+
+#: reposetup:166
+#, sh-format
+msgid "Update package caches?"
+msgstr "Ĉu ĝisdatigi la pakaĵajn kaŝmemorojn?"
+
+#: reposetup:167
+#, sh-format
+msgid "Update"
+msgstr "Ĝisdatigi"
+
+#: reposetup:168
+#, sh-format
+msgid "Do not update"
+msgstr "Ne ĝisdatigi"
+
+#: reposetup:169
+#, sh-format
+msgid "Would you like to update the package and SlackBuild caches now?"
+msgstr "Ĉu vi volas nun ĝisdatigi la kaŝmemorojn de pakaĵoj kaj SlackBuild-oj?"
+
+#: reposetup:231
+#, sh-format
+msgid "USAGE:"
+msgstr "UZADO:"
+
+#: reposetup:231
+#, sh-format
+msgid "mirror"
+msgstr "spegulo"
+
+#: reposetup:233
+#, sh-format
+msgid "OPTIONS:"
+msgstr "OPCIOJ:"
+
+#: reposetup:234
+#, sh-format
+msgid "Specify a repository mirror manually"
+msgstr "Permane indiki deponejan spegulon"
+
+#: reposetup:235
+#, sh-format
+msgid "Use local mirror list and do not download a new one"
+msgstr "Uzi la lokan liston de speguloj kaj ne elŝuti novan"
+
+#: reposetup:236
+#, sh-format
+msgid "Do not update/ask for updating the package caches"
+msgstr "Ne ĝisdatigi la pakaĵajn kaŝmemorojn kaj ne demandi pri tio"
+
+#: reposetup:237
+#, sh-format
+msgid "Print currently selected mirror"
+msgstr "Montri la nun elektitan spegulon"
+
+#: reposetup:238
+#, sh-format
+msgid "This help message"
+msgstr "Ĉi tiu helpmesaĝo"
+
+#: reposetup:292
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERARO: Tro da argumentoj"
+
+#: reposetup:315 reposetup:336
+#, sh-format
+msgid "Refreshing mirror list from"
+msgstr "Aktualigas la liston de speguloj el"
+
+#: reposetup:322 reposetup:344
+#, sh-format
+msgid "Getting mirror list failed"
+msgstr "Ne eblis akiri la liston de speguloj"

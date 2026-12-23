@@ -22,7 +22,7 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Pro spuštění musíte mít root oprávnění."
+msgstr "Pro spuštění musíte mít root oprávnění"
 
 #: servicesetup:59
 #, sh-format
@@ -47,4 +47,4 @@ msgstr "Vybrané služby budou spuštěny při startu systému:"
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "služba $service "
+msgstr "služba $service"

@@ -42,7 +42,7 @@ msgstr "U heeft root privileges nodig om dit te draaien"
 #: localesetup:70
 #, sh-format
 msgid "Setting locale to $locale"
-msgstr "Instellen van locale tot $locale"
+msgstr "Locale wordt ingesteld op $locale"
 
 #: localesetup:73
 #, sh-format
@@ -52,7 +52,7 @@ msgstr "FOUT: $newlocale is geen geldige locale"
 #: localesetup:118
 #, sh-format
 msgid "System language configuration"
-msgstr "Systeemtaal configuratie"
+msgstr "Systeemtaalconfiguratie"
 
 #: localesetup:120
 #, sh-format

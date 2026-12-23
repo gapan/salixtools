@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2020-06-26 12:35+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -22,159 +22,169 @@ msgstr ""
 #: clocksetup:7
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
+msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "उपयोग :"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "विकल्प :"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "केवल हार्डवेयर घड़ी विन्यास विंडो दिखाएँ"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "केवल दिनांक विन्यास विंडो दिखाएँ"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "केवल समय विन्यास विंडो दिखाएँ"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "केवल समय क्षेत्र विन्यास विंडो दिखाएँ"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "यह सहायता संदेश"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "त्रुटि : अनावश्यक मानदंड"
+msgstr "त्रूटि : अनावश्यक मानदंड"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "ठीक है"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "बंद करें"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "सिस्टम घड़ी विन्यास"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "वर्तमान में घड़ी, इस पर सेट है :"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "कृपया एक विकल्प चुनें :"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "समय मैनुअल रूप से सेट करें"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "दिनांक मैनुअल रूप से सेट करें"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "समय क्षेत्र सेट करें"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "हार्डवेयर घड़ी विन्यस्त करें"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "नेटवर्क समय प्रोटोकॉल (एनटीपी) द्वारा समकालीन करें"
 
-#: clocksetup:167
+#: clocksetup:191
+#, sh-format
+msgid "Error"
+msgstr "त्रूटि"
+
+#: clocksetup:193
+#, sh-format
+msgid "Something went wrong. Time was not adjusted."
+msgstr "त्रूटि हुई। समय समायोजित नहीं हो सका।"
+
+#: clocksetup:199
 #, sh-format
 msgid "Clock adjustment"
 msgstr "घड़ी समायोजन"
 
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
 #, sh-format
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: clocksetup:171
+#: clocksetup:203
 #, sh-format
 msgid "Please set the time..."
 msgstr "कृपया समय सेट करें ..."
 
-#: clocksetup:188
+#: clocksetup:225
 #, sh-format
 msgid "Date adjustment"
 msgstr "दिनांक समायोजन"
 
-#: clocksetup:192
+#: clocksetup:229
 #, sh-format
 msgid "Please set the date..."
 msgstr "कृपया दिनांक सेट करें ..."
 
-#: clocksetup:212
+#: clocksetup:254
 #, sh-format
 msgid "Time zone configuration"
 msgstr "समय क्षेत्र विन्यास"
 
-#: clocksetup:214
+#: clocksetup:256
 #, sh-format
 msgid "Please select your time zone..."
 msgstr "कृपया समय क्षेत्र चुनें ..."
 
-#: clocksetup:238
-#, sh-format
-msgid "Error"
-msgstr "त्रुटि"
-
-#: clocksetup:240
-#, sh-format
-msgid "Something went wrong. Time was not adjusted."
-msgstr "त्रुटि हुई। समय समायोजित नहीं हो सका।"
-
-#: clocksetup:244
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "चेतावनी"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "एनटीपीडी सेवा पहले से ही कार्यरत है अतः घड़ी ठीक है।"
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "हाँ"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "नहीं"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "हार्डवेयर घड़ी UTC पर सेट करें?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -186,22 +196,12 @@ msgstr ""
 "चिन्हित करें। यदि हार्डवेयर घड़ी स्थानीय समय के अनुरूप सेट हो (अधिकतर कंप्यूटर इसी रूप में सेट "
 "होते हैं) तो यहाँ 'नहीं' चिन्हित करें। संशय की स्थिति में 'नहीं' चिन्हित करें।"
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "नहीं"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "हार्डवेयर घड़ी स्थानीय समय के अनुरूप सेट है"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "हाँ"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "हार्डवेयर घड़ी UTC के अनुरूप सेट है"

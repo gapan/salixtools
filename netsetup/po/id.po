@@ -21,7 +21,7 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Anda memerlukan hak akses root untuk menjalankan ini"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
@@ -174,7 +174,7 @@ msgid ""
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
 "Jika Anda memiliki kartu jaringan internal dan alamat IP, gateway, serta DNS "
-"yang ditetapkan, gunakan pilihan 'IP statis' untuk memasukkan nilai-nilai "
+"yang ditetapkan, gunakan pilihan 'static IP' untuk memasukkan nilai-nilai "
 "tersebut."
 
 #: netsetup:660

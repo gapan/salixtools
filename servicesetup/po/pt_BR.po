@@ -47,4 +47,4 @@ msgstr "Os serviços selecionados serão iniciados na hora do boot:"
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "O serviço do $service"
+msgstr "O serviço $service"

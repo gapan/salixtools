@@ -1,0 +1,686 @@
+# Romanian translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2;\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "Aveți nevoie de privilegii root pentru a rula aceasta"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "Adresa IP introdusă nu este validă."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr ""
+"Trebuie să fie $ArG2 grupuri de numere separate prin puncte, de exemplu:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "Vă rugăm să corectați greșelile din IP."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "IP NEVALID"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "Înapoi"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "Vă rugăm să introduceți o adresă IPv6 validă."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "NICIO ADRESĂ IPv4"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Niciun IP specificat în intrarea:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "MASCĂ DE REȚEA NEVALIDĂ"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Mască de rețea nevalidă în intrarea:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Măștile de rețea valide sunt între 1 și 32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "NICIO ADRESĂ IPv6"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "PREFIX NEVALID"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Prefix nevalid specificat în intrarea:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Prefixele valide sunt între 1 și 128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "ID VLAN"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Acesta nu pare un ID VLAN valid."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "Mai întâi, avem nevoie de numele pe care doriți să-l dați gazdei."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "Acum e necesar doar numele de bază al gazdei, fără domeniu."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "Introduceți numele gazdei:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "INTRODUCEȚI NUMELE GAZDEI"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "Ieșire"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "Acum avem nevoie de numele de domeniu al acestui calculator, ca:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "Nu puneți un '.' la început"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "Introduceți numele de domeniu pentru"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "INTRODUCEȚI DOMENIUL"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr "Unele rețele avansate necesită un ID VLAN pentru conectarea la rețea."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "Doriți să configurați acum un ID VLAN?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "Dacă nu sunteți sigur că aveți nevoie de un ID VLAN, alegeți 'Nu'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "CONECTARE PRIN VLAN"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "Omite"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "Introduceți ID-ul VLAN folosit în rețea:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "TIP DE CONFIGURARE PENTRU"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "Acum trebuie să știm cum se conectează calculatorul la rețea."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"Dacă aveți o placă de rețea internă și adresă IP, gateway și DNS atribuite, "
+"alegeți 'static IP' pentru a introduce aceste valori."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"Dacă adresa IP este atribuită de un server DHCP (folosit de obicei de "
+"modemuri de cablu și servicii DSL), alegeți 'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"Alegeți 'NetworkManager' dacă doriți ca daemonul NetworkManager să "
+"gestioneze automat interfețele de rețea cu fir și fără fir (e simplu și de "
+"obicei funcționează)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"Rețelele IPv6 pot folosi și SLAAC (Stateless Address Autoconfiguration) "
+"pentru a atribui o adresă pe baza Router Advertisements."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "Dacă nu aveți placă de rețea, alegeți 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "Ce tip de configurare a rețelei doriți?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "Folosește IP static pentru configurarea ethernet"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "Folosește server DHCP pentru configurarea ethernet"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "Autoconfigurare rețea cu NetworkManager"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "Folosește SLAAC pentru ethernet (doar IPv6)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "Conexiune loopback (modem sau fără rețea)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "Alegeți tipul de DHCP pentru configurarea rețelei."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"Alegeți 'DHCPv4' pentru o rețea IPv4 (este cel mai comun tip de rețea și "
+"alegerea sigură)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"Alegeți 'DHCPv6' pentru o rețea doar IPv6, sau 'Ambele' pentru a încerca să "
+"configurați ambele tipuri."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "ALEGEȚI TIPUL DHCP"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "Rețea bazată pe IPv4, fără configurare IPv6"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "Rețea bazată pe IPv6, fără configurare IPv4"
+
+#: netsetup:704
+msgid "Both"
+msgstr "Ambele"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "O combinație de rețele IPv4 și IPv6"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr "Unii furnizori cer setarea numelui de gazdă DHCP pentru conectare."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"În acest caz, v-au atribuit un nume de gazdă, de forma CC-NUMBER-A (depinde "
+"de ISP)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "Dacă ați primit un nume de gazdă DHCP, introduceți-l mai jos."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr "Dacă nu aveți, lăsați câmpul gol sau alegeți 'Omite'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "NUME DE GAZDĂ DHCP"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "Introduceți adresele IPv4 ale acestei gazde."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"Puteți da una sau mai multe adrese IPv4, separate prin spații, cu mască, în "
+"formatul:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "adresă IP"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "mască CIDR"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "De exemplu:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "sau"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "Masca 255.255.255.0 în stil vechi echivalează cu 24 în stil CIDR."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "Dacă nu se specifică masca, se folosește implicit 24."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "Prima adresă introdusă va fi adresa IPv4 principală a gazdei."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr "Dacă nu doriți o adresă IPv4 statică, lăsați gol sau alegeți 'Omite'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "INTRODUCEȚI ADRESELE IPv4"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "INTRODUCEȚI ADRESA GATEWAY IPv4"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "Introduceți adresa gateway-ului IPv4 din rețeaua dvs., de exemplu:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Dacă nu aveți un gateway IPv4 în rețea, lăsați gol sau alegeți 'Omite'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "Introduceți adresa gateway IPv4:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "INTRODUCEȚI ADRESELE IPv6"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "Introduceți adresele IPv6 ale acestei gazde."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"Puteți da una sau mai multe adrese IPv6, separate prin spații, cu prefix, în "
+"formatul:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "prefix"
+
+#: netsetup:830
+msgid "For example"
+msgstr "De exemplu"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "Dacă nu se specifică prefixul, se folosește implicit 64."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"Dacă nu doriți o adresă IPv6 statică sau nu știți ce să puneți, lăsați gol "
+"sau alegeți 'Omite'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "INTRODUCEȚI ADRESA GATEWAY IPv6"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "Introduceți adresa gateway-ului IPv6 din rețeaua dvs., de exemplu:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Dacă nu aveți un gateway IPv6 în rețea, lăsați gol sau alegeți 'Omite'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "Introduceți adresa gateway IPv6:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "NICIO ADRESĂ IP"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"Nu ați configurat nicio adresă IP pentru această gazdă. Sigur continuați "
+"fără IP-uri?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "FOLOSIȚI UN SERVER DE NUME?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "Veți accesa un server de nume?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "ADRESA IP A SERVERULUI DE NUME"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "Dați adresa IP a serverului de nume de folosit, de exemplu"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "Puteți adăuga ulterior alte servere DNS modificând"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "Server de nume principal de folosit:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "CĂUTAȚI PLACA DE REȚEA?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"Dacă doriți, putem verifica ce fel de placă de rețea aveți în calculator, "
+"iar dacă găsim una, creăm un script /etc/rc.d/rc.netdevice care să încarce "
+"modulul ei la pornire. Există un mic risc ca detectarea să provoace "
+"probleme, dar aproape mereu funcționează. Dacă preferați să configurați "
+"manual sistemul, puteți omite detectarea și modifica ulterior /etc/rc.d/rc."
+"modules sau /etc/modules.conf ca să încarce modulul potrivit."
+
+#: netsetup:988
+msgid "probe"
+msgstr "caută"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "caută plăci de rețea de configurat"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "omite"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "omite căutarea;  modifică apoi /etc/rc.d/rc.modules"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "PLACĂ DETECTATĂ"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "A fost detectată o placă de rețea care folosește modulul $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "NICIO PLACĂ DETECTATĂ"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"Ne pare rău, dar nu s-a putut detecta nicio placă de rețea în sistem. Unele "
+"plăci (ca NE2000 non-PCI) au nevoie de adresa I/O și nu pot fi detectate în "
+"siguranță. Va trebui să configurați placa mai târziu, modificând /etc/rc.d/"
+"rc.modules sau recompilând kernelul."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "CONFIGURARE REȚEA FINALIZATĂ"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "Rețeaua este acum configurată să folosească loopback:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "Adrese IP"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr ""
+"Este corect?  Apăsați 'Da' pentru a continua sau 'Nu' pentru a renunța."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"Rețeaua este acum configurată să folosească NetworkManager pentru "
+"gestionarea rețelelor cu fir și fără fir."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"Pentru a configura rețele fără fir și a vedea starea, adăugați în spațiul de "
+"lucru widgetul Network Management din panoul de control."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Este corect?  Apăsați 'Da' pentru a confirma sau 'Nu' pentru a renunța."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "Sistemul este acum setat să autoconfigureze o adresă IP IPv6:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "Nume gazdă"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "Nume domeniu"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "niciunul"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "folosește IPv6 SLAAC"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "Server de nume"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Dacă e corect, apăsați 'Da' pentru a confirma sau 'Nu' pentru a renunța."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "CONFIRMAȚI CONFIGURAREA REȚELEI"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "Acceptă"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "Modifică"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "Renunță"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "Acestea sunt setările introduse."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "Pentru a le accepta și a încheia configurarea rețelei, apăsați ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"Dacă trebuie să faceți modificări, le puteți face acum cu 'Modifică' (sau "
+"puteți reconfigura mai târziu cu 'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "Nume domeniu"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "Adrese IPv4"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "Gateway IPv4"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "Adrese IPv6"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "Gateway IPv6"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "CONFIRMAȚI CONFIGURAREA"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "Rețeaua este acum configurată să folosească DHCP"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "Nume gazdă DHCP"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "folosește server DHCP"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "Mască și prefix"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "Gateway-uri"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr ""
+"Este corect?  Apăsați 'Da' pentru a continua sau 'Nu' pentru a reconfigura."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "Setări acceptate.  Configurarea de bază a rețelei este completă."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"Setări abandonate.  Rulați din nou comanda 'netsetup' dacă trebuie să "
+"reconfigurați setările de rețea."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "CONFIGURAȚI REȚEAUA?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "Doriți să configurați rețeaua?"

@@ -28,160 +28,165 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Bunu çalıştırmak için root yetkilerine sahip olmanız gerekmektedir"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
-msgstr ""
+msgstr "Girdiğiniz IP adresi geçerli değil."
 
 #: netsetup:433
 #, sh-format
 msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
-msgstr ""
+msgstr "Noktalarla ayrılmış $ArG2 sayı grubu olmalıdır, örneğin:"
 
 #: netsetup:436
 msgid "Please correct any mistakes in the IP."
-msgstr ""
+msgstr "Lütfen IP adresindeki hataları düzeltin."
 
 #: netsetup:438 netsetup:455
 msgid "INVALID IP"
-msgstr ""
+msgstr "GEÇERSİZ IP"
 
 #: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
 msgid "Back"
-msgstr ""
+msgstr "Geri"
 
 #: netsetup:458
 msgid "Please enter a valid IPv6 address."
-msgstr ""
+msgstr "Lütfen geçerli bir IPv6 adresi girin."
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr ""
+msgstr "IPv4 ADRESİ YOK"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
-msgstr ""
+msgstr "Şu girdide IP belirtilmemiş:"
 
 #: netsetup:482
 msgid "INVALID NETMASK"
-msgstr ""
+msgstr "GEÇERSİZ AĞ MASKESİ"
 
 #: netsetup:483
 msgid "Invalid netmask specified for entry:"
-msgstr ""
+msgstr "Şu girdide geçersiz ağ maskesi belirtilmiş:"
 
 #: netsetup:484
 msgid "Valid netmasks will be in the range 1-32."
-msgstr ""
+msgstr "Geçerli ağ maskeleri 1-32 aralığındadır."
 
 #: netsetup:502
 msgid "NO IPv6 ADDRESSES"
-msgstr ""
+msgstr "IPv6 ADRESİ YOK"
 
 #: netsetup:515
 msgid "INVALID PREFIX"
-msgstr ""
+msgstr "GEÇERSİZ ÖNEK"
 
 #: netsetup:516
 msgid "Invalid prefix specified for entry:"
-msgstr ""
+msgstr "Şu girdide geçersiz önek belirtilmiş:"
 
 #: netsetup:517
 msgid "Valid prefixes will be in the range 1-128."
-msgstr ""
+msgstr "Geçerli önekler 1-128 aralığındadır."
 
 #: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
 #: netsetup:1142
 msgid "VLAN ID"
-msgstr ""
+msgstr "VLAN kimliği"
 
 #: netsetup:533
 msgid "That doesn't appear to be a valid VLAN ID."
-msgstr ""
+msgstr "Bu geçerli bir VLAN kimliğine benzemiyor."
 
 #: netsetup:578
 msgid "First, we'll need the name you'd like to give your host."
-msgstr ""
+msgstr "Önce makinenize vermek istediğiniz ada ihtiyacımız var."
 
 #: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
-msgstr ""
+msgstr "Şimdilik yalnızca temel makine adı gerekli, alan adı değil."
 
 #: netsetup:582
 msgid "Enter hostname:"
-msgstr ""
+msgstr "Makine adını girin:"
 
 #: netsetup:583
 msgid "ENTER HOSTNAME"
-msgstr "MAKİNA ADINI GİRİN"
+msgstr "MAKİNE ADINI GİRİN"
 
 #: netsetup:583 netsetup:604 netsetup:675 netsetup:701
 msgid "Exit"
-msgstr ""
+msgstr "Çıkış"
 
 #: netsetup:598
 msgid "Now, we need the domain name for this machine, such as:"
-msgstr ""
+msgstr "Şimdi bu makine için alan adı gerekiyor, örneğin:"
 
 #: netsetup:600
 msgid "Do not supply a leading '.'"
-msgstr ""
+msgstr "Başına '.' koymayın"
 
 #: netsetup:602
 msgid "Enter domain name for"
-msgstr ""
+msgstr "Alan adı girilecek makine:"
 
 #: netsetup:604
 msgid "ENTER DOMAINNAME"
-msgstr ""
+msgstr "ALAN ADINI GİRİN"
 
 #: netsetup:617
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
 msgstr ""
+"Bazı gelişmiş ağ kurulumlarında ağa bağlanmak için bir VLAN kimliği gerekir."
 
 #: netsetup:619
 msgid "Do you wish to configure a VLAN ID now?"
-msgstr ""
+msgstr "Şimdi bir VLAN kimliği yapılandırmak ister misiniz?"
 
 #: netsetup:621
 msgid "Unless you are sure you require a VLAN ID, select 'No'."
-msgstr ""
+msgstr "VLAN kimliği gerektiğinden emin değilseniz 'Hayır'ı seçin."
 
 #: netsetup:622
 msgid "CONNECT VIA VLAN"
-msgstr ""
+msgstr "VLAN ÜZERİNDEN BAĞLAN"
 
 #: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
 #: netsetup:860 netsetup:927
 msgid "Skip"
-msgstr ""
+msgstr "Atla"
 
 #: netsetup:634
 msgid "Enter the VLAN ID used on this network:"
-msgstr ""
+msgstr "Bu ağdaki VLAN kimliğini girin:"
 
 #: netsetup:654
 msgid "CONFIGURATION TYPE FOR"
-msgstr ""
+msgstr "YAPILANDIRMA TÜRÜ:"
 
 #: netsetup:657
 msgid "Now we need to know how your machine connects to the network."
-msgstr ""
+msgstr "Şimdi makinenizin ağa nasıl bağlandığını bilmemiz gerekiyor."
 
 #: netsetup:659
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
+"Dahili bir ağ kartınız ve size atanmış IP adresi, ağ geçidi ve DNS varsa, bu "
+"değerleri girmek için 'static IP' seçeneğini kullanın."
 
 #: netsetup:660
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
 msgstr ""
+"IP adresiniz bir DHCP sunucusu tarafından atanıyorsa (kablo modem ve DSL "
+"hizmetlerinde yaygındır) 'DHCP'yi seçin."
 
 #: netsetup:662
 msgid ""
@@ -189,20 +194,25 @@ msgid ""
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
 msgstr ""
+"Kablolu ve kablosuz ağ arayüzlerinizi NetworkManager servisinin otomatik "
+"yönetmesini istiyorsanız 'NetworkManager'ı seçin (basittir ve genellikle "
+"çalışır)."
 
 #: netsetup:663
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
 msgstr ""
+"IPv6 ağları, yönlendirici duyurularına göre adres atamak için SLAAC "
+"(durumsuz adres otomatik yapılandırması) da kullanabilir."
 
 #: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
-msgstr ""
+msgstr "Ağ kartınız yoksa 'loopback' seçeneğini seçin."
 
 #: netsetup:666
 msgid "Which type of network setup would you like?"
-msgstr ""
+msgstr "Nasıl bir ağ kurulumu istiyorsunuz?"
 
 #: netsetup:678
 msgid "Use a static IP address to configure ethernet"
@@ -210,7 +220,7 @@ msgstr "Etherneti yapılandırmak için sabit IP adresi kullan"
 
 #: netsetup:679
 msgid "Use a DHCP server to configure ethernet"
-msgstr "Etherneti yapılandırmak için bir DHCP sunucu kullan"
+msgstr "Etherneti yapılandırmak için bir DHCP sunucusu kullan"
 
 #: netsetup:680
 msgid "Autoconfigure network using NetworkManager"
@@ -218,7 +228,7 @@ msgstr "NetworkManager kullanarak ağı otomatik yapılandır"
 
 #: netsetup:681
 msgid "Use SLAAC to configure ethernet (IPv6 only)"
-msgstr ""
+msgstr "Etherneti yapılandırmak için SLAAC kullan (yalnız IPv6)"
 
 #: netsetup:682
 msgid "Set up a loopback connection (modem or no net)"
@@ -226,195 +236,205 @@ msgstr "Bir loopback bağlantısı ayarla (modem ya da ağ yok)"
 
 #: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
-msgstr ""
+msgstr "Lütfen ağınızı yapılandırmak için kullanılacak DHCP türünü seçin."
 
 #: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
 msgstr ""
+"IPv4 ağı için 'DHCPv4'ü seçin (en yaygın ağ türüdür ve güvenli seçimdir)."
 
 #: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
 msgstr ""
+"Yalnız IPv6 ağı için 'DHCPv6'yı, her iki ağ türünü kurmayı denemek için "
+"'İkisi'ni seçin."
 
 #: netsetup:700
 msgid "SELECT DHCP TYPE"
-msgstr ""
+msgstr "DHCP TÜRÜNÜ SEÇİN"
 
 #: netsetup:702
 msgid "An IPv4 based network, with no IPv6 configuration"
-msgstr ""
+msgstr "IPv6 yapılandırması olmayan, IPv4 tabanlı bir ağ"
 
 #: netsetup:703
 msgid "An IPv6 based network, with no IPv4 configuration"
-msgstr ""
+msgstr "IPv4 yapılandırması olmayan, IPv6 tabanlı bir ağ"
 
 #: netsetup:704
 msgid "Both"
-msgstr ""
+msgstr "İkisi"
 
 #: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
-msgstr ""
+msgstr "IPv4 ve IPv6 ağlarının birleşimi"
 
 #: netsetup:719
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
 msgstr ""
+"Bazı ağ sağlayıcıları bağlanmak için DHCP makine adının ayarlanmasını ister."
 
 #: netsetup:720
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
 msgstr ""
+"Öyleyse makinenize CC-NUMBER-A benzeri bir makine adı atamışlardır (bu, "
+"ISS'nize bağlıdır)."
 
 #: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
-msgstr ""
+msgstr "Size bir DHCP makine adı atandıysa lütfen aşağıya girin."
 
 #: netsetup:722
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
-msgstr ""
+msgstr "DHCP makine adınız yoksa boş bırakın veya 'Atla'yı seçin."
 
 #: netsetup:723
 msgid "SET DHCP HOSTNAME"
-msgstr "DHCP MAKİNAADI AYARLA"
+msgstr "DHCP MAKİNE ADINI AYARLA"
 
 #: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
-msgstr ""
+msgstr "Bu makinenin IPv4 adreslerini girin."
 
 #: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
-msgstr ""
+msgstr "Boşlukla ayrılmış bir veya daha çok IPv4 adresini ağ maskesiyle yazın:"
 
 #: netsetup:756 netsetup:829
 msgid "IP address"
-msgstr ""
+msgstr "IP adresi"
 
 #: netsetup:756
 msgid "CIDR netmask"
-msgstr ""
+msgstr "CIDR ağ maskesi"
 
 #: netsetup:757
 msgid "For example:"
-msgstr ""
+msgstr "Örneğin:"
 
 #: netsetup:759 netsetup:831
 msgid "or"
-msgstr ""
+msgstr "veya"
 
 #: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
-msgstr ""
+msgstr "Eski biçim 255.255.255.0 ağ maskesi, CIDR biçiminde 24'e denktir."
 
 #: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
-msgstr ""
+msgstr "Ağ maskesi belirtilmezse varsayılan olarak 24 kullanılır."
 
 #: netsetup:763
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
-msgstr ""
+msgstr "Girilen ilk adres bu makinenin birincil IPv4 adresi olur."
 
 #: netsetup:764
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
-msgstr ""
+msgstr "Sabit bir IPv4 adresi istemiyorsanız boş bırakın veya 'Atla'yı seçin."
 
 #: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
-msgstr ""
+msgstr "IPv4 ADRESLERİNİ GİRİN"
 
 #: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv4 AĞ GEÇİDİ ADRESİNİ GİRİN"
 
 #: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
-msgstr ""
+msgstr "Ağınızdaki IPv4 ağ geçidinin adresini girin, örneğin:"
 
 #: netsetup:796
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "Ağınızda IPv4 ağ geçidi yoksa boş bırakın veya 'Atla'yı seçin."
 
 #: netsetup:798
 msgid "Enter IPv4 gateway address:"
-msgstr ""
+msgstr "IPv4 ağ geçidi adresini girin:"
 
 #: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
-msgstr ""
+msgstr "IPv6 ADRESLERİNİ GİRİN"
 
 #: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
-msgstr ""
+msgstr "Bu makinenin IPv6 adreslerini girin."
 
 #: netsetup:828
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
-msgstr ""
+msgstr "Boşlukla ayrılmış bir veya daha çok IPv6 adresini önekiyle yazın:"
 
 #: netsetup:829
 msgid "prefix"
-msgstr ""
+msgstr "önek"
 
 #: netsetup:830
 msgid "For example"
-msgstr ""
+msgstr "Örneğin"
 
 #: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
-msgstr ""
+msgstr "Önek belirtilmezse varsayılan olarak 64 kullanılır."
 
 #: netsetup:834
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
 msgstr ""
+"Sabit IPv6 adresi istemiyor veya ne yazacağınızı bilmiyorsanız boş bırakın "
+"ya da 'Atla'yı seçin."
 
 #: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv6 AĞ GEÇİDİ ADRESİNİ GİRİN"
 
 #: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
-msgstr ""
+msgstr "Ağınızdaki IPv6 ağ geçidinin adresini girin, örneğin:"
 
 #: netsetup:864
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "Ağınızda IPv6 ağ geçidi yoksa boş bırakın veya 'Atla'yı seçin."
 
 #: netsetup:866
 msgid "Enter IPv6 gateway address:"
-msgstr ""
+msgstr "IPv6 ağ geçidi adresini girin:"
 
 #: netsetup:890
 msgid "NO IP ADDRESSES"
-msgstr ""
+msgstr "IP ADRESİ YOK"
 
 #: netsetup:891
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
 msgstr ""
+"Bu makine için hiç IP adresi yapılandırmadınız. IP olmadan devam etmek "
+"istediğinizden emin misiniz?"
 
 #: netsetup:904
 msgid "USE A NAMESERVER?"
-msgstr "BİR İSİM SUNUCUSU KULLAN?"
+msgstr "İSİM SUNUCUSU KULLANILSIN MI?"
 
 #: netsetup:904
 msgid "Will you be accessing a nameserver?"
@@ -422,23 +442,23 @@ msgstr "Bir isim sunucusuna erişecek misiniz?"
 
 #: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
-msgstr ""
+msgstr "İSİM SUNUCUSU IP ADRESİNİ GİRİN"
 
 #: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
-msgstr ""
+msgstr "Kullanılacak isim sunucusunun IP adresini girin, örneğin"
 
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
-msgstr ""
+msgstr "Sonradan başka DNS sunucuları eklemek için düzenleyin:"
 
 #: netsetup:934
 msgid "Primary name server to use:"
-msgstr ""
+msgstr "Kullanılacak birincil isim sunucusu:"
 
 #: netsetup:980
 msgid "PROBE FOR NETWORK CARD?"
-msgstr "AĞ KARTI ARAŞTIR?"
+msgstr "AĞ KARTI ARANSIN MI?"
 
 #: netsetup:980
 msgid ""
@@ -450,17 +470,17 @@ msgid ""
 "etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
 msgstr ""
-"Eğer isterseniz, makinanızda hangi tür bir ağ kartınız olduğuna bakabiliriz, "
+"Eğer isterseniz, makinenizde hangi tür bir ağ kartınız olduğuna bakabiliriz, "
 "ve eğer bir tane bulursak önyükleme zamanında bunun için modülün yüklenmesi "
 "için bir /etc/rc.d/rc.netdevice betiği oluşturabiliriz. İncelemenin probleme "
-"yol açmasıla ilgili küçük bir tehlike vardır, fakat çoğunlukla iyi çalışır. "
+"yol açmasıyla ilgili küçük bir tehlike vardır, fakat çoğunlukla iyi çalışır. "
 "Eğer bunun yerine sisteminizi elle yapılandırırsanız, inceleme aşamasını "
 "geçebilirsiniz ve /etc/rc.d/rc.modules veya /etc/modules.conf dosyasını "
-"sonradan doru modülü yüklemesi için düzenleyebilirsiniz."
+"sonradan doğru modülü yüklemesi için düzenleyebilirsiniz."
 
 #: netsetup:988
 msgid "probe"
-msgstr ""
+msgstr "araştır"
 
 #: netsetup:988
 msgid "look for network cards to set up"
@@ -468,11 +488,11 @@ msgstr "kurulacak ağ kartı ara"
 
 #: netsetup:989 netsetup:996
 msgid "skip"
-msgstr ""
+msgstr "atla"
 
 #: netsetup:989
 msgid "skip probe;  edit /etc/rc.d/rc.modules later"
-msgstr "araştırmayı geç; sonra /etc/rc.d/rc.modules ü değiştir"
+msgstr "araştırmayı geç; sonra /etc/rc.d/rc.modules'ü düzenle"
 
 #: netsetup:1002 netsetup:1019
 msgid "CARD DETECTED"
@@ -494,10 +514,10 @@ msgid ""
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
 msgstr ""
-"Üzgünüz, fakat sisteminiz üzerinde hiç bir ağ kartı incelenemedi. Bazı "
-"kartlar (PCI-olmayan NE2000s gibi) kullanılacak I/O adresi ile verilmeli ve "
-"güvenli olarak incelenemezler. Daha sonra kartı yapılandırmak için /etc/rc.d/"
-"rc.modules ü düzenlemeli ya da çekirdeği yeniden derlemelisiniz."
+"Üzgünüz, fakat sisteminizde hiçbir ağ kartı algılanamadı. Bazı kartlar (PCI "
+"olmayan NE2000s gibi) kullanılacak I/O adresi ile verilmeli ve güvenli "
+"olarak incelenemezler. Daha sonra kartı yapılandırmak için /etc/rc.d/rc."
+"modules dosyasını düzenlemeli ya da çekirdeği yeniden derlemelisiniz."
 
 #: netsetup:1038 netsetup:1049 netsetup:1059
 msgid "NETWORK SETUP COMPLETE"
@@ -505,59 +525,63 @@ msgstr "AĞ KURULUMU TAMAMLANDI"
 
 #: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
-msgstr ""
+msgstr "Ağ sisteminiz artık loopback kullanacak şekilde yapılandırıldı:"
 
 #: netsetup:1041 netsetup:1064 netsetup:1144
 msgid "IP addresses"
-msgstr ""
+msgstr "IP adresleri"
 
 #: netsetup:1043
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
-msgstr ""
+msgstr "Bu doğru mu?  Devam etmek için 'Evet'e, vazgeçmek için 'Hayır'a basın."
 
 #: netsetup:1050
 msgid ""
 "Your networking system is now configured to use NetworkManager for wired and "
 "wireless network management."
 msgstr ""
+"Ağ sisteminiz artık kablolu ve kablosuz ağ yönetimi için NetworkManager "
+"kullanacak şekilde yapılandırıldı."
 
 #: netsetup:1051
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
 msgstr ""
+"Kablosuz ağları kurmak ve durumu görmek için masaüstünüze Ağ Yönetimi "
+"denetim paneli parçacığını ekleyin."
 
 #: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
-msgstr ""
+msgstr "Bu doğru mu?  Onaylamak için 'Evet'e, vazgeçmek için 'Hayır'a basın."
 
 #: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr ""
+msgstr "Sisteminiz artık bir IPv6 adresini otomatik yapılandıracak:"
 
 #: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
-msgstr ""
+msgstr "Makine adı"
 
 #: netsetup:1062
 msgid "Domain name"
-msgstr ""
+msgstr "Alan adı"
 
 #: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
 msgid "none"
-msgstr ""
+msgstr "yok"
 
 #: netsetup:1064
 msgid "use IPv6 SLAAC"
-msgstr ""
+msgstr "IPv6 SLAAC kullan"
 
 #: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
 msgid "Nameserver"
-msgstr ""
+msgstr "İsim sunucusu"
 
 #: netsetup:1067
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
-msgstr ""
+msgstr "Bu doğruysa onaylamak için 'Evet'e, vazgeçmek için 'Hayır'a basın."
 
 #: netsetup:1074
 msgid "CONFIRM NETWORK SETUP"
@@ -565,78 +589,81 @@ msgstr "AĞ KURULUMUNU DOĞRULA"
 
 #: netsetup:1075
 msgid "Accept"
-msgstr ""
+msgstr "Kabul"
 
 #: netsetup:1076
 msgid "Edit"
-msgstr ""
+msgstr "Düzenle"
 
 #: netsetup:1077
 msgid "Abandon"
-msgstr ""
+msgstr "Vazgeç"
 
 #: netsetup:1079
 msgid "These are the settings you have entered."
-msgstr ""
+msgstr "Girdiğiniz ayarlar bunlardır."
 
 #: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
-msgstr ""
+msgstr "Kabul edip ağ kurulumunu tamamlamak için ENTER'a basın."
 
 #: netsetup:1081
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
 msgstr ""
+"Değişiklik yapmanız gerekiyorsa şimdi 'Düzenle' ile yapabilirsiniz (veya "
+"sonra 'netsetup' ile yeniden yapılandırabilirsiniz)."
 
 #: netsetup:1085 netsetup:1098 netsetup:1141
 msgid "Domain Name"
-msgstr ""
+msgstr "Alan Adı"
 
 #: netsetup:1087 netsetup:1104
 msgid "IPv4 Addresses"
-msgstr ""
+msgstr "IPv4 Adresleri"
 
 #: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
-msgstr ""
+msgstr "IPv4 Ağ Geçidi"
 
 #: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
-msgstr ""
+msgstr "IPv6 Adresleri"
 
 #: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
-msgstr ""
+msgstr "IPv6 Ağ Geçidi"
 
 #: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
-msgstr "KURULUM TAMAMLANDI DOĞRULA"
+msgstr "KURULUMUN TAMAMLANDIĞINI DOĞRULA"
 
 #: netsetup:1138
 #, sh-format
 msgid "Your networking system is now configured to use DHCP"
-msgstr ""
+msgstr "Ağ sisteminiz artık DHCP kullanacak şekilde yapılandırıldı"
 
 #: netsetup:1143
 msgid "DHCP hostname"
-msgstr ""
+msgstr "DHCP makine adı"
 
 #: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
-msgstr ""
+msgstr "DHCP sunucusu kullan"
 
 #: netsetup:1145
 msgid "Netmask & Prefix"
-msgstr ""
+msgstr "Ağ Maskesi ve Önek"
 
 #: netsetup:1146
 msgid "Gateways"
-msgstr ""
+msgstr "Ağ Geçitleri"
 
 #: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
 msgstr ""
+"Bu doğru mu?  Devam için 'Evet'e, yeniden yapılandırmak için 'Hayır'a basın."
 
 #: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
@@ -647,12 +674,12 @@ msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
 msgstr ""
-"Ayarlar kabul edilmedi. Ağ ayarlarınızı yeniden yapılandırmak için eğer "
-"gerekliyse netsetup' komutunu yeniden çalıştırın."
+"Ayarlar kabul edilmedi. Ağ ayarlarınızı yeniden yapılandırmanız gerekirse "
+"'netsetup' komutunu yeniden çalıştırın."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"
-msgstr "AĞI YAPILANDIR?"
+msgstr "AĞ YAPILANDIRILSIN MI?"
 
 #: setup.netsetup:36
 msgid "Would you like to configure your network?"

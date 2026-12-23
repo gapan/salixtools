@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 12:11+0000\n"
 "Last-Translator: Gregory None <wolfr2@gmail.com>\n"
 "Language-Team: Russian (http://www.transifex.com/gapan/salixtools/language/"
@@ -27,159 +27,169 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Для запуска требуются права суперпользователя"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "ИСПОЛЬЗОВАНИЕ:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "ОПЦИИ:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "показывать только диалог настройки аппаратных часов"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "показывать только диалог настройки даты"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "показывать только диалог настройки времени"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "показывать только диалог настройки часового пояса"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "эта подсказка"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ОШИБКА: Слишком много аргументов"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Выход"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Настройка системных часов"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Сейчас часы установлены на:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
-msgstr "Выберите опцию"
+msgstr "Выберите опцию:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Установить время вручную"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Установить дату вручную"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Установить часовой пояс"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Настроить аппаратные часы"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Синхронизировать при помощи протокола синхронизации времени (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Подстройка часов"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Отмена"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Задайте время..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Подстройка даты"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Задайте дату..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Настройка часового пояса"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Выберите свой часовой пояс"
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Ошибка"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Что-то пошло не так. Время не было подстроено."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Подстройка часов"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Отмена"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Задайте время..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Подстройка даты"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Задайте дату..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Настройка часового пояса"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Выберите свой часовой пояс..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr ""
 "У вас уже задействована служба ntpd, так что часы должны быть установлены "
 "корректно."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Да"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Нет"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Аппаратные часы настроены на UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -189,25 +199,15 @@ msgid ""
 msgstr ""
 "Аппаратные часы установлены на Всемирное координированное время (UTC/GMT)? "
 "Если это так, выберите здесь ДА.  Если аппаратные часы установлены на "
-"местное время (так настроены большинство ПК), тогда вам следует выбрать "
+"местное время (так настроено большинство ПК), тогда вам следует выбрать "
 "здесь НЕТ.  Если вы не уверены, то вам следует выбрать НЕТ."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Нет"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Аппаратные часы настроены на местное время"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Да"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Аппаратные часы настроены на UTC"

@@ -1,0 +1,472 @@
+# Norwegian Bokmal translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usersetup:18
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Du trenger root-rettigheter for å kjøre dette"
+
+#: usersetup:43
+#, sh-format
+msgid "Select"
+msgstr "Velg"
+
+#: usersetup:44
+#, sh-format
+msgid "Exit user setup"
+msgstr "Avslutt"
+
+#: usersetup:45
+#, sh-format
+msgid "Users accounts management"
+msgstr "Håndtering av brukerkontoer"
+
+#: usersetup:47
+#, sh-format
+msgid "Please choose an option..."
+msgstr "Velg et alternativ..."
+
+#: usersetup:49
+#, sh-format
+msgid "Create a new account"
+msgstr "Opprett en ny konto"
+
+#: usersetup:50
+#, sh-format
+msgid "Create a new account (advanced mode)"
+msgstr "Opprett en ny konto (avansert modus)"
+
+#: usersetup:51
+#, sh-format
+msgid "Modify account properties"
+msgstr "Endre kontoegenskaper"
+
+#: usersetup:52
+#, sh-format
+msgid "Change account password"
+msgstr "Endre passord for konto"
+
+#: usersetup:53
+#, sh-format
+msgid "Delete accounts"
+msgstr "Slett kontoer"
+
+#: usersetup:54
+#, sh-format
+msgid "List groups and memberships"
+msgstr "Vis grupper og medlemskap"
+
+#: usersetup:55
+#, sh-format
+msgid "Create a new group"
+msgstr "Opprett en ny gruppe"
+
+#: usersetup:56
+#, sh-format
+msgid "Change group name"
+msgstr "Endre gruppenavn"
+
+#: usersetup:57
+#, sh-format
+msgid "Delete groups"
+msgstr "Slett grupper"
+
+#: usersetup:73 usersetup:196
+#, sh-format
+msgid "Account properties"
+msgstr "Kontoegenskaper"
+
+#: usersetup:74 usersetup:243
+#, sh-format
+msgid "Properties"
+msgstr "Egenskaper"
+
+#: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
+#: usersetup:161 usersetup:198 usersetup:244
+#, sh-format
+msgid "Back"
+msgstr "Tilbake"
+
+#: usersetup:77
+#, sh-format
+msgid "Select an account to view its properties..."
+msgstr "Velg en konto for å se egenskapene..."
+
+#: usersetup:90
+#, sh-format
+msgid "Account deletion"
+msgstr "Sletting av konto"
+
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
+#, sh-format
+msgid "Delete"
+msgstr "Slett"
+
+#: usersetup:94
+#, sh-format
+msgid "Select an account to delete..."
+msgstr "Velg en konto som skal slettes..."
+
+#: usersetup:107
+#, sh-format
+msgid "Change password"
+msgstr "Endre passord"
+
+#: usersetup:108
+#, sh-format
+msgid "Change"
+msgstr "Endre"
+
+#: usersetup:111
+#, sh-format
+msgid "Select an account to change password for..."
+msgstr "Velg en konto å endre passord for..."
+
+#: usersetup:124
+#, sh-format
+msgid "Group memberships"
+msgstr "Gruppemedlemskap"
+
+#: usersetup:125
+#, sh-format
+msgid "Memberships"
+msgstr "Medlemskap"
+
+#: usersetup:128
+#, sh-format
+msgid "Select a group to view memberships for..."
+msgstr "Velg en gruppe for å se medlemskap..."
+
+#: usersetup:141 usersetup:631
+#, sh-format
+msgid "Group name"
+msgstr "Gruppenavn"
+
+#: usersetup:142 usersetup:197
+#, sh-format
+msgid "Modify"
+msgstr "Endre"
+
+#: usersetup:145
+#, sh-format
+msgid "Select group name to modify..."
+msgstr "Velg gruppenavnet som skal endres..."
+
+#: usersetup:159
+#, sh-format
+msgid "Group deletion"
+msgstr "Sletting av gruppe"
+
+#: usersetup:163
+#, sh-format
+msgid "Select a group to delete..."
+msgstr "Velg en gruppe som skal slettes..."
+
+#: usersetup:200
+#, sh-format
+msgid "Detailed information for account"
+msgstr "Detaljert informasjon for kontoen"
+
+#: usersetup:202 usersetup:553 usersetup:686
+#, sh-format
+msgid "Full name"
+msgstr "Fullt navn"
+
+#: usersetup:203 usersetup:286 usersetup:662
+#, sh-format
+msgid "Account name"
+msgstr "Kontonavn"
+
+#: usersetup:204 usersetup:666
+#, sh-format
+msgid "Main Group"
+msgstr "Hovedgruppe"
+
+#: usersetup:205 usersetup:392 usersetup:670
+#, sh-format
+msgid "Home directory"
+msgstr "Hjemmekatalog"
+
+#: usersetup:206 usersetup:429 usersetup:678
+#, sh-format
+msgid "Shell"
+msgstr "Skall"
+
+#: usersetup:207 usersetup:674
+#, sh-format
+msgid "Other groups"
+msgstr "Andre grupper"
+
+#: usersetup:208 usersetup:682
+#, sh-format
+msgid "Expiry"
+msgstr "Utløp"
+
+#: usersetup:209 usersetup:690
+#, sh-format
+msgid "Office"
+msgstr "Kontor"
+
+#: usersetup:210 usersetup:591 usersetup:694
+#, sh-format
+msgid "Work phone"
+msgstr "Telefon jobb"
+
+#: usersetup:211 usersetup:610 usersetup:698
+#, sh-format
+msgid "Home phone"
+msgstr "Telefon hjemme"
+
+#: usersetup:242 usersetup:252
+#, sh-format
+msgid "Group members"
+msgstr "Gruppemedlemmer"
+
+#: usersetup:246
+#, sh-format
+msgid "Members of group"
+msgstr "Medlemmer av gruppen"
+
+#: usersetup:254
+#, sh-format
+msgid "There are no accounts in group"
+msgstr "Det er ingen kontoer i gruppen"
+
+#: usersetup:265
+#, sh-format
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Et kontonavn kan ikke inneholde mellomrom, rett det opp..."
+
+#: usersetup:267
+#, sh-format
+msgid "The account name $user already exists, please choose another name..."
+msgstr "Kontonavnet $user finnes allerede, velg et annet navn..."
+
+#: usersetup:269
+#, sh-format
+msgid "The account name is empty, please correct it..."
+msgstr "Kontonavnet er tomt, rett det opp..."
+
+#: usersetup:271
+#, sh-format
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "Et kontonavn kan ikke begynne med et tall, rett det opp..."
+
+#: usersetup:273
+#, sh-format
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr "Et kontonavn kan ikke inneholde store bokstaver, rett det opp..."
+
+#: usersetup:275
+#, sh-format
+msgid "An account name cannot contain punctuation marks, please correct it..."
+msgstr "Et kontonavn kan ikke inneholde skilletegn, rett det opp..."
+
+#: usersetup:288
+#, sh-format
+msgid "Enter the new account name..."
+msgstr "Skriv inn det nye kontonavnet..."
+
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
+msgid "Failed to modify account"
+msgstr "Klarte ikke å endre kontoen"
+
+#: usersetup:323
+#, sh-format
+msgid "Failed to create account"
+msgstr "Klarte ikke å opprette kontoen"
+
+#: usersetup:344
+#, sh-format
+msgid "Group membership"
+msgstr "Gruppemedlemskap"
+
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
+#, sh-format
+msgid "OK"
+msgstr "OK"
+
+#: usersetup:348
+#, sh-format
+msgid "Enter the main group for account"
+msgstr "Skriv inn hovedgruppen for kontoen"
+
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
+#, sh-format
+msgid "Warning"
+msgstr "Advarsel"
+
+#: usersetup:395
+#, sh-format
+msgid "Enter the home directory for account"
+msgstr "Skriv inn hjemmekatalogen for kontoen"
+
+#: usersetup:404
+#, sh-format
+msgid ""
+"The home directory was changed, but no files were moved and file ownership "
+"was not modified."
+msgstr ""
+"Hjemmekatalogen ble endret, men ingen filer ble flyttet og filenes eierskap "
+"ble ikke endret."
+
+#: usersetup:433
+#, sh-format
+msgid "Enter the shell interpreter for account"
+msgstr "Skriv inn skallet for kontoen"
+
+#: usersetup:454
+#, sh-format
+msgid "Additional group membership"
+msgstr "Medlemskap i flere grupper"
+
+#: usersetup:457
+#, sh-format
+msgid "Add some additional group to the list..."
+msgstr "Legg til flere grupper i listen..."
+
+#: usersetup:484
+#, sh-format
+msgid "Expiry date"
+msgstr "Utløpsdato"
+
+#: usersetup:486
+#, sh-format
+msgid "Never"
+msgstr "Aldri"
+
+#: usersetup:489
+#, sh-format
+msgid "Set the account expiry date..."
+msgstr "Angi utløpsdato for kontoen..."
+
+#: usersetup:522
+#, sh-format
+msgid "Enter password for account"
+msgstr "Skriv inn passord for kontoen"
+
+#: usersetup:523
+#, sh-format
+msgid "Passwords do not match, please try again..."
+msgstr "Passordene er ikke like, prøv igjen..."
+
+#: usersetup:526
+#, sh-format
+msgid ""
+"Password is too short (${minlength} chars minimum), please try another one..."
+msgstr "Passordet er for kort (minst ${minlength} tegn), prøv et annet..."
+
+#: usersetup:529
+#, sh-format
+msgid "Enter password again for account"
+msgstr "Skriv inn passordet på nytt for kontoen"
+
+#: usersetup:537
+#, sh-format
+msgid "Failed to set password for account"
+msgstr "Klarte ikke å angi passord for kontoen"
+
+#: usersetup:556
+#, sh-format
+msgid "Enter the full name of the user"
+msgstr "Skriv inn brukerens fulle navn"
+
+#: usersetup:572
+#, sh-format
+msgid "Office information"
+msgstr "Kontorinformasjon"
+
+#: usersetup:575
+#, sh-format
+msgid "Enter office information for the user"
+msgstr "Skriv inn kontorinformasjon for brukeren"
+
+#: usersetup:594
+#, sh-format
+msgid "Enter the work phone number of the user"
+msgstr "Skriv inn brukerens telefonnummer på jobb"
+
+#: usersetup:613
+#, sh-format
+msgid "Enter the home phone number of the user"
+msgstr "Skriv inn brukerens telefonnummer hjemme"
+
+#: usersetup:634
+#, sh-format
+msgid "Enter the new group name"
+msgstr "Skriv inn det nye gruppenavnet"
+
+#: usersetup:639
+#, sh-format
+msgid "Failed to rename group"
+msgstr "Klarte ikke å gi nytt navn til gruppen"
+
+#: usersetup:644
+#, sh-format
+msgid "Failed to create group"
+msgstr "Klarte ikke å opprette gruppen"
+
+#: usersetup:765
+#, sh-format
+msgid "You cannot delete the account"
+msgstr "Du kan ikke slette kontoen"
+
+#: usersetup:767
+#, sh-format
+msgid "Confirm user deletion"
+msgstr "Bekreft sletting av bruker"
+
+#: usersetup:769 usersetup:837
+#, sh-format
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: usersetup:771
+#, sh-format
+msgid "Are you sure you want to delete user $user?"
+msgstr "Er du sikker på at du vil slette brukeren $user?"
+
+#: usersetup:775
+#, sh-format
+msgid "Failed to delete account"
+msgstr "Klarte ikke å slette kontoen"
+
+#: usersetup:833
+#, sh-format
+msgid "You cannot delete the group"
+msgstr "Du kan ikke slette gruppen"
+
+#: usersetup:835
+#, sh-format
+msgid "Confirm group deletion"
+msgstr "Bekreft sletting av gruppe"
+
+#: usersetup:839
+#, sh-format
+msgid "Are you sure you want to delete the $group group?"
+msgstr "Er du sikker på at du vil slette gruppen $group?"
+
+#: usersetup:843
+#, sh-format
+msgid "Failed to delete group"
+msgstr "Klarte ikke å slette gruppen"

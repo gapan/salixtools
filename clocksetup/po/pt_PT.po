@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2022-02-15 14:47+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
 "Language-Team: Portuguese (Portugal) (http://www.transifex.com/gapan/"
@@ -24,157 +24,167 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Precisa de privilégios root para executar isto"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "UTILIZAÇÃO:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPÇÕES:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "mostrar apenas a janela de configuração do relógio da máquina"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "mostrar apenas a janela de configuração da data"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "mostrar apenas a janela de configuração da hora"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
-msgstr "mostrar apenas a janela de configuração do fuso-horário"
+msgstr "mostrar apenas a janela de configuração do fuso horário"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "esta mensagem de ajuda"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "Erro: demasiados argumentos"
+msgstr "ERRO: demasiados argumentos"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "Confirmar"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Sair"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Configuração do relógio do sistema"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Atualmente o relógio está definido para:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Escolha uma opção:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Definir hora manualmente"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Definir data manualmente"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Definir fuso horário"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
-msgstr "Configure o relógio"
+msgstr "Configurar o relógio da máquina"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
-msgstr "Sincronizar com o protocolo hora da rede (NTP)"
+msgstr "Sincronizar com o protocolo de hora de rede (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Ajuste do relógio"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Cancelar"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Defina a hora..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Ajuste da data"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Defina a data..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Configuração do fuso horário"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Selecione o seu fuso horário..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Erro"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Ocorreu um erro. A hora não foi ajustada."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ajuste do relógio"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Defina a hora..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Ajuste da data"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Defina a data..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Configuração do fuso horário"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Selecione o seu fuso horário..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Aviso"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "O serviço ntpd já está a ser executado e o relógio deve estar correto."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Sim"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Não"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Relógio definido para UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -187,22 +197,12 @@ msgstr ""
 "(como a maioria dos computadores são configurados), então diga NÃO. Se não "
 "tem a certeza do que é isto, deve responder NÃO."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Não"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Relógio definido para a hora local"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Sim"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Relógio definido para UTC"

@@ -1,0 +1,207 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: clocksetup:7
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: clocksetup:42
+#, sh-format
+msgid "USAGE:"
+msgstr "UZADO:"
+
+#: clocksetup:44
+#, sh-format
+msgid "OPTIONS:"
+msgstr "OPCIOJ:"
+
+#: clocksetup:46
+#, sh-format
+msgid "only show the hardware clock configuration dialog"
+msgstr "montri nur la agordan dialogon de la aparatara horloĝo"
+
+#: clocksetup:47
+#, sh-format
+msgid "only show the date configuration dialog"
+msgstr "montri nur la agordan dialogon de la dato"
+
+#: clocksetup:48
+#, sh-format
+msgid "only show the time configuration dialog"
+msgstr "montri nur la agordan dialogon de la horo"
+
+#: clocksetup:49
+#, sh-format
+msgid "only show the timezone configuration dialog"
+msgstr "montri nur la agordan dialogon de la horzono"
+
+#: clocksetup:50
+#, sh-format
+msgid "this help message"
+msgstr "ĉi tiu helpmesaĝo"
+
+#: clocksetup:89
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERARO: Tro da argumentoj"
+
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
+#, sh-format
+msgid "OK"
+msgstr "Bone"
+
+#: clocksetup:100
+#, sh-format
+msgid "Exit"
+msgstr "Eliri"
+
+#: clocksetup:101
+#, sh-format
+msgid "System clock configuration"
+msgstr "Agordo de la sistema horloĝo"
+
+#: clocksetup:103
+#, sh-format
+msgid "Currently the clock is set to:"
+msgstr "Nun la horloĝo montras:"
+
+#: clocksetup:104
+#, sh-format
+msgid "Please choose an option:"
+msgstr "Bonvolu elekti eblon:"
+
+#: clocksetup:106
+#, sh-format
+msgid "Set the time manually"
+msgstr "Agordi la horon permane"
+
+#: clocksetup:107
+#, sh-format
+msgid "Set the date manually"
+msgstr "Agordi la daton permane"
+
+#: clocksetup:108
+#, sh-format
+msgid "Set the time zone"
+msgstr "Agordi la horzonon"
+
+#: clocksetup:109
+#, sh-format
+msgid "Configure the hardware clock"
+msgstr "Agordi la aparataran horloĝon"
+
+#: clocksetup:110
+#, sh-format
+msgid "Synchronize with Network Time Protocol (NTP)"
+msgstr "Sinkronigi per Network Time Protocol (NTP)"
+
+#: clocksetup:191
+#, sh-format
+msgid "Error"
+msgstr "Eraro"
+
+#: clocksetup:193
+#, sh-format
+msgid "Something went wrong. Time was not adjusted."
+msgstr "Io misfunkciis. La horo ne estis ĝustigita."
+
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ĝustigo de la horloĝo"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Bonvolu agordi la horon..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Ĝustigo de la dato"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Bonvolu agordi la daton..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Agordo de la horzono"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Bonvolu elekti vian horzonon..."
+
+#: clocksetup:286
+#, sh-format
+msgid "Warning"
+msgstr "Averto"
+
+#: clocksetup:288
+#, sh-format
+msgid "You are already using the ntpd service and clock should be correct."
+msgstr "Vi jam uzas la servon ntpd, do la horloĝo devus esti ĝusta."
+
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Jes"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Ne"
+
+#: clocksetup:314
+#, sh-format
+msgid "Hardware clock set to UTC?"
+msgstr "Ĉu la aparatara horloĝo uzas UTC?"
+
+#: clocksetup:316
+#, sh-format
+msgid ""
+"Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
+"select YES here.  If the hardware clock is set to the current local time "
+"(this is how most PCs are set up), then say NO here.  If you are not sure "
+"what this is, you should answer NO here."
+msgstr ""
+"Ĉu la aparatara horloĝo estas agordita laŭ la Universala Tempo Kunordigita "
+"(UTC/GMT)? Se jes, elektu JES ĉi tie.  Se la aparatara horloĝo estas "
+"agordita laŭ la nuna loka tempo (tiel estas agorditaj la plej multaj "
+"komputiloj), respondu NE ĉi tie.  Se vi ne certas, kio ĝi estas, vi respondu "
+"NE ĉi tie."
+
+#: clocksetup:317
+#, sh-format
+msgid "Hardware clock is set to local time"
+msgstr "La aparatara horloĝo uzas lokan tempon"
+
+#: clocksetup:318
+#, sh-format
+msgid "Hardware clock is set to UTC"
+msgstr "La aparatara horloĝo uzas UTC"

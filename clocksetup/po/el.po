@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Greek (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,159 +24,169 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Απαιτούνται δικαιώματα υπερχρήστη για την εκτέλεση"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "ΧΡΗΣΗ:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
-msgstr "ΠΑΡΑΜΕΤΡΟΙ"
+msgstr "ΠΑΡΑΜΕΤΡΟΙ:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
-msgstr "εμφανίζει μόνο το διάλογο ρύθμισης του ρολογιού συστήματος"
+msgstr "εμφανίζει μόνο το διάλογο ρύθμισης του ρολογιού του υπολογιστή"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "εμφανίζει μόνο το διάλογο ρύθμισης της ημερομηνίας"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "εμφανίζει μόνο το διάλογο ρύθμισης της ώρας"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "εμφανίζει μόνο το διάλογο ρύθμισης της ζώνης ώρας"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
-msgstr "το παρόν μύνημα βοήθειας"
+msgstr "το παρόν μήνυμα βοήθειας"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ΣΦΑΛΜΑ: Πολλές παράμετροι"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "Εντάξει"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Έξοδος"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Ρύθμιση ρολογιού συστήματος"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Τρέχουσα ώρα:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Επιλέξτε από τα παρακάτω:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Ρύθμιση της ώρας"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Ρύθμιση της ημερομηνίας"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Ρύθμιση ζώνης ώρας"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
-msgstr "Ρύθμιση ρολογιού συστήματος"
+msgstr "Ρύθμιση ρολογιού του υπολογιστή"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Συγχρονισμός ώρας από το διαδίκτυο (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Ρύθμιση της ώρας"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Άκυρο"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Ρυθμίστε την ώρα..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Ρύθμιση της ημερομηνίας"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Ρυθμίστε την ημερομηνία..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Ρύθμιση ζώνης ώρας"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Επιλέξτε τη ζώνη ώρας"
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Σφάλμα"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Υπήρξε κάποιο σφάλμα. Η ώρα δεν ρυθμίστηκε."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ρύθμιση της ώρας"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Άκυρο"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Ρυθμίστε την ώρα..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Ρύθμιση της ημερομηνίας"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Ρυθμίστε την ημερομηνία..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Ρύθμιση ζώνης ώρας"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Επιλέξτε τη ζώνη ώρας"
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Προειδοποίηση"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr ""
 "Χρησιμοποιείται η υπηρεσία ntpd και το ρολόι συστήματος πρέπει να είναι ήδη "
 "σωστό."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Ναι"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Όχι"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Είναι το ρολόι του υπολογιστή ρυθμισμένο σε ώρα UTC;"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -184,27 +194,17 @@ msgid ""
 "(this is how most PCs are set up), then say NO here.  If you are not sure "
 "what this is, you should answer NO here."
 msgstr ""
-"Είναι το ρολόι συστήματος ρυθμισμένο σε Παγκόσμιο Χρόνο (UTC/GMT); Αν είναι, "
-"επιλέξτε ΝΑΙ. Αν το ρολόι συστήματος είναι ρυθμισμένο σε τοπική ώρα (όπως "
-"στους περισσότερους υπολογιστές), επιλέχτε ΟΧΙ. Αν δεν είστε βέβαιοι, είναι "
-"καλύτερα να επιλέξετε ΟΧΙ."
+"Είναι το ρολόι του υπολογιστή ρυθμισμένο σε Παγκόσμιο Χρόνο (UTC/GMT); Αν "
+"είναι, επιλέξτε ΝΑΙ. Αν το ρολόι του υπολογιστή είναι ρυθμισμένο σε τοπική "
+"ώρα (όπως στους περισσότερους υπολογιστές), επιλέξτε ΟΧΙ. Αν δεν είστε "
+"βέβαιοι, είναι καλύτερα να επιλέξετε ΟΧΙ."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Όχι"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Το ρολόι του υπολογιστή είναι ρυθμισμένο σε τοπική ώρα"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Ναι"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Το ρολόι του υπολογιστή είναι ρυθμισμένο σε ώρα UTC"

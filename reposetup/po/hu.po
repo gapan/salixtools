@@ -1,0 +1,132 @@
+# Hungarian translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: reposetup:8
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "A futtatásához rendszergazdai (root) jogosultság szükséges"
+
+#: reposetup:147
+#, sh-format
+msgid "Select repository mirror"
+msgstr "Tároló tükörkiszolgálójának kiválasztása"
+
+#: reposetup:149
+#, sh-format
+msgid "Select"
+msgstr "Kiválasztás"
+
+#: reposetup:150
+#, sh-format
+msgid "Cancel"
+msgstr "Mégsem"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"Please select your preferred repository mirror. The country code of where "
+"the mirror is located is shown on the right. Your selection will be applied "
+"to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
+msgstr ""
+"Válassza ki a kívánt tükörkiszolgálót. Jobbra a tükör helyének országkódja "
+"látható. A választás az /etc/slapt-get/slapt-getrc és az /etc/slapt-get/"
+"slapt-srcrc fájlba kerül:"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"WARNING: Any changes you have manually made in the SOURCE lines of those "
+"files will be lost!"
+msgstr ""
+"FIGYELEM: e fájlok SOURCE soraiban kézzel végzett minden módosítás elvész!"
+
+#: reposetup:166
+#, sh-format
+msgid "Update package caches?"
+msgstr "Frissíti a csomaggyorsítótárakat?"
+
+#: reposetup:167
+#, sh-format
+msgid "Update"
+msgstr "Frissítés"
+
+#: reposetup:168
+#, sh-format
+msgid "Do not update"
+msgstr "Ne frissítsen"
+
+#: reposetup:169
+#, sh-format
+msgid "Would you like to update the package and SlackBuild caches now?"
+msgstr "Szeretné most frissíteni a csomag- és SlackBuild-gyorsítótárakat?"
+
+#: reposetup:231
+#, sh-format
+msgid "USAGE:"
+msgstr "HASZNÁLAT:"
+
+#: reposetup:231
+#, sh-format
+msgid "mirror"
+msgstr "tükör"
+
+#: reposetup:233
+#, sh-format
+msgid "OPTIONS:"
+msgstr "KAPCSOLÓK:"
+
+#: reposetup:234
+#, sh-format
+msgid "Specify a repository mirror manually"
+msgstr "Tükörkiszolgáló kézi megadása"
+
+#: reposetup:235
+#, sh-format
+msgid "Use local mirror list and do not download a new one"
+msgstr "A helyi tükörlista használata, új letöltése nélkül"
+
+#: reposetup:236
+#, sh-format
+msgid "Do not update/ask for updating the package caches"
+msgstr "Nem frissíti a csomaggyorsítótárakat, és nem is kérdez rá"
+
+#: reposetup:237
+#, sh-format
+msgid "Print currently selected mirror"
+msgstr "A jelenleg kiválasztott tükör kiírása"
+
+#: reposetup:238
+#, sh-format
+msgid "This help message"
+msgstr "Ez a súgóüzenet"
+
+#: reposetup:292
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "HIBA: Túl sok paraméter"
+
+#: reposetup:315 reposetup:336
+#, sh-format
+msgid "Refreshing mirror list from"
+msgstr "Tükörlista frissítése innen:"
+
+#: reposetup:322 reposetup:344
+#, sh-format
+msgid "Getting mirror list failed"
+msgstr "A tükörlista letöltése meghiúsult"

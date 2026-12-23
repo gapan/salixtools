@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 16:19+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Arabic (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,12 +23,12 @@ msgstr ""
 #: keyboardsetup:16
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "تحتاج إلى صلاحيات الجذر لتشغيل هذا"
 
 #: keyboardsetup:62
 #, sh-format
 msgid "USAGE:"
-msgstr "إستعمال:"
+msgstr "استعمال:"
 
 #: keyboardsetup:64
 #, sh-format
@@ -38,24 +38,24 @@ msgstr "خيارات:"
 #: keyboardsetup:66
 #, sh-format
 msgid "a valid keyboard map"
-msgstr "خريطة لوحة مفانيح صالحة"
+msgstr "خريطة لوحة مفاتيح صالحة"
 
 #: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
-msgstr "حالة numlock, مشغل أو معطل"
+msgstr "حالة numlock، إما on أو off"
 
 #: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
-msgstr "حالة IBus, مشغل أو معطل"
+msgstr "حالة IBus، إما on أو off"
 
 #: keyboardsetup:69
 #, sh-format
 msgid "do not apply changes on the fly, only edit settings files"
-msgstr ""
+msgstr "عدم تطبيق التغييرات فورا، بل تعديل ملفات الإعدادات فقط"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
@@ -64,62 +64,62 @@ msgstr ""
 "خطأ: $OPTARG ليست خريطة مفاتيح صالحة. يمكنك تفقد $salixtoolsdir/keymaps "
 "لقائمة بأسماء خرائط المفاتيح الصالحة"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "خطأ: $OPTARG خيار غير صالح."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "خطأ: العديد من المعطيات"
+msgstr "خطأ: عدد المعطيات أكثر من اللازم"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "إعدادات لوحة المفاتيح"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
-msgstr "نعم"
+msgstr "موافق"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "خروج"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
-msgstr "المرجوا إختيار خريطة لوحة المفاتيح المفضلة:"
+msgstr "المرجو اختيار خريطة لوحة المفاتيح المفضلة:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "إعدادات Numlock"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "تفعيل"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "تعطيل"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
-msgstr "هل تريد numlock مفعلا أو معطلا في الحالة إفتراضية؟"
+msgstr "هل تريد أن يكون numlock مفعلا أو معطلا بشكل افتراضي؟"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "إعدادات IBus"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -127,9 +127,9 @@ msgid ""
 "or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
 msgstr ""
-"IBus هي منصة إدخال للصينية, اليابانية, الكورية و العديد من اللغات عنذ "
-"إستعمال بيئة رسومية. عل اريد تفعيل أو تعطيل هذه الميزة في الإقلاع؟\\n\\nيجب "
-"عليك إعادة تشغيل النظام لكي يتم تفعيل التغيبرات."
+"IBus هي منصة إدخال للصينية، واليابانية، والكورية والعديد من اللغات الأخرى "
+"عند استعمال بيئة رسومية. هل تريد تفعيلها أو تعطيلها عند الإقلاع؟\\n\\nيجب "
+"عليك إعادة تشغيل النظام لكي تدخل التغييرات حيز التنفيذ."
 
 #, sh-format
 #~ msgid "the SCIM state, on or off"

@@ -22,12 +22,12 @@ msgstr ""
 #: localesetup:22
 #, sh-format
 msgid "USAGE: localesetup [locale]"
-msgstr ""
+msgstr "POUŽITÍ: localesetup [locale]"
 
 #: localesetup:23
 #, sh-format
 msgid "EXAMPLE: localesetup en_US"
-msgstr ""
+msgstr "PŘÍKLAD: localesetup en_US"
 
 #: localesetup:52
 #, sh-format
@@ -42,12 +42,12 @@ msgstr "Pro spuštění musíte mít root oprávnění"
 #: localesetup:70
 #, sh-format
 msgid "Setting locale to $locale"
-msgstr ""
+msgstr "Nastavuje se národní prostředí $locale"
 
 #: localesetup:73
 #, sh-format
 msgid "ERROR: $newlocale is not a valid locale"
-msgstr ""
+msgstr "CHYBA: $newlocale není platné národní prostředí"
 
 #: localesetup:118
 #, sh-format
@@ -67,7 +67,7 @@ msgstr "Opustit"
 #: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
-msgstr ""
+msgstr "Aktuální národní prostředí je $currentlocale."
 
 #: localesetup:124
 #, sh-format

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 10:48+0000\n"
 "Last-Translator: Lukasz Kaminski <elpikej@gmail.com>\n"
 "Language-Team: Polish (http://www.transifex.com/gapan/salixtools/language/"
@@ -25,46 +25,46 @@ msgstr ""
 #: service:25
 #, sh-format
 msgid "This action requires root privileges."
-msgstr "Wykonanie tej akcji wymaga uprawnień administratora"
+msgstr "Wykonanie tej akcji wymaga uprawnień administratora."
 
-#: service:46
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "Brak usługi ${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:63
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}Start${COLOR_RESET}  ${BOLDWHITE}${servicename}${COLOR_RESET} "
-"usługi"
+"${BOLDCYAN}Uruchamianie${COLOR_RESET} usługi "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:50 service:62 service:80
-#, sh-format
-msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "Bez ${BOLDWHITE}${servicename}${COLOR_RESET} usługi"
-
-#: service:56
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDYELLOW}Zatrzymanie${COLOR_RESET}  "
-"${BOLDWHITE}${servicename}${COLOR_RESET} usługi"
+"${BOLDYELLOW}Zatrzymywanie${COLOR_RESET} usługi "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}Restart${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} usługi"
+"${BOLDCYAN}Restartowanie${COLOR_RESET} usługi "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
-msgstr "$ Service usługi"
+msgstr "Usługa $service"
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
-msgstr "użytkowanie: service start|stop|restart|list [nazwa_usługi]"
+msgstr "użycie: service start|stop|restart|list [nazwa_usługi]"

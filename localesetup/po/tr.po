@@ -32,7 +32,7 @@ msgstr "ÖRNEK: localesetup en_US"
 #: localesetup:52
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "HATA: Çok fazla parametre var."
+msgstr "HATA: Çok fazla parametre var"
 
 #: localesetup:58
 #, sh-format
@@ -42,12 +42,12 @@ msgstr "Bunu çalıştırmak için root yetkilerine sahip olmanız gerekmektedir
 #: localesetup:70
 #, sh-format
 msgid "Setting locale to $locale"
-msgstr "Yerel ayarı $locale olarak ayarlanacak"
+msgstr "Yerel ayar $locale olarak ayarlanıyor"
 
 #: localesetup:73
 #, sh-format
 msgid "ERROR: $newlocale is not a valid locale"
-msgstr "HATA: $newlocale geçerli bir yerel ayarı değil"
+msgstr "HATA: $newlocale geçerli bir yerel ayar değil"
 
 #: localesetup:118
 #, sh-format
@@ -67,7 +67,7 @@ msgstr "Çıkış"
 #: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
-msgstr "Geçerli yerel ayarı $currentlocale."
+msgstr "Geçerli yerel ayar $currentlocale."
 
 #: localesetup:124
 #, sh-format

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2011-04-28 09:15+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: usersetup:18
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "נדרשות הרשאות root כדי להריץ זאת"
 
 #: usersetup:43
 #, sh-format
@@ -55,7 +55,7 @@ msgstr "יצירת חשבון חדש (מצב מתקדם)"
 #: usersetup:51
 #, sh-format
 msgid "Modify account properties"
-msgstr "שינוי מאפייניי חשבון"
+msgstr "שינוי מאפייני חשבון"
 
 #: usersetup:52
 #, sh-format
@@ -85,20 +85,20 @@ msgstr "שינוי שם קבוצה"
 #: usersetup:57
 #, sh-format
 msgid "Delete groups"
-msgstr "מחיקת קבוצה"
+msgstr "מחיקת קבוצות"
 
 #: usersetup:73 usersetup:196
 #, sh-format
 msgid "Account properties"
-msgstr "מאפייניי חשבון"
+msgstr "מאפייני חשבון"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
 msgstr "מאפיינים"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
 msgstr "חזרה"
@@ -113,7 +113,7 @@ msgstr "נא לבחור חשבון כדי לצפות במאפייניו..."
 msgid "Account deletion"
 msgstr "מחיקת חשבון"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
 msgstr "מחיקה"
@@ -151,9 +151,9 @@ msgstr "חברויות"
 #: usersetup:128
 #, sh-format
 msgid "Select a group to view memberships for..."
-msgstr "נא לבחור קבוצה כדי להציג החברויות עבורה..."
+msgstr "נא לבחור קבוצה כדי להציג את החברויות עבורה..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
 msgstr "שם קבוצה"
@@ -183,288 +183,288 @@ msgstr "בחירת קבוצה למחיקה..."
 msgid "Detailed information for account"
 msgstr "מידע מפורט עבור החשבון"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
 msgstr "שם מלא"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
 msgstr "שם חשבון"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
 msgstr "קבוצה ראשית"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
 msgstr "מדור הבית"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
 msgstr "מעטפת"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
 msgstr "קבוצות אחרות"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
 msgstr "תפוגה"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
 msgstr "משרד"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
 msgstr "טלפון משרדי"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
 msgstr "טלפון ביתי"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
 msgstr "חברים בקבוצה"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
-msgstr "החברים של הקבוצה / החברים שבקבוצת"
+msgstr "חברי הקבוצה"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
 msgstr "לא קיימים שום חשבונות בקבוצה"
 
-#: usersetup:263
+#: usersetup:265
 #, sh-format
 msgid "An account name cannot contain a space, please correct it..."
 msgstr "שם חשבון לא יכול להכיל רווח, נא לתקן את השגיאה..."
 
-#: usersetup:265
+#: usersetup:267
 #, sh-format
 msgid "The account name $user already exists, please choose another name..."
 msgstr "שם החשבון $user כבר קיים, נא לבחור שם אחר..."
 
-#: usersetup:267
+#: usersetup:269
 #, sh-format
 msgid "The account name is empty, please correct it..."
 msgstr "שם החשבון הינו ריק, נא לתקן את השגיאה..."
 
-#: usersetup:269
+#: usersetup:271
 #, sh-format
 msgid "An account name cannot begin with a number, please correct it..."
 msgstr "שם חשבון לא יכול להתחיל עם מספר, נא לתקן את השגיאה..."
 
-#: usersetup:271
+#: usersetup:273
 #, sh-format
 msgid ""
 "An account name cannot contain uppercase characters, please correct it..."
-msgstr "שם חשבון לא יכול להכיל תווים עיליים, נא לתקן את השגיאה..."
+msgstr "שם חשבון לא יכול להכיל אותיות רישיות, נא לתקן את השגיאה..."
 
-#: usersetup:273
+#: usersetup:275
 #, sh-format
 msgid "An account name cannot contain punctuation marks, please correct it..."
 msgstr "שם חשבון לא יכול להכיל סימני פיסוק, נא לתקן את השגיאה..."
 
-#: usersetup:286
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
 msgstr "הזנת השם של החשבון החדש..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
-#, fuzzy, sh-format
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
 msgid "Failed to modify account"
-msgstr "כישלון בקיבוע סיסמא עבור החשבון"
+msgstr "כישלון בשינוי החשבון"
 
-#: usersetup:321
-#, fuzzy, sh-format
+#: usersetup:323
+#, sh-format
 msgid "Failed to create account"
-msgstr "כישלון בקיבוע סיסמא עבור החשבון"
+msgstr "כישלון ביצירת החשבון"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
 msgstr "חברות קבוצה"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
 msgstr "אישור"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "נא להזין את הקבוצה הראשית עבור החשבון"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
 msgstr "אזהרה"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "נא להזין את מדור הבית עבור החשבון"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
-msgstr ""
+msgstr "מדור הבית שונה, אך לא הועברו קבצים ובעלות הקבצים לא שונתה."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "נא להזין את מפרש מעטפת-הפקודה עבור החשבון"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
 msgstr "חברות קבוצה נוספת"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "הוספת קבוצה נוספת לרשימה..."
 
-#: usersetup:482
+#: usersetup:484
 #, sh-format
 msgid "Expiry date"
 msgstr "תאריך תפוגה"
 
-#: usersetup:484
+#: usersetup:486
 #, sh-format
 msgid "Never"
 msgstr "אף פעם"
 
-#: usersetup:487
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "קביעת תאריך תפוגה של החשבון..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
 msgstr "הזנת סיסמא עבור החשבון"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "הסיסמאות אינן תואמות, נא לנסות שנית..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
-msgstr "סיסמא קצרה מידי (${minlength} תווים לפחות), נא לנסות סיסמא אחרת..."
+msgstr "סיסמא קצרה מדי (${minlength} תווים לפחות), נא לנסות סיסמא אחרת..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
 msgstr "נא להזין את הסיסמא שנית עבור החשבון"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "כישלון בקיבוע סיסמא עבור החשבון"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "נא להזין את השם המלא של המשתמש"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
 msgstr "מידע משרדי"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "נא להזין את המידע המשרדי עבור המשתמש"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "נא להזין את הטלפון של המשתמש בעבודה"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "נא להזין את הטלפון של המשתמש בבית"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
-msgstr ""
+msgstr "נא להזין את שם הקבוצה החדש"
 
-#: usersetup:637
-#, fuzzy, sh-format
+#: usersetup:639
+#, sh-format
 msgid "Failed to rename group"
-msgstr "מחיקת קבוצה"
+msgstr "כישלון בשינוי שם הקבוצה"
 
-#: usersetup:642
-#, fuzzy, sh-format
+#: usersetup:644
+#, sh-format
 msgid "Failed to create group"
-msgstr "מחיקת קבוצה"
+msgstr "כישלון ביצירת הקבוצה"
 
-#: usersetup:763
+#: usersetup:765
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "לא ניתן למחוק את החשבון"
 
-#: usersetup:765
+#: usersetup:767
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "אימות מחיקת משתמש"
 
-#: usersetup:767 usersetup:835
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
 msgstr "ביטול"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "האם ברצונך למחוק את המשתמש $user?"
 
-#: usersetup:773
-#, fuzzy, sh-format
+#: usersetup:775
+#, sh-format
 msgid "Failed to delete account"
-msgstr "כישלון בקיבוע סיסמא עבור החשבון"
+msgstr "כישלון במחיקת החשבון"
 
-#: usersetup:831
+#: usersetup:833
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "לא ניתן למחוק את הקבוצה"
 
-#: usersetup:833
+#: usersetup:835
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "אימות מחיקת קבוצה"
 
-#: usersetup:837
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "האם ברצונך למחוק את הקבוצה $group?"
 
-#: usersetup:841
-#, fuzzy, sh-format
+#: usersetup:843
+#, sh-format
 msgid "Failed to delete group"
-msgstr "מחיקת קבוצה"
+msgstr "כישלון במחיקת הקבוצה"

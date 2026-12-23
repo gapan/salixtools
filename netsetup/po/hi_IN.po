@@ -21,7 +21,7 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
@@ -34,7 +34,7 @@ msgstr "बिंदु द्वारा पृथक संख्याओं
 
 #: netsetup:436
 msgid "Please correct any mistakes in the IP."
-msgstr "कृपया आईपी पते की त्रुटियाँ सुधारें"
+msgstr "कृपया आईपी पते की त्रूटियाँ सुधारें।"
 
 #: netsetup:438 netsetup:455
 msgid "INVALID IP"
@@ -46,43 +46,43 @@ msgstr "वापस"
 
 #: netsetup:458
 msgid "Please enter a valid IPv6 address."
-msgstr "कृपया एक मान्य आईपी6 पता प्रविष्ट करें।"
+msgstr "कृपया एक मान्य IPv6 पता प्रविष्ट करें।"
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr ""
+msgstr "कोई IPv4 पता नहीं"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
-msgstr ""
+msgstr "इस प्रविष्टि में कोई आईपी निर्दिष्ट नहीं है :"
 
 #: netsetup:482
 msgid "INVALID NETMASK"
-msgstr ""
+msgstr "अमान्य नेटमास्क"
 
 #: netsetup:483
 msgid "Invalid netmask specified for entry:"
-msgstr ""
+msgstr "इस प्रविष्टि में अमान्य नेटमास्क निर्दिष्ट है :"
 
 #: netsetup:484
 msgid "Valid netmasks will be in the range 1-32."
-msgstr ""
+msgstr "मान्य नेटमास्क 1-32 की सीमा में होते हैं।"
 
 #: netsetup:502
 msgid "NO IPv6 ADDRESSES"
-msgstr ""
+msgstr "कोई IPv6 पता नहीं"
 
 #: netsetup:515
 msgid "INVALID PREFIX"
-msgstr ""
+msgstr "अमान्य प्रीफ़िक्स"
 
 #: netsetup:516
 msgid "Invalid prefix specified for entry:"
-msgstr ""
+msgstr "इस प्रविष्टि में अमान्य प्रीफ़िक्स निर्दिष्ट है :"
 
 #: netsetup:517
 msgid "Valid prefixes will be in the range 1-128."
-msgstr ""
+msgstr "मान्य प्रीफ़िक्स 1-128 की सीमा में होते हैं।"
 
 #: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
 #: netsetup:1142
@@ -162,19 +162,23 @@ msgstr "इस हेतु विन्यास प्रकार"
 
 #: netsetup:657
 msgid "Now we need to know how your machine connects to the network."
-msgstr ""
+msgstr "अब यह जानना आवश्यक है कि आपकी मशीन नेटवर्क से कैसे जुड़ती है।"
 
 #: netsetup:659
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
+"यदि आपके पास आंतरिक नेटवर्क कार्ड और निर्धारित आईपी पता, गेटवे व DNS हैं तो ये मान "
+"प्रविष्ट करने हेतु 'static IP' विकल्प चुनें।"
 
 #: netsetup:660
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
 msgstr ""
+"यदि आपका आईपी पता डीएचसीपी सर्वर द्वारा निर्धारित होता है (सामान्यतः केबल मॉडेम व "
+"DSL सेवाओं में), तो 'DHCP' चुनें।"
 
 #: netsetup:662
 msgid ""
@@ -182,20 +186,24 @@ msgid ""
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
 msgstr ""
+"यदि आप चाहते हैं कि NetworkManager डेमन आपके तार-युक्त व बेतार नेटवर्क इंटरफ़ेस स्वतः संभाले "
+"तो 'NetworkManager' चुनें (यह सरल है व प्रायः काम करता है)।"
 
 #: netsetup:663
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
 msgstr ""
+"IPv6 नेटवर्क, राउटर विज्ञापनों (Router Advertisements) के आधार पर पता निर्धारित "
+"करने हेतु SLAAC (Stateless Address Autoconfiguration) भी उपयोग कर सकते हैं।"
 
 #: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
-msgstr ""
+msgstr "यदि आपके पास नेटवर्क कार्ड नहीं है तो 'loopback' विकल्प चुनें।"
 
 #: netsetup:666
 msgid "Which type of network setup would you like?"
-msgstr ""
+msgstr "आप किस प्रकार का नेटवर्क सेटअप चाहते हैं?"
 
 #: netsetup:678
 msgid "Use a static IP address to configure ethernet"
@@ -211,7 +219,7 @@ msgstr "नेटवर्क प्रबंधक द्वारा नेट
 
 #: netsetup:681
 msgid "Use SLAAC to configure ethernet (IPv6 only)"
-msgstr ""
+msgstr "ईथरनेट विन्यास हेतु SLAAC चुनें (केवल IPv6)"
 
 #: netsetup:682
 msgid "Set up a loopback connection (modem or no net)"
@@ -219,60 +227,66 @@ msgstr "लूपबैक कनेक्शन सेट करें (मॉ�
 
 #: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
-msgstr ""
+msgstr "कृपया अपना नेटवर्क विन्यस्त करने हेतु डीएचसीपी का प्रकार चुनें।"
 
 #: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
 msgstr ""
+"IPv4 नेटवर्क विन्यास हेतु 'DHCPv4' चुनें (यह सबसे सामान्य प्रकार का नेटवर्क व सुरक्षित "
+"विकल्प है)।"
 
 #: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
 msgstr ""
+"शुद्ध IPv6 नेटवर्क हेतु 'DHCPv6' चुनें, या दोनों प्रकार के नेटवर्क सेटअप करने का प्रयास करने "
+"हेतु 'दोनों' चुनें।"
 
 #: netsetup:700
 msgid "SELECT DHCP TYPE"
-msgstr ""
+msgstr "डीएचसीपी प्रकार चुनें"
 
 #: netsetup:702
 msgid "An IPv4 based network, with no IPv6 configuration"
-msgstr ""
+msgstr "IPv4 आधारित नेटवर्क, बिना IPv6 विन्यास के"
 
 #: netsetup:703
 msgid "An IPv6 based network, with no IPv4 configuration"
-msgstr ""
+msgstr "IPv6 आधारित नेटवर्क, बिना IPv4 विन्यास के"
 
 #: netsetup:704
 msgid "Both"
-msgstr ""
+msgstr "दोनों"
 
 #: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
-msgstr ""
+msgstr "IPv4 व IPv6 नेटवर्क का संयोजन"
 
 #: netsetup:719
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
-msgstr ""
+msgstr "कुछ नेटवर्क प्रदाताओं से जुड़ने हेतु डीएचसीपी होस्ट नाम सेट करना आवश्यक होता है।"
 
 #: netsetup:720
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
 msgstr ""
+"यदि ऐसा है, तो उन्होंने आपकी मशीन को एक होस्ट नाम दिया होगा, जो CC-NUMBER-A जैसा "
+"हो सकता है (यह आपके ISP पर निर्भर है)।"
 
 #: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
-msgstr ""
+msgstr "यदि आपको डीएचसीपी होस्ट नाम दिया गया है तो कृपया उसे नीचे प्रविष्ट करें।"
 
 #: netsetup:722
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
-msgstr ""
+msgstr "यदि आपके पास डीएचसीपी होस्ट नाम नहीं है तो इसे रिक्त छोड़ दें या 'छोड़ें' चुनें।"
 
 #: netsetup:723
 msgid "SET DHCP HOSTNAME"
@@ -280,130 +294,137 @@ msgstr "डीएचसीपी होस्ट नाम सेट करे�
 
 #: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
-msgstr ""
+msgstr "इस होस्ट हेतु IPv4 पते प्रविष्ट करें।"
 
 #: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
 msgstr ""
+"आप रिक्त स्थान से पृथक एक या अधिक IPv4 पते, नेटमास्क सहित, इस प्रारूप में लिख सकते हैं :"
 
 #: netsetup:756 netsetup:829
 msgid "IP address"
-msgstr ""
+msgstr "आईपी पता"
 
 #: netsetup:756
 msgid "CIDR netmask"
-msgstr ""
+msgstr "CIDR नेटमास्क"
 
 #: netsetup:757
 msgid "For example:"
-msgstr ""
+msgstr "उदाहरण :"
 
 #: netsetup:759 netsetup:831
 msgid "or"
-msgstr ""
+msgstr "या"
 
 #: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
-msgstr ""
+msgstr "पुरानी शैली का नेटमास्क 255.255.255.0, CIDR शैली के 24 के समतुल्य है।"
 
 #: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
-msgstr ""
+msgstr "नेटमास्क निर्दिष्ट न करने पर डिफ़ॉल्ट 24 उपयोग होगा।"
 
 #: netsetup:763
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
-msgstr ""
+msgstr "प्रविष्ट किया गया पहला पता इस होस्ट का प्राथमिक IPv4 पता होगा।"
 
 #: netsetup:764
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
 msgstr ""
+"यदि आप स्थिर IPv4 पता विन्यस्त नहीं करना चाहते तो इसे रिक्त छोड़ दें या 'छोड़ें' चुनें।"
 
 #: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
-msgstr ""
+msgstr "IPv4 पते प्रविष्ट करें"
 
 #: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv4 गेटवे पता प्रविष्ट करें"
 
 #: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
-msgstr ""
+msgstr "अपने नेटवर्क के IPv4 गेटवे का पता प्रविष्ट करें, जैसे कि :"
 
 #: netsetup:796
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "यदि आपके नेटवर्क में IPv4 गेटवे नहीं है तो इसे रिक्त छोड़ दें या 'छोड़ें' चुनें।"
 
 #: netsetup:798
 msgid "Enter IPv4 gateway address:"
-msgstr ""
+msgstr "IPv4 गेटवे पता प्रविष्ट करें :"
 
 #: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
-msgstr ""
+msgstr "IPv6 पते प्रविष्ट करें"
 
 #: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
-msgstr ""
+msgstr "इस होस्ट हेतु IPv6 पते प्रविष्ट करें।"
 
 #: netsetup:828
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
 msgstr ""
+"आप रिक्त स्थान से पृथक एक या अधिक IPv6 पते, प्रीफ़िक्स सहित, इस प्रारूप में लिख सकते हैं :"
 
 #: netsetup:829
 msgid "prefix"
-msgstr ""
+msgstr "प्रीफ़िक्स"
 
 #: netsetup:830
 msgid "For example"
-msgstr ""
+msgstr "उदाहरण"
 
 #: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
-msgstr ""
+msgstr "प्रीफ़िक्स निर्दिष्ट न करने पर डिफ़ॉल्ट 64 उपयोग होगा।"
 
 #: netsetup:834
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
 msgstr ""
+"यदि आप स्थिर IPv6 पता विन्यस्त नहीं करना चाहते या नहीं जानते कि क्या लिखें, तो इसे रिक्त "
+"छोड़ दें या 'छोड़ें' चुनें।"
 
 #: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv6 गेटवे पता प्रविष्ट करें"
 
 #: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
-msgstr ""
+msgstr "अपने नेटवर्क के IPv6 गेटवे का पता प्रविष्ट करें, जैसे कि :"
 
 #: netsetup:864
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "यदि आपके नेटवर्क में IPv6 गेटवे नहीं है तो इसे रिक्त छोड़ दें या 'छोड़ें' चुनें।"
 
 #: netsetup:866
 msgid "Enter IPv6 gateway address:"
-msgstr ""
+msgstr "IPv6 गेटवे पता प्रविष्ट करें :"
 
 #: netsetup:890
 msgid "NO IP ADDRESSES"
-msgstr ""
+msgstr "कोई आईपी पता नहीं"
 
 #: netsetup:891
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
 msgstr ""
+"आपने इस होस्ट हेतु कोई आईपी पता विन्यस्त नहीं किया है। क्या आप निश्चित ही बिना आईपी के "
+"आगे बढ़ना चाहते हैं?"
 
 #: netsetup:904
 msgid "USE A NAMESERVER?"
@@ -415,19 +436,19 @@ msgstr "क्या आप नाम सर्वर उपयोग करे�
 
 #: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
-msgstr ""
+msgstr "नाम सर्वर का आईपी पता प्रविष्ट करें"
 
 #: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
-msgstr ""
+msgstr "कृपया उपयोग किए जाने वाले नाम सर्वर का आईपी पता दें, जैसे कि"
 
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
-msgstr ""
+msgstr "आप बाद में और डोमेन नाम सर्वर जोड़ सकते हैं, इस फ़ाइल को संपादित करके"
 
 #: netsetup:934
 msgid "Primary name server to use:"
-msgstr ""
+msgstr "उपयोग हेतु प्राथमिक नाम सर्वर :"
 
 #: netsetup:980
 msgid "PROBE FOR NETWORK CARD?"
@@ -451,7 +472,7 @@ msgstr ""
 
 #: netsetup:988
 msgid "probe"
-msgstr ""
+msgstr "पहचानें"
 
 #: netsetup:988
 msgid "look for network cards to set up"
@@ -459,7 +480,7 @@ msgstr "सेटअप करने हेतु नेटवर्क का�
 
 #: netsetup:989 netsetup:996
 msgid "skip"
-msgstr ""
+msgstr "छोड़ें"
 
 #: netsetup:989
 msgid "skip probe;  edit /etc/rc.d/rc.modules later"
@@ -487,7 +508,7 @@ msgid ""
 msgstr ""
 "क्षमा करें, सिस्टम हेतु कोई नेटवर्क कार्ड नहीं मिला। कुछ कार्ड (जैसे गैर-पीसीआई NE2000s) "
 "उपयोग करने हेतु इनपुट/आउटपुट पता प्रदान करना आवश्यक होता है व सुचारू पहचान नहीं की जा "
-"सकती हैं। कार्ड विन्यस्त करने हेतु /etc/rc.d/rc.modules बाद में संपादित करें या कर्नेल पुनः "
+"सकती है। कार्ड विन्यस्त करने हेतु /etc/rc.d/rc.modules बाद में संपादित करें या कर्नेल पुनः "
 "संकलित करें।"
 
 #: netsetup:1038 netsetup:1049 netsetup:1059
@@ -496,59 +517,63 @@ msgstr "नेटवर्क सेटअप पूर्ण हुआ"
 
 #: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
-msgstr ""
+msgstr "आपका नेटवर्क सिस्टम अब लूपबैक उपयोग करने हेतु विन्यस्त है :"
 
 #: netsetup:1041 netsetup:1064 netsetup:1144
 msgid "IP addresses"
-msgstr ""
+msgstr "आईपी पते"
 
 #: netsetup:1043
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
-msgstr ""
+msgstr "क्या यह सही है?  जारी रखने हेतु 'हाँ' या त्यागने हेतु 'नहीं' दबाएँ।"
 
 #: netsetup:1050
 msgid ""
 "Your networking system is now configured to use NetworkManager for wired and "
 "wireless network management."
 msgstr ""
+"आपका नेटवर्क सिस्टम अब तार-युक्त व बेतार नेटवर्क प्रबंधन हेतु NetworkManager उपयोग करने के "
+"लिए विन्यस्त है।"
 
 #: netsetup:1051
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
 msgstr ""
+"बेतार नेटवर्क सेट करने व स्थिति देखने हेतु, अपने डेस्कटॉप पर Network Management कंट्रोल पैनल "
+"विजेट जोड़ें।"
 
 #: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
-msgstr ""
+msgstr "क्या यह सही है?  पुष्टि हेतु 'हाँ' या त्यागने हेतु 'नहीं' दबाएँ।"
 
 #: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr ""
+msgstr "आपका सिस्टम अब IPv6 आईपी पता स्वतः विन्यस्त करने हेतु सेट है :"
 
 #: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
-msgstr ""
+msgstr "होस्ट नाम"
 
 #: netsetup:1062
 msgid "Domain name"
-msgstr ""
+msgstr "डोमेन नाम"
 
 #: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
 msgid "none"
-msgstr ""
+msgstr "कोई नहीं"
 
 #: netsetup:1064
 msgid "use IPv6 SLAAC"
-msgstr ""
+msgstr "IPv6 SLAAC उपयोग करें"
 
 #: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
 msgid "Nameserver"
-msgstr ""
+msgstr "नाम सर्वर"
 
 #: netsetup:1067
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
-msgstr ""
+msgstr "यदि यह सही है तो पुष्टि हेतु 'हाँ' या त्यागने हेतु 'नहीं' दबाएँ।"
 
 #: netsetup:1074
 msgid "CONFIRM NETWORK SETUP"
@@ -556,49 +581,51 @@ msgstr "नेटवर्क सेटअप की पुष्टि कर�
 
 #: netsetup:1075
 msgid "Accept"
-msgstr ""
+msgstr "स्वीकारें"
 
 #: netsetup:1076
 msgid "Edit"
-msgstr ""
+msgstr "संपादन"
 
 #: netsetup:1077
 msgid "Abandon"
-msgstr ""
+msgstr "त्यागें"
 
 #: netsetup:1079
 msgid "These are the settings you have entered."
-msgstr ""
+msgstr "आपके द्वारा प्रविष्ट सेटिंग्स ये हैं।"
 
 #: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
-msgstr ""
+msgstr "इन्हें स्वीकार कर नेटवर्क सेटअप पूर्ण करने हेतु ENTER दबाएँ।"
 
 #: netsetup:1081
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
 msgstr ""
+"यदि कोई बदलाव करना हो तो अभी 'संपादन' द्वारा कर सकते हैं (या बाद में 'netsetup' "
+"द्वारा पुनः विन्यस्त करें)।"
 
 #: netsetup:1085 netsetup:1098 netsetup:1141
 msgid "Domain Name"
-msgstr ""
+msgstr "डोमेन नाम"
 
 #: netsetup:1087 netsetup:1104
 msgid "IPv4 Addresses"
-msgstr ""
+msgstr "IPv4 पते"
 
 #: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
-msgstr ""
+msgstr "IPv4 गेटवे"
 
 #: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
-msgstr ""
+msgstr "IPv6 पते"
 
 #: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
-msgstr ""
+msgstr "IPv6 गेटवे"
 
 #: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
@@ -607,38 +634,38 @@ msgstr "नेटवर्क सेटअप पूर्ण होने क�
 #: netsetup:1138
 #, sh-format
 msgid "Your networking system is now configured to use DHCP"
-msgstr ""
+msgstr "आपका नेटवर्क सिस्टम अब डीएचसीपी उपयोग करने हेतु विन्यस्त है"
 
 #: netsetup:1143
 msgid "DHCP hostname"
-msgstr ""
+msgstr "डीएचसीपी होस्ट नाम"
 
 #: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
-msgstr ""
+msgstr "डीएचसीपी सर्वर उपयोग करें"
 
 #: netsetup:1145
 msgid "Netmask & Prefix"
-msgstr ""
+msgstr "नेटमास्क व प्रीफ़िक्स"
 
 #: netsetup:1146
 msgid "Gateways"
-msgstr ""
+msgstr "गेटवे"
 
 #: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
-msgstr ""
+msgstr "क्या यह सही है?  जारी रखने हेतु 'हाँ' या पुनः विन्यस्त करने हेतु 'नहीं' दबाएँ।"
 
 #: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
-msgstr "सेटिंग्स स्वीकृत की गई। सामान्य नेटवर्क विन्यास पूर्ण हुआ।"
+msgstr "सेटिंग्स स्वीकृत की गईं। सामान्य नेटवर्क विन्यास पूर्ण हुआ।"
 
 #: netsetup:1168
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
 msgstr ""
-"सेटिंग्स निरस्त की गई। यदि नेटवर्क सेटिंग्स पुनः विन्यस्त करनी हैं तो 'netsetup' कमांड पुनः "
+"सेटिंग्स निरस्त की गईं। यदि नेटवर्क सेटिंग्स पुनः विन्यस्त करनी हैं तो 'netsetup' कमांड पुनः "
 "निष्पादित करें।"
 
 #: setup.netsetup:36
@@ -647,4 +674,4 @@ msgstr "नेटवर्क विन्यस्त करें?"
 
 #: setup.netsetup:36
 msgid "Would you like to configure your network?"
-msgstr "क्या आप नेटवर्क विन्यस्त करना चाहते हैं ?"
+msgstr "क्या आप नेटवर्क विन्यस्त करना चाहते हैं?"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-22 15:56+0000\n"
 "Last-Translator: GabiT. <splanckx@gmail.com>\n"
 "Language-Team: Romanian (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,40 +24,44 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Această acțiune necesită privilegii root."
 
-#: service:46
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "Niciun serviciu ${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:63
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}Pornire${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+"${BOLDCYAN}Pornire${COLOR_RESET} serviciu "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:50 service:62 service:80
-#, sh-format
-msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "Nici un serviciu ${BOLDWHITE}${servicename}${COLOR_RESET} "
-
-#: service:56
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "${BOLDYELLOW}Oprire serviciu ${BOLDWHITE}${servicename}${COLOR_RESET}"
+msgstr ""
+"${BOLDYELLOW}Oprire${COLOR_RESET} serviciu "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "${BOLDCYAN}Repornire serviciu ${BOLDWHITE}${servicename}${COLOR_RESET}"
+msgstr ""
+"${BOLDCYAN}Repornire${COLOR_RESET} serviciu "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
 msgstr "Serviciul $service"
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr "utilizare : service start|stop|restart|list [nume_serviciu]"

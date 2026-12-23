@@ -1,0 +1,697 @@
+# Danish translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "Du skal have root-rettigheder for at køre dette"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "IP-adressen, du har indtastet, er ikke gyldig."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr ""
+"Der skal være $ArG2 grupper af tal adskilt af punktummer, for eksempel:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "Ret venligst eventuelle fejl i IP-adressen."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "UGYLDIG IP"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "Tilbage"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "Indtast venligst en gyldig IPv6-adresse."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "INGEN IPv4-ADRESSER"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Ingen IP angivet i indtastningen:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "UGYLDIG NETMASKE"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Ugyldig netmaske angivet i indtastningen:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Gyldige netmasker ligger i intervallet 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "INGEN IPv6-ADRESSER"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "UGYLDIGT PRÆFIKS"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Ugyldigt præfiks angivet i indtastningen:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Gyldige præfikser ligger i intervallet 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "VLAN-id"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Det ser ikke ud til at være et gyldigt VLAN-id."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "Først skal vi bruge det navn, du vil give din vært."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "Lige nu skal der kun bruges selve værtsnavnet - ikke domænet."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "Indtast værtsnavn:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "INDTAST VÆRTSNAVN"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "Afslut"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "Nu skal vi bruge domænenavnet for denne maskine, f.eks.:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "Skriv ikke et foranstillet '.'"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "Indtast domænenavn for"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "INDTAST DOMÆNENAVN"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr ""
+"Nogle avancerede netværksopsætninger kræver et VLAN-id for at kunne oprette "
+"forbindelse til netværket."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "Vil du konfigurere et VLAN-id nu?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "Medmindre du er sikker på, at du skal bruge et VLAN-id, så vælg 'Nej'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "FORBIND VIA VLAN"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "Spring over"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "Indtast VLAN-id'et for dette netværk:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "KONFIGURATIONSTYPE FOR"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "Nu skal vi vide, hvordan din maskine forbinder til netværket."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"Hvis du har et internt netværkskort og har fået tildelt IP-adresse, gateway "
+"og DNS, så brug valget 'static IP' til at indtaste værdierne."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"Hvis din IP-adresse tildeles af en DHCP-server (bruges ofte af kabelmodem- "
+"og DSL-udbydere), så vælg 'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"Vælg 'NetworkManager', hvis NetworkManager-dæmonen automatisk skal håndtere "
+"dine kablede og trådløse netværkskort (det er enkelt og virker som regel)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"IPv6-netværk kan også bruge SLAAC (Stateless Address Autoconfiguration) til "
+"at tildele en adresse ud fra Router Advertisements."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "Hvis du ikke har et netværkskort, så vælg 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "Hvilken type netværksopsætning ønsker du?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "Brug en statisk IP-adresse til at konfigurere ethernet"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "Brug en DHCP-server til at konfigurere ethernet"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "Konfigurér netværket automatisk med NetworkManager"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "Brug SLAAC til at konfigurere ethernet (kun IPv6)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "Opsæt en loopback-forbindelse (modem eller intet net)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "Vælg venligst den type DHCP, netværket skal konfigureres med."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"Vælg 'DHCPv4' til et IPv4-netværk (det er den mest almindelige type netværk "
+"og det sikre valg)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"Vælg 'DHCPv6' til et rent IPv6-netværk eller 'Begge' for at forsøge at "
+"opsætte begge typer."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "VÆLG DHCP-TYPE"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "Et IPv4-baseret netværk uden IPv6-konfiguration"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "Et IPv6-baseret netværk uden IPv4-konfiguration"
+
+#: netsetup:704
+msgid "Both"
+msgstr "Begge"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "En kombination af IPv4- og IPv6-netværk"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr ""
+"Nogle netværksudbydere kræver, at DHCP-værtsnavnet er angivet for at kunne "
+"oprette forbindelse."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"I så fald har de tildelt din maskine et værtsnavn, som kan ligne CC-NUMBER-A "
+"(det afhænger af din internetudbyder)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "Hvis du har fået tildelt et DHCP-værtsnavn, så indtast det herunder."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr ""
+"Hvis du ikke har et DHCP-værtsnavn, så lad feltet være tomt eller vælg "
+"'Spring over'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "ANGIV DHCP-VÆRTSNAVN"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "Indtast IPv4-adresserne for denne vært."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"Du kan angive en eller flere IPv4-adresser med netmasker, adskilt af "
+"mellemrum, i formatet:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "IP-adresse"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "CIDR-netmaske"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "For eksempel:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "eller"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "Netmasken 255.255.255.0 i gammel stil svarer til 24 i CIDR-stil."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "Angives der ingen netmaske, bruges 24 som standard."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "Den første indtastede adresse bliver værtens primære IPv4-adresse."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr ""
+"Vil du ikke konfigurere en statisk IPv4-adresse, så lad feltet være tomt "
+"eller vælg 'Spring over'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "INDTAST IPv4-ADRESSER"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "INDTAST IPv4-GATEWAYADRESSE"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "Indtast adressen på IPv4-gatewayen på dit netværk, f.eks.:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Har du ingen IPv4-gateway på dit netværk, så lad feltet være tomt eller vælg "
+"'Spring over'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "Indtast IPv4-gatewayadresse:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "INDTAST IPv6-ADRESSER"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "Indtast IPv6-adresserne for denne vært."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"Du kan angive en eller flere IPv6-adresser med præfikser, adskilt af "
+"mellemrum, i formatet:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "præfiks"
+
+#: netsetup:830
+msgid "For example"
+msgstr "For eksempel"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "Angives der intet præfiks, bruges 64 som standard."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"Vil du ikke konfigurere en statisk IPv6-adresse, eller ved du ikke, hvad du "
+"skal skrive, så lad feltet være tomt eller vælg 'Spring over'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "INDTAST IPv6-GATEWAYADRESSE"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "Indtast adressen på IPv6-gatewayen på dit netværk, f.eks.:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Har du ingen IPv6-gateway på dit netværk, så lad feltet være tomt eller vælg "
+"'Spring over'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "Indtast IPv6-gatewayadresse:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "INGEN IP-ADRESSER"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"Du har ikke konfigureret nogen IP-adresser for denne vært. Vil du fortsætte "
+"uden IP-adresser?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "BRUG EN NAVNESERVER?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "Skal du bruge en navneserver?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "INDTAST NAVNESERVERENS IP-ADRESSE"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "Angiv venligst IP-adressen på navneserveren, f.eks."
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "Du kan senere tilføje flere navneservere ved at redigere"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "Primær navneserver:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "SØG EFTER NETVÆRKSKORT?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"Hvis du vil, kan vi undersøge, hvilket netværkskort der sidder i din "
+"maskine, og hvis vi finder et, oprette et /etc/rc.d/rc.netdevice-script, der "
+"indlæser modulet til det under opstarten.  Der er en lille risiko for, at "
+"søgningen kan give problemer, men det virker næsten altid.  Vil du hellere "
+"konfigurere systemet manuelt, kan du springe søgningen over og senere "
+"redigere /etc/rc.d/rc.modules eller /etc/modules.conf, så det rigtige modul "
+"indlæses."
+
+#: netsetup:988
+msgid "probe"
+msgstr "søg"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "søg efter netværkskort, der skal opsættes"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "spring-over"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "søg ikke;  redigér /etc/rc.d/rc.modules senere"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "KORT FUNDET"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "Der er fundet et netværkskort, som bruger modulet $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "INTET KORT FUNDET"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"Der kunne desværre ikke findes noget netværkskort på dit system.  Nogle kort "
+"(som NE2000-kort uden PCI) skal have angivet den I/O-adresse, de skal bruge, "
+"og kan ikke søges efter på sikker vis. Du må forsøge at konfigurere kortet "
+"senere ved at redigere /etc/rc.d/rc.modules eller genkompilere din kerne."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "NETVÆRKSOPSÆTNING FULDFØRT"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "Dit netværk er nu konfigureret til at bruge loopback:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "IP-adresser"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr ""
+"Er det korrekt?  Tryk 'Ja' for at fortsætte eller 'Nej' for at afbryde."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"Dit netværk er nu konfigureret til at bruge NetworkManager til håndtering af "
+"kablede og trådløse netværk."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"For at opsætte trådløse netværk og se status skal du føje panelelementet "
+"Network Management til dit skrivebord."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr "Er det korrekt?  Tryk 'Ja' for at bekræfte eller 'Nej' for at afbryde."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "Dit system er nu sat op til automatisk at konfigurere en IPv6-adresse:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "Værtsnavn"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "Domænenavn"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "ingen"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "brug IPv6 SLAAC"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "Navneserver"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Hvis det er korrekt, så tryk 'Ja' for at bekræfte eller 'Nej' for at afbryde."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "BEKRÆFT NETVÆRKSOPSÆTNING"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "Acceptér"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "Redigér"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "Afbryd"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "Dette er de indstillinger, du har indtastet."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "Tryk ENTER for at acceptere dem og fuldføre netværksopsætningen."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"Hvis du vil ændre noget, kan du gøre det nu med 'Redigér' (eller konfigurere "
+"igen senere med 'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "Domænenavn"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "IPv4-adresser"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "IPv4-gateway"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "IPv6-adresser"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "IPv6-gateway"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "BEKRÆFT AFSLUTTET OPSÆTNING"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "Dit netværk er nu konfigureret til at bruge DHCP"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "DHCP-værtsnavn"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "brug DHCP-server"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "Netmaske og præfiks"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "Gateways"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr ""
+"Er det korrekt?  Tryk 'Ja' for at fortsætte eller 'Nej' for at konfigurere "
+"igen."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr ""
+"Indstillingerne er accepteret.  Den grundlæggende netværkskonfiguration er "
+"fuldført."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"Indstillingerne er kasseret.  Kør kommandoen 'netsetup' igen, hvis du vil "
+"konfigurere netværket på ny."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "KONFIGURÉR NETVÆRK?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "Vil du konfigurere dit netværk?"

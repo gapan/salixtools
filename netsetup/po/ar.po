@@ -1,0 +1,673 @@
+# Arabic translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "تحتاج إلى صلاحيات الجذر لتشغيل هذا"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "عنوان IP الذي أدخلته غير صالح."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr "يجب أن تكون هناك $ArG2 مجموعات من الأرقام مفصولة بنقاط، مثلا:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "المرجو تصحيح الأخطاء في عنوان IP."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "عنوان IP غير صالح"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "رجوع"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "المرجو إدخال عنوان IPv6 صالح."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "لا توجد عناوين IPv4"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "لم يحدد أي عنوان IP في المدخلة:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "قناع شبكة غير صالح"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "قناع شبكة غير صالح في المدخلة:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "أقنعة الشبكة الصالحة تكون في المجال 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "لا توجد عناوين IPv6"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "بادئة غير صالحة"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "بادئة غير صالحة في المدخلة:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "البادئات الصالحة تكون في المجال 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "معرف VLAN"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "لا يبدو هذا معرف VLAN صالحا."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "أولا، نحتاج إلى الاسم الذي تريد إعطاءه لمضيفك."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "المطلوب الآن هو اسم المضيف الأساسي فقط، دون النطاق."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "أدخل اسم المضيف:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "إدخال اسم المضيف"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "خروج"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "نحتاج الآن إلى اسم النطاق لهذا الجهاز، مثل:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "لا تضع '.' في البداية"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "أدخل اسم النطاق للمضيف"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "إدخال اسم النطاق"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr "تتطلب بعض إعدادات الشبكة المتقدمة معرف VLAN للاتصال بالشبكة."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "هل تريد إعداد معرف VLAN الآن؟"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "ما لم تكن متأكدا من حاجتك إلى معرف VLAN، فاختر 'لا'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "الاتصال عبر VLAN"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "تخطي"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "أدخل معرف VLAN المستعمل في هذه الشبكة:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "نوع الإعداد للمضيف"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "نحتاج الآن إلى معرفة كيفية اتصال جهازك بالشبكة."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"إذا كانت لديك بطاقة شبكة داخلية وعنوان IP مخصص وبوابة و DNS، فاستعمل الخيار "
+"'static IP' لإدخال هذه القيم."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"إذا كان عنوان IP يمنحه خادم DHCP (شائع في خدمات مودم الكابل و DSL)، فاختر "
+"'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"اختر 'NetworkManager' إذا أردت أن يتولى عفريت NetworkManager آليا إدارة "
+"واجهات الشبكة السلكية واللاسلكية (هذا بسيط ويعمل عادة)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"يمكن لشبكات IPv6 أيضا استعمال SLAAC (الإعداد الآلي للعناوين دون حالة) لمنح "
+"عنوان بناء على إعلانات الموجه."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "إذا لم تكن لديك بطاقة شبكة، فاختر 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "ما نوع إعداد الشبكة الذي تريده؟"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "استعمال عنوان IP ثابت لإعداد إيثرنت"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "استعمال خادم DHCP لإعداد إيثرنت"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "إعداد الشبكة آليا باستعمال NetworkManager"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "استعمال SLAAC لإعداد إيثرنت (IPv6 فقط)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "إعداد اتصال loopback (مودم أو دون شبكة)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "المرجو اختيار نوع DHCP المستعمل لإعداد الشبكة."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"اختر 'DHCPv4' للإعداد لشبكة IPv4 (هذا أكثر أنواع الشبكات شيوعا، وهو الخيار "
+"الآمن)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"اختر 'DHCPv6' لشبكة IPv6 خالصة، أو 'كلاهما' لمحاولة إعداد نوعي الشبكة معا."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "اختيار نوع DHCP"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "شبكة IPv4، دون إعداد IPv6"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "شبكة IPv6، دون إعداد IPv4"
+
+#: netsetup:704
+msgid "Both"
+msgstr "كلاهما"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "مزيج من شبكتي IPv4 و IPv6"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr "يشترط بعض مزودي الشبكة ضبط اسم مضيف DHCP للاتصال."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"في هذه الحالة يكونون قد خصصوا لجهازك اسم مضيف قد يشبه CC-NUMBER-A (حسب مزود "
+"خدمة الإنترنت)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "إذا خصص لك اسم مضيف DHCP، فالمرجو إدخاله أدناه."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr "إذا لم يكن لديك اسم مضيف DHCP، فاتركه فارغا أو اختر 'تخطي'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "ضبط اسم مضيف DHCP"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "أدخل عناوين IPv4 لهذا المضيف."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"يمكنك سرد عنوان IPv4 واحد أو أكثر، تفصل بينها مسافات، مع أقنعة الشبكة "
+"بالصيغة:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "عنوان IP"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "قناع شبكة CIDR"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "مثلا:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "أو"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "قناع الشبكة بالنمط القديم 255.255.255.0 يكافئ 24 بنمط CIDR."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "إذا لم يحدد قناع الشبكة فستستعمل القيمة الافتراضية 24."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "أول عنوان تدخله سيكون عنوان IPv4 الرئيسي لهذا المضيف."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr "إذا كنت لا تريد إعداد عنوان IPv4 ثابت، فاتركه فارغا أو اختر 'تخطي'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "إدخال عناوين IPv4"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "إدخال عنوان بوابة IPv4"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "أدخل عنوان بوابة IPv4 في شبكتك، مثل:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr "إذا لم تكن في شبكتك بوابة IPv4، فاتركه فارغا أو اختر 'تخطي'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "أدخل عنوان بوابة IPv4:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "إدخال عناوين IPv6"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "أدخل عناوين IPv6 لهذا المضيف."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"يمكنك سرد عنوان IPv6 واحد أو أكثر، تفصل بينها مسافات، مع بادئاتها بالصيغة:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "البادئة"
+
+#: netsetup:830
+msgid "For example"
+msgstr "مثلا"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "إذا لم تحدد البادئة فستستعمل القيمة الافتراضية 64."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"إذا كنت لا تريد إعداد عنوان IPv6 ثابت أو لا تعرف ما تكتب، فاتركه فارغا أو "
+"اختر 'تخطي'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "إدخال عنوان بوابة IPv6"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "أدخل عنوان بوابة IPv6 في شبكتك، مثل:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr "إذا لم تكن في شبكتك بوابة IPv6، فاتركه فارغا أو اختر 'تخطي'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "أدخل عنوان بوابة IPv6:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "لا توجد عناوين IP"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"لم تقم بإعداد أي عنوان IP لهذا المضيف. هل أنت متأكد من المتابعة دون عناوين "
+"IP؟"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "استعمال خادم أسماء؟"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "هل ستستعمل خادم أسماء؟"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "إدخال عنوان IP لخادم الأسماء"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "المرجو إعطاء عنوان IP لخادم الأسماء المراد استعماله، مثل"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "يمكنك إضافة خوادم أسماء أخرى لاحقا بتحرير الملف"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "خادم الأسماء الرئيسي المراد استعماله:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "البحث عن بطاقة الشبكة؟"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"إن أردت، يمكننا الفحص لمعرفة نوع بطاقة الشبكة في جهازك، وإذا وجدنا واحدة "
+"ننشئ السكربت /etc/rc.d/rc.netdevice لتحميل وحدتها عند الإقلاع.  هناك خطر "
+"طفيف أن يسبب الفحص مشاكل، لكنه ينجح دائما تقريبا.  وإن كنت تفضل إعداد نظامك "
+"يدويا، فيمكنك تخطي الفحص وتعديل /etc/rc.d/rc.modules أو /etc/modules.conf "
+"لاحقا لتحميل الوحدة المناسبة."
+
+#: netsetup:988
+msgid "probe"
+msgstr "فحص"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "البحث عن بطاقات الشبكة لإعدادها"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "تخطي"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "تخطي الفحص؛  تعديل /etc/rc.d/rc.modules لاحقا"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "تم العثور على بطاقة"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "تم العثور على بطاقة شبكة تستعمل الوحدة $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "لم يتم العثور على بطاقة"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"عذرا، لم يتم العثور على أي بطاقة شبكة في نظامك.  بعض البطاقات (مثل NE2000 من "
+"غير PCI) يجب أن يحدد لها عنوان الإدخال/الإخراج ولا يمكن فحصها بأمان. عليك "
+"محاولة إعداد البطاقة لاحقا بتعديل /etc/rc.d/rc.modules أو إعادة تصريف النواة."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "اكتمل إعداد الشبكة"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "تم الآن إعداد نظام الشبكة لاستعمال loopback:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "عناوين IP"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr "هل هذا صحيح؟  اضغط 'نعم' للمتابعة، أو 'لا' للتخلي."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"تم الآن إعداد نظام الشبكة لاستعمال NetworkManager لإدارة الشبكات السلكية "
+"واللاسلكية."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"لإعداد الشبكات اللاسلكية وعرض حالتها، أضف ودجة إدارة الشبكة (Network "
+"Management) إلى لوحة التحكم في سطح مكتبك."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr "هل هذا صحيح؟  اضغط 'نعم' للتأكيد، أو 'لا' للتخلي."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "تم الآن إعداد نظامك ليضبط عنوان IPv6 آليا:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "اسم المضيف"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "اسم النطاق"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "لا شيء"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "استعمال SLAAC لـ IPv6"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "خادم الأسماء"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr "إن كان هذا صحيحا، فاضغط 'نعم' للتأكيد، أو 'لا' للتخلي."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "تأكيد إعداد الشبكة"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "قبول"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "تحرير"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "تخلي"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "هذه هي الإعدادات التي أدخلتها."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "لقبولها وإتمام إعداد الشبكة، اضغط ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"إذا أردت إجراء أي تغيير، فيمكنك ذلك الآن باستعمال 'تحرير' (أو إعادة الإعداد "
+"لاحقا باستعمال 'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "اسم النطاق"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "عناوين IPv4"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "بوابة IPv4"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "عناوين IPv6"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "بوابة IPv6"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "تأكيد اكتمال الإعداد"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "تم الآن إعداد نظام الشبكة لاستعمال DHCP"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "اسم مضيف DHCP"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "استعمال خادم DHCP"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "قناع الشبكة والبادئة"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "البوابات"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr "هل هذا صحيح؟  اضغط 'نعم' للمتابعة، أو 'لا' لإعادة الإعداد."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "تم قبول الإعدادات.  اكتمل الإعداد الأساسي للشبكة."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"تم تجاهل الإعدادات.  شغل الأمر 'netsetup' مجددا إذا أردت إعادة إعداد الشبكة."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "إعداد الشبكة؟"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "هل تريد إعداد شبكتك؟"

@@ -37,7 +37,7 @@ msgstr "HIBA: Túl sok paraméter"
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "A futtatásához rendszergazdai (root) jogosultság szükséges"
 
 #: localesetup:70
 #, sh-format

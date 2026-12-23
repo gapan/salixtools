@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 19:35+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Greek (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,22 +24,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Απαιτούνται δικαιώματα υπερχρήστη για την εκτέλεση"
 
-#: reposetup:139
+#: reposetup:147
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Επιλέξτε αποθετήριο"
 
-#: reposetup:141
+#: reposetup:149
 #, sh-format
 msgid "Select"
 msgstr "Επιλογή"
 
-#: reposetup:142
+#: reposetup:150
 #, sh-format
 msgid "Cancel"
 msgstr "Άκυρο"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -50,7 +50,7 @@ msgstr ""
 "βρίσκεται το αποθετήριο εμφανίζεται στα δεξιά. Η επιλογή σας θα εφαρμοστεί "
 "στα αρχεία /etc/slapt-get/slapt-getrc και /etc/slapt-get/slapt-srcrc:"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -59,79 +59,79 @@ msgstr ""
 "ΠΡΟΣΟΧΗ: Αν έχετε πραγματοποιήσει κάποιες αλλαγές στις γραμμές SOURCE των "
 "αρχείων αυτών, αυτές οι αλλαγές θα χαθούν!"
 
-#: reposetup:158
+#: reposetup:166
 #, sh-format
 msgid "Update package caches?"
 msgstr "Ενημέρωση της τοπικής αποθήκης πακέτων;"
 
-#: reposetup:159
+#: reposetup:167
 #, sh-format
 msgid "Update"
 msgstr "Ενημέρωση"
 
-#: reposetup:160
+#: reposetup:168
 #, sh-format
 msgid "Do not update"
 msgstr "Χωρίς ενημέρωση"
 
-#: reposetup:161
+#: reposetup:169
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
-msgstr "Θέλετε να ενημερώστε την τοπική αποθήκη πακέτων και SlackBuild;"
+msgstr "Θέλετε να ενημερώσετε την τοπική αποθήκη πακέτων και SlackBuild;"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "USAGE:"
 msgstr "ΧΡΗΣΗ:"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "mirror"
 msgstr "καθρέπτης"
 
-#: reposetup:225
+#: reposetup:233
 #, sh-format
 msgid "OPTIONS:"
 msgstr "ΠΑΡΑΜΕΤΡΟΙ:"
 
-#: reposetup:226
+#: reposetup:234
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Δηλώση ενός καθρέπτη αποθετηρίου χειροκίνητα"
 
-#: reposetup:227
+#: reposetup:235
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr ""
 "Χρήση της τοπικής λίστας καθρεπτών αποθετηρίων χωρίς να κατεβεί καινούρια "
 "λίστα"
 
-#: reposetup:228
+#: reposetup:236
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Χωρίς ανανέωση/ερώτηση για ανανέωση των τοπικών δεδομένων των πακέτων"
 
-#: reposetup:229
+#: reposetup:237
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Εκτύπωση του επιλεγμένου αποθετηρίου"
 
-#: reposetup:230
+#: reposetup:238
 #, sh-format
 msgid "This help message"
 msgstr "Το παρόν μήνυμα βοήθειας"
 
-#: reposetup:282
+#: reposetup:292
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ΣΦΑΛΜΑ: Μεγάλος αριθμός παραμέτρων"
 
-#: reposetup:297 reposetup:318
+#: reposetup:315 reposetup:336
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Ανανέωση της λίστας καθρεπτών αποθετηρίων από"
 
-#: reposetup:304 reposetup:325
+#: reposetup:322 reposetup:344
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Η ανάκτηση της λίστας καθρεπτών αποθετηρίων απέτυχε"

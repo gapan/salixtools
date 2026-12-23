@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,7 +23,7 @@ msgstr ""
 #: keyboardsetup:16
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Вам потрібно права суперкористувача для запуску цього"
+msgstr "Вам потрібні права суперкористувача для запуску цього"
 
 #: keyboardsetup:62
 #, sh-format
@@ -55,7 +55,7 @@ msgstr "статус IBus, on або off"
 msgid "do not apply changes on the fly, only edit settings files"
 msgstr "не застосовувати змін відразу, а тільки редагувати файли конфігурації"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
@@ -64,62 +64,62 @@ msgstr ""
 "ПОМИЛКА: $OPTARG не є правильною розкладкою. Ви можете подивитися в "
 "$salixtoolsdir/keymaps список правильних розкладок"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "ПОМИЛКА: $OPTARG не є правильною опцією."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ПОМИЛКА: Забагато аргументів"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Налаштування клавіатури"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "ОК"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "Вийти"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "Виберіть Вашу улюблену розкладку клавіатури:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Налаштування numlock"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
-msgstr "Включено"
+msgstr "Увімкнено"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
-msgstr "Виключено"
+msgstr "Вимкнено"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
-msgstr "Ви бажаєте мати numlock включеним чи виключеним по завчуванню?"
+msgstr "Ви бажаєте мати numlock увімкненим чи вимкненим за замовчуванням?"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "Конфігурація IBus"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -128,10 +128,9 @@ msgid ""
 "take effect."
 msgstr ""
 "IBus є платформою вводу для китайської, японської, корейської та багатьох "
-"інших мов при використанні графічного середовища. Ви бажаєте включити або "
-"відключити її при завантаженні? \n"
-"\n"
-"Вам доведеться перезавантажити комп'ютер для застосування змін."
+"інших мов при використанні графічного середовища. Ви бажаєте увімкнути чи "
+"вимкнути її при завантаженні?\\n\\nВам доведеться перезавантажити комп’ютер "
+"для застосування змін."
 
 #, sh-format
 #~ msgid "the SCIM state, on or off"

@@ -22,11 +22,11 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Du behöver root-behörighet för att köra det här"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
-msgstr "IP-adressen du har angivet är inte giltig."
+msgstr "IP-adressen du har angett är inte giltig."
 
 #: netsetup:433
 #, sh-format
@@ -52,7 +52,7 @@ msgstr "Ange en giltig IPv6-adress."
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr "INGA IPv4 ADRESSER"
+msgstr "INGA IPv4-ADRESSER"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
@@ -72,7 +72,7 @@ msgstr "Giltig nätmask skall vara i omfånget 1-32."
 
 #: netsetup:502
 msgid "NO IPv6 ADDRESSES"
-msgstr "INGA IPv6 ADRESSER"
+msgstr "INGA IPv6-ADRESSER"
 
 #: netsetup:515
 msgid "INVALID PREFIX"
@@ -89,7 +89,7 @@ msgstr "Giltiga prefix ligger i intervallet 1-128."
 #: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
 #: netsetup:1142
 msgid "VLAN ID"
-msgstr "VLAN ID"
+msgstr "VLAN-ID"
 
 #: netsetup:533
 msgid "That doesn't appear to be a valid VLAN ID."
@@ -101,7 +101,7 @@ msgstr "Först behöver vi det namn som du vill ge din värd."
 
 #: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
-msgstr "Det är bara basvärdsnamn som behövs just nu - inte domänen."
+msgstr "Det är bara basvärdnamnet som behövs just nu - inte domänen."
 
 #: netsetup:582
 msgid "Enter hostname:"
@@ -174,7 +174,7 @@ msgid ""
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
 "Om du har ett internt nätverkskort och en tilldelad IP-adress, gateway och "
-"DNS, använd alternativet \"statisk IP\" för att ange dessa värden."
+"DNS, använd alternativet \"static IP\" för att ange dessa värden."
 
 #: netsetup:660
 msgid ""
@@ -216,7 +216,7 @@ msgstr "Använd en statisk IP-adress för att konfigurera Ethernet"
 
 #: netsetup:679
 msgid "Use a DHCP server to configure ethernet"
-msgstr "Använd en DHCP-server för att konfigurera ethernet"
+msgstr "Använd en DHCP-server för att konfigurera Ethernet"
 
 #: netsetup:680
 msgid "Autoconfigure network using NetworkManager"
@@ -249,7 +249,7 @@ msgid ""
 "types of network."
 msgstr ""
 "Välj \"DHCPv6\" för ett rent IPv6-nätverk, eller \"Båda\" för att försöka "
-"ställa in båda typerna av nätverk"
+"ställa in båda typerna av nätverk."
 
 #: netsetup:700
 msgid "SELECT DHCP TYPE"
@@ -269,7 +269,7 @@ msgstr "Båda"
 
 #: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
-msgstr "En kombination av IPv4 och IPv6-nätverk"
+msgstr "En kombination av IPv4- och IPv6-nätverk"
 
 #: netsetup:719
 msgid ""
@@ -300,7 +300,7 @@ msgstr ""
 
 #: netsetup:723
 msgid "SET DHCP HOSTNAME"
-msgstr "ANGE DHCP VÄRDNAMN"
+msgstr "ANGE DHCP-VÄRDNAMN"
 
 #: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
@@ -320,7 +320,7 @@ msgstr "IP-adress"
 
 #: netsetup:756
 msgid "CIDR netmask"
-msgstr "CIDR nätmask"
+msgstr "CIDR-nätmask"
 
 #: netsetup:757
 msgid "For example:"
@@ -332,7 +332,7 @@ msgstr "eller"
 
 #: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
-msgstr "Den gammal stilen på nätmask 255.255.255.0 motsvarar 24 i CIDR-stil."
+msgstr "Den gamla stilen för nätmask 255.255.255.0 motsvarar 24 i CIDR-stil."
 
 #: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
@@ -354,11 +354,11 @@ msgstr ""
 
 #: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
-msgstr "ANGE IPv4 ADRESSER"
+msgstr "ANGE IPv4-ADRESSER"
 
 #: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
-msgstr "ANGE IPv4 GATEWAY-ADRESS"
+msgstr "ANGE IPv4-GATEWAYADRESS"
 
 #: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
@@ -374,15 +374,15 @@ msgstr ""
 
 #: netsetup:798
 msgid "Enter IPv4 gateway address:"
-msgstr "Ange IPv4 gateway-adress:"
+msgstr "Ange IPv4-gatewayadress:"
 
 #: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
-msgstr "ANGE IPv6 ADRESSER"
+msgstr "ANGE IPv6-ADRESSER"
 
 #: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
-msgstr "Ange IPv6 adresser för denna värd."
+msgstr "Ange IPv6-adresserna för denna värd."
 
 #: netsetup:828
 msgid ""
@@ -398,7 +398,7 @@ msgstr "prefix"
 
 #: netsetup:830
 msgid "For example"
-msgstr "Till exempel:"
+msgstr "Till exempel"
 
 #: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
@@ -414,7 +414,7 @@ msgstr ""
 
 #: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
-msgstr "ANGE IPv6 GATEWAY-ADRESS"
+msgstr "ANGE IPv6-GATEWAYADRESS"
 
 #: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
@@ -430,11 +430,11 @@ msgstr ""
 
 #: netsetup:866
 msgid "Enter IPv6 gateway address:"
-msgstr "Ange IPv6 gateway-adress:"
+msgstr "Ange IPv6-gatewayadress:"
 
 #: netsetup:890
 msgid "NO IP ADDRESSES"
-msgstr "INGA IP ADRESSER"
+msgstr "INGA IP-ADRESSER"
 
 #: netsetup:891
 msgid ""
@@ -454,11 +454,11 @@ msgstr "Kommer du att ha tillgång till en namnserver?"
 
 #: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
-msgstr "ANGE NAMNSERVER IP-ADRESS"
+msgstr "ANGE NAMNSERVERNS IP-ADRESS"
 
 #: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
-msgstr "Ange IP-adressen till namnservern som ska användas, t.ex"
+msgstr "Ange IP-adressen till namnservern som ska användas, t.ex."
 
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
@@ -486,7 +486,7 @@ msgstr ""
 "maskin, och om vi hittar en skapa ett /etc/rc.d/rc.netdevice skript för att "
 "ladda modulen för den vid uppstart. Det finns en liten risk att avkänningen "
 "kan orsaka problem, men det fungerar nästan alltid. Om du hellre vill "
-"konfigurera systemet manuellt, kan du hoppa över avsöknings-processen och "
+"konfigurera systemet manuellt, kan du hoppa över avsökningsprocessen och "
 "redigera /etc/rc.d/rc.modules eller /etc/modules.conf senare för att ladda "
 "rätt modul."
 
@@ -508,12 +508,12 @@ msgstr "hoppa över avsökning; redigera /etc/rc.d/rc.modules senare"
 
 #: netsetup:1002 netsetup:1019
 msgid "CARD DETECTED"
-msgstr "KORTDETEKTERING"
+msgstr "KORT UPPTÄCKT"
 
 #: netsetup:1002 netsetup:1019
 #, sh-format
 msgid "A networking card using the $card.o module has been detected."
-msgstr "En nätverkskortet som använder $card.o modulen har upptäckts."
+msgstr "Ett nätverkskort som använder modulen $card.o har upptäckts."
 
 #: netsetup:1027
 msgid "NO CARD DETECTED"
@@ -526,14 +526,14 @@ msgid ""
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
 msgstr ""
-"Ledsen, men inget nätverkskort kan upptäckas på ditt system. Vissa kort (som "
-"icke-PCI NE2000s) skall förses med I/O-adress att använda och kan inte "
+"Ledsen, men inget nätverkskort kunde upptäckas på ditt system. Vissa kort "
+"(som icke-PCI NE2000s) skall förses med I/O-adress att använda och kan inte "
 "undersökas på ett säkert sätt. Du måste försöka att konfigurera kortet "
 "senare genom att redigera /etc/rc.d/rc.modules eller kompilera om din kärna."
 
 #: netsetup:1038 netsetup:1049 netsetup:1059
 msgid "NETWORK SETUP COMPLETE"
-msgstr "INSTÄLLNING AV NÄTVERKSKORT KLAR"
+msgstr "NÄTVERKSINSTÄLLNINGEN KLAR"
 
 #: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
@@ -555,7 +555,7 @@ msgid ""
 "wireless network management."
 msgstr ""
 "Ditt nätverkssystem är nu konfigurerat för att använda NetworkManager för "
-"trådbundna och trådlösa nätverkshantering."
+"hantering av trådbundna och trådlösa nätverk."
 
 #: netsetup:1051
 msgid ""
@@ -573,7 +573,7 @@ msgstr ""
 
 #: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr "Ditt system är nu inställt för att auto-konfigurera en IPv6 IP-adress:"
+msgstr "Ditt system är nu inställt för att autokonfigurera en IPv6-adress:"
 
 #: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
@@ -615,7 +615,7 @@ msgstr "Redigera"
 
 #: netsetup:1077
 msgid "Abandon"
-msgstr "Överge"
+msgstr "Avbryt"
 
 #: netsetup:1079
 msgid "These are the settings you have entered."
@@ -644,7 +644,7 @@ msgstr "IPv4-adresser"
 
 #: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
-msgstr "IPv4 Gateway"
+msgstr "IPv4-gateway"
 
 #: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
@@ -652,11 +652,11 @@ msgstr "IPv6-adresser"
 
 #: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
-msgstr "IPv6 Gateway"
+msgstr "IPv6-gateway"
 
 #: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
-msgstr "BEKRÄFTA INSTÄLLNING"
+msgstr "BEKRÄFTA SLUTFÖRD INSTÄLLNING"
 
 #: netsetup:1138
 #, sh-format
@@ -665,7 +665,7 @@ msgstr "Ditt nätverkssystem är nu konfigurerat att använda DHCP"
 
 #: netsetup:1143
 msgid "DHCP hostname"
-msgstr "DHCP värdnamn"
+msgstr "DHCP-värdnamn"
 
 #: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
@@ -688,14 +688,14 @@ msgstr ""
 #: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
 msgstr ""
-"Inställningar accepteras. Grundläggande nätverkskonfiguration är komplett."
+"Inställningarna har godkänts.  Grundläggande nätverkskonfiguration är klar."
 
 #: netsetup:1168
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
 msgstr ""
-"Inställningar kastades. Kör \"netsetup\" kommandot igen om du måste "
+"Inställningarna kastades.  Kör kommandot \"netsetup\" igen om du måste "
 "konfigurera nätverksinställningarna."
 
 #: setup.netsetup:36

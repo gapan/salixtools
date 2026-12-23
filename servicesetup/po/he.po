@@ -20,7 +20,7 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "נדרשות הרשאות root כדי להריץ זאת"
 
 #: servicesetup:59
 #, sh-format
@@ -45,4 +45,4 @@ msgstr "השירותים הנבחרים יופעלו בזמן הפעלת המע�
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "סוג השירות: $service"
+msgstr "השירות $service"

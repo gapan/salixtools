@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,7 +23,7 @@ msgstr ""
 #: usersetup:18
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Вам потрібно права суперкористувача для запуску цього"
+msgstr "Вам потрібні права суперкористувача для запуску цього"
 
 #: usersetup:43
 #, sh-format
@@ -38,37 +38,37 @@ msgstr "Вийти з налаштування користувачів"
 #: usersetup:45
 #, sh-format
 msgid "Users accounts management"
-msgstr "Керування рахунками користувачів"
+msgstr "Керування обліковими записами користувачів"
 
 #: usersetup:47
 #, sh-format
 msgid "Please choose an option..."
-msgstr "Будь ласка, виберіть опцію"
+msgstr "Будь ласка, виберіть опцію..."
 
 #: usersetup:49
 #, sh-format
 msgid "Create a new account"
-msgstr "Створити новий рахунок"
+msgstr "Створити новий обліковий запис"
 
 #: usersetup:50
 #, sh-format
 msgid "Create a new account (advanced mode)"
-msgstr "Створити новий рахунок (розширений режим)"
+msgstr "Створити новий обліковий запис (розширений режим)"
 
 #: usersetup:51
 #, sh-format
 msgid "Modify account properties"
-msgstr "Змінити властивості рахунку"
+msgstr "Змінити властивості облікового запису"
 
 #: usersetup:52
 #, sh-format
 msgid "Change account password"
-msgstr "Змінити пароль рахунку"
+msgstr "Змінити пароль облікового запису"
 
 #: usersetup:53
 #, sh-format
 msgid "Delete accounts"
-msgstr "Видалити рахунки"
+msgstr "Видалити облікові записи"
 
 #: usersetup:54
 #, sh-format
@@ -93,15 +93,15 @@ msgstr "Видалити групи"
 #: usersetup:73 usersetup:196
 #, sh-format
 msgid "Account properties"
-msgstr "Властивості рахунку"
+msgstr "Властивості облікового запису"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
 msgstr "Властивості"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
 msgstr "Назад"
@@ -109,14 +109,14 @@ msgstr "Назад"
 #: usersetup:77
 #, sh-format
 msgid "Select an account to view its properties..."
-msgstr "Виберіть рахунок для перегляду його властивостей..."
+msgstr "Виберіть обліковий запис для перегляду його властивостей..."
 
 #: usersetup:90
 #, sh-format
 msgid "Account deletion"
-msgstr "Видалення рахунку"
+msgstr "Видалення облікового запису"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
 msgstr "Видалити"
@@ -124,7 +124,7 @@ msgstr "Видалити"
 #: usersetup:94
 #, sh-format
 msgid "Select an account to delete..."
-msgstr "Вибрати рахунок для видалення"
+msgstr "Вибрати обліковий запис для видалення..."
 
 #: usersetup:107
 #, sh-format
@@ -139,7 +139,7 @@ msgstr "Змінити"
 #: usersetup:111
 #, sh-format
 msgid "Select an account to change password for..."
-msgstr "Виберіть рахунок для зміни його паролю"
+msgstr "Виберіть обліковий запис для зміни його паролю..."
 
 #: usersetup:124
 #, sh-format
@@ -156,7 +156,7 @@ msgstr "Членство"
 msgid "Select a group to view memberships for..."
 msgstr "Вибрати групу для перегляду її учасників..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
 msgstr "Назва групи"
@@ -184,290 +184,294 @@ msgstr "Вибрати групу для вилучення..."
 #: usersetup:200
 #, sh-format
 msgid "Detailed information for account"
-msgstr "Детальна інформація про рахунок"
+msgstr "Детальна інформація про обліковий запис"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
 msgstr "Повне ім’я"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
-msgstr "Назва рахунку"
+msgstr "Назва облікового запису"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
-msgstr "Основна групу"
+msgstr "Основна група"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
 msgstr "Домашня тека"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
 msgstr "Шел"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
 msgstr "Інші групи"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
 msgstr "Закінчення дії"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
 msgstr "Робота"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
 msgstr "Робочий телефон"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
 msgstr "Домашній телефон"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
 msgstr "Члени групи"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
 msgstr "Члени групи"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
-msgstr "Немає рахунків в групі"
-
-#: usersetup:263
-#, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr "Назва рахунку не повинна містити пропусків, виправте це..."
+msgstr "Немає облікових записів в групі"
 
 #: usersetup:265
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr "Назва рахунку $user вже існує, виберіть іншу назву..."
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Назва облікового запису не повинна містити пропусків, виправте це..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name is empty, please correct it..."
-msgstr "Назва рахунку пуста, виправте це..."
+msgid "The account name $user already exists, please choose another name..."
+msgstr "Назва облікового запису $user вже існує, виберіть іншу назву..."
 
 #: usersetup:269
 #, sh-format
-msgid "An account name cannot begin with a number, please correct it..."
-msgstr "Назва рахунку починається з цифри, виправте це..."
+msgid "The account name is empty, please correct it..."
+msgstr "Назва облікового запису пуста, виправте це..."
 
 #: usersetup:271
 #, sh-format
-msgid ""
-"An account name cannot contain uppercase characters, please correct it..."
-msgstr "Назва рахунку не може містити букви верхнього регістру, виправте це..."
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "Назва облікового запису не може починатися з цифри, виправте це..."
 
 #: usersetup:273
 #, sh-format
-msgid "An account name cannot contain punctuation marks, please correct it..."
-msgstr "Назва рахунку не може містити знаки пунктуації, виправте це..."
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr ""
+"Назва облікового запису не може містити букви верхнього регістру, виправте "
+"це..."
 
-#: usersetup:286
+#: usersetup:275
+#, sh-format
+msgid "An account name cannot contain punctuation marks, please correct it..."
+msgstr ""
+"Назва облікового запису не може містити знаки пунктуації, виправте це..."
+
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
-msgstr "Введіть нову назву рахунку..."
+msgstr "Введіть назву нового облікового запису..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
-#, fuzzy, sh-format
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
 msgid "Failed to modify account"
-msgstr "Встановлення паролю для рахунку не вдалося"
+msgstr "Не вдалося змінити обліковий запис"
 
-#: usersetup:321
-#, fuzzy, sh-format
+#: usersetup:323
+#, sh-format
 msgid "Failed to create account"
-msgstr "Встановлення паролю для рахунку не вдалося"
+msgstr "Не вдалося створити обліковий запис"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
 msgstr "Членство в групах"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
 msgstr "ОК"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
-msgstr "Введіть основну групу для рахунку"
+msgstr "Введіть основну групу для облікового запису"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
 msgstr "Попередження"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
-msgstr "Введіть домашню теку для рахунку"
+msgstr "Введіть домашню теку для облікового запису"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
 msgstr ""
+"Домашню теку змінено, але файли не переміщено, а власника файлів не змінено."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
-msgstr "Введіть інтерпретатор шелу для рахунку"
+msgstr "Введіть інтерпретатор шелу для облікового запису"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
 msgstr "Додаткове членство в групах"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
-msgstr "Додати деякі додаткові групи до списку"
+msgstr "Додати деякі додаткові групи до списку..."
 
-#: usersetup:482
+#: usersetup:484
 #, sh-format
 msgid "Expiry date"
 msgstr "Дата закінчення дії"
 
-#: usersetup:484
+#: usersetup:486
 #, sh-format
 msgid "Never"
 msgstr "Ніколи"
 
-#: usersetup:487
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
-msgstr "Встановити дату закінчення дії рахунку"
+msgstr "Встановити дату закінчення дії облікового запису..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
-msgstr "Введіть пароль для рахунку"
+msgstr "Введіть пароль для облікового запису"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "Паролі не збігаються, спробуйте знову..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
 msgstr "Пароль закороткий (${minlength} символів мінімум), спробуйте інший..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
-msgstr "Введіть знову пароль для рахунку"
+msgstr "Введіть знову пароль для облікового запису"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
-msgstr "Встановлення паролю для рахунку не вдалося"
+msgstr "Встановлення паролю для облікового запису не вдалося"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Введіть повне ім’я для користувача"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
 msgstr "Інформація про роботу"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Введіть інформацію про роботу для користувача"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Введіть номер робочого телефону для користувача"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Введіть номер домашнього телефону для користувача"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Введіть нову назву групи"
 
-#: usersetup:637
-#, fuzzy, sh-format
-msgid "Failed to rename group"
-msgstr "Видалити групи"
-
-#: usersetup:642
-#, fuzzy, sh-format
-msgid "Failed to create group"
-msgstr "Видалити групи"
-
-#: usersetup:763
+#: usersetup:639
 #, sh-format
-msgid "You cannot delete the account"
-msgstr "Ви не можете вилучити рахунок"
+msgid "Failed to rename group"
+msgstr "Не вдалося перейменувати групу"
+
+#: usersetup:644
+#, sh-format
+msgid "Failed to create group"
+msgstr "Не вдалося створити групу"
 
 #: usersetup:765
+#, sh-format
+msgid "You cannot delete the account"
+msgstr "Ви не можете вилучити обліковий запис"
+
+#: usersetup:767
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Підтвердження вилучення користувача"
 
-#: usersetup:767 usersetup:835
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
 msgstr "Відмінити"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Ви впевнені, що Ви бажаєте вилучити користувача $user?"
 
-#: usersetup:773
-#, fuzzy, sh-format
+#: usersetup:775
+#, sh-format
 msgid "Failed to delete account"
-msgstr "Встановлення паролю для рахунку не вдалося"
+msgstr "Не вдалося видалити обліковий запис"
 
-#: usersetup:831
+#: usersetup:833
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Ви не можете вилучити групу"
 
-#: usersetup:833
+#: usersetup:835
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Підтвердити вилучення групи"
 
-#: usersetup:837
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Ви впевнені, що Ви бажаєте вилучити групу $group?"
 
-#: usersetup:841
-#, fuzzy, sh-format
+#: usersetup:843
+#, sh-format
 msgid "Failed to delete group"
-msgstr "Видалити групи"
+msgstr "Не вдалося видалити групу"

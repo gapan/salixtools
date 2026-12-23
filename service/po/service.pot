@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,38 +22,38 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr ""
 
-#: service:46
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+
+#: service:63
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 
-#: service:50 service:62 service:80
-#, sh-format
-msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr ""
-
-#: service:56
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
 msgstr ""
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr ""

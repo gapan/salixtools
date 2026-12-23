@@ -1,0 +1,693 @@
+# Hungarian translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "A futtatásához rendszergazdai (root) jogosultság szükséges"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "A megadott IP-cím nem érvényes."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr "$ArG2 darab, pontokkal elválasztott számcsoport szükséges, például:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "Javítsa ki az IP-címben lévő hibákat."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "ÉRVÉNYTELEN IP-CÍM"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "Vissza"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "Adjon meg egy érvényes IPv6-címet."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "NINCS IPv4-CÍM"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Nincs IP-cím a bejegyzésben:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "ÉRVÉNYTELEN HÁLÓZATI MASZK"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Érvénytelen hálózati maszk a bejegyzésben:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Az érvényes hálózati maszkok tartománya: 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "NINCS IPv6-CÍM"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "ÉRVÉNYTELEN ELŐTAG"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Érvénytelen előtag a bejegyzésben:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Az érvényes előtagok tartománya: 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "VLAN-azonosító"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Ez nem tűnik érvényes VLAN-azonosítónak."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "Először adja meg, milyen nevet szeretne adni a gépnek."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "Most csak a gépnévre van szükség, a tartománynévre nem."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "Adja meg a gépnevet:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "GÉPNÉV MEGADÁSA"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "Kilépés"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "Most a gép tartománynevére van szükség, például:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "Ne írjon '.' karaktert az elejére."
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "Adja meg a tartománynevet ehhez a géphez"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "TARTOMÁNYNÉV MEGADÁSA"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr ""
+"Néhány összetettebb hálózati beállításnál VLAN-azonosító szükséges a "
+"hálózathoz való csatlakozáshoz."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "Szeretne most VLAN-azonosítót beállítani?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "Ha nem biztos benne, hogy szüksége van rá, válassza a 'Nem'-et."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "CSATLAKOZÁS VLAN-ON KERESZTÜL"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "Kihagyás"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "A hálózat VLAN-azonosítója:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "BEÁLLÍTÁS TÍPUSA:"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "Most azt kell megadni, hogyan csatlakozik a gép a hálózathoz."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"Ha belső hálózati kártyája, valamint kiosztott IP-címe, átjárója és DNS-e "
+"van, a 'static IP' lehetőséggel adhatja meg ezeket az értékeket."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"Ha az IP-címet egy DHCP-kiszolgáló osztja ki (ez a szokásos a kábelmodemes "
+"és DSL-szolgáltatásoknál), válassza a 'DHCP'-t."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"Válassza a 'NetworkManager'-t, ha azt szeretné, hogy a NetworkManager "
+"szolgáltatás automatikusan kezelje a vezetékes és vezeték nélküli hálózati "
+"csatolókat (ez egyszerű és általában működik)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"Az IPv6-hálózatok SLAAC-ot (állapotmentes automatikus címbeállítás) is "
+"használhatnak, amely az útválasztó hirdetései alapján ad címet."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "Ha nincs hálózati kártyája, válassza a 'loopback' lehetőséget."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "Milyen típusú hálózati beállítást szeretne?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "Ethernet beállítása statikus IP-címmel"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "Ethernet beállítása DHCP-kiszolgálóval"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "Automatikus hálózatbeállítás NetworkManagerrel"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "Ethernet beállítása SLAAC-kal (csak IPv6)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "Loopback kapcsolat (modem vagy nincs hálózat)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "Válassza ki a hálózat beállításához használandó DHCP típusát."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"IPv4-hálózathoz válassza a 'DHCPv4'-et (ez a leggyakoribb hálózattípus és a "
+"biztonságos választás)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"Tisztán IPv6-hálózathoz válassza a 'DHCPv6'-ot, mindkét típus beállításához "
+"a 'Mindkettő'-t."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "DHCP TÍPUSÁNAK KIVÁLASZTÁSA"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "IPv4-alapú hálózat, IPv6-beállítás nélkül"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "IPv6-alapú hálózat, IPv4-beállítás nélkül"
+
+#: netsetup:704
+msgid "Both"
+msgstr "Mindkettő"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "IPv4- és IPv6-hálózat együtt"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr ""
+"Néhány szolgáltatónál a csatlakozáshoz be kell állítani a DHCP-gépnevet."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"Ilyenkor a szolgáltató gépnevet rendelt a géphez, amely például CC-NUMBER-A "
+"alakú lehet (ez a szolgáltatótól függ)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "Ha kapott DHCP-gépnevet, adja meg alább."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr "Ha nincs DHCP-gépneve, hagyja üresen, vagy válassza a 'Kihagyás'-t."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "DHCP-GÉPNÉV BEÁLLÍTÁSA"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "Adja meg a gép IPv4-címeit."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr ""
+"Szóközzel elválasztva egy vagy több IPv4-cím adható meg, hálózati maszkkal, "
+"ilyen alakban:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "IP-cím"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "CIDR hálózati maszk"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "Például:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "vagy"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "A régi stílusú 255.255.255.0 maszk CIDR alakban 24."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "Ha nincs maszk megadva, az alapértelmezett 24 lesz."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "Az elsőként megadott cím lesz a gép elsődleges IPv4-címe."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr ""
+"Ha nem akar statikus IPv4-címet, hagyja üresen, vagy válassza a 'Kihagyás'-t."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "IPv4-CÍMEK MEGADÁSA"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "IPv4-ÁTJÁRÓ CÍMÉNEK MEGADÁSA"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "Adja meg a hálózat IPv4-átjárójának címét, például:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Ha nincs IPv4-átjáró a hálózaton, hagyja üresen, vagy válassza a 'Kihagyás'-"
+"t."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "IPv4-átjáró címe:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "IPv6-CÍMEK MEGADÁSA"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "Adja meg a gép IPv6-címeit."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"Szóközzel elválasztva egy vagy több IPv6-cím adható meg, előtaggal, ilyen "
+"alakban:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "előtag"
+
+#: netsetup:830
+msgid "For example"
+msgstr "Például"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "Ha nincs előtag megadva, az alapértelmezett 64 lesz."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"Ha nem akar statikus IPv6-címet, vagy nem tudja, mit írjon be, hagyja "
+"üresen, vagy válassza a 'Kihagyás'-t."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "IPv6-ÁTJÁRÓ CÍMÉNEK MEGADÁSA"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "Adja meg a hálózat IPv6-átjárójának címét, például:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr ""
+"Ha nincs IPv6-átjáró a hálózaton, hagyja üresen, vagy válassza a 'Kihagyás'-"
+"t."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "IPv6-átjáró címe:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "NINCS IP-CÍM"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr ""
+"Nem állított be IP-címet ehhez a géphez. Valóban IP-cím nélkül akarja "
+"folytatni?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "HASZNÁL NÉVKISZOLGÁLÓT?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "Fog névkiszolgálót használni?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "NÉVKISZOLGÁLÓ IP-CÍMÉNEK MEGADÁSA"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "Adja meg a használandó névkiszolgáló IP-címét, például"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "Később további névkiszolgálókat vehet fel itt:"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "Elsődleges névkiszolgáló:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "HÁLÓZATI KÁRTYA KERESÉSE?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"Ha kívánja, megvizsgálható, milyen hálózati kártya van a gépben, és találat "
+"esetén létrejön az /etc/rc.d/rc.netdevice parancsfájl, amely "
+"rendszerindításkor betölti a modulját.  A vizsgálat ritkán gondot okozhat, "
+"de szinte mindig működik.  Ha inkább kézzel állítaná be a rendszert, "
+"kihagyhatja a vizsgálatot, és később az /etc/rc.d/rc.modules vagy az /etc/"
+"modules.conf szerkesztésével töltetheti be a megfelelő modult."
+
+#: netsetup:988
+msgid "probe"
+msgstr "vizsgálat"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "beállítandó hálózati kártyák keresése"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "kihagyás"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "kihagyás;  az /etc/rc.d/rc.modules később szerkeszthető"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "KÁRTYA ÉSZLELVE"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "A rendszer a(z) $card.o modult használó hálózati kártyát észlelt."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "NEM TALÁLHATÓ KÁRTYA"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"Sajnos nem sikerült hálózati kártyát találni a rendszerben.  Néhány "
+"kártyánál (például a nem PCI-os NE2000-eknél) meg kell adni a használandó I/"
+"O-címet, és ezek nem kereshetők biztonságosan. A kártyát később az /etc/rc.d/"
+"rc.modules szerkesztésével vagy a rendszermag újrafordításával próbálhatja "
+"beállítani."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "A HÁLÓZAT BEÁLLÍTÁSA KÉSZ"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "A hálózat mostantól loopback használatára van beállítva:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "IP-címek"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr ""
+"Helyes ez?  A folytatáshoz nyomja meg az 'Igen', az elvetéshez a 'Nem' "
+"gombot."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"A hálózat mostantól a NetworkManagert használja a vezetékes és vezeték "
+"nélküli hálózatok kezelésére."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"A vezeték nélküli hálózatok beállításához és az állapot megtekintéséhez adja "
+"a hálózatkezelő panelelemet az asztalhoz."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr ""
+"Helyes ez?  A megerősítéshez nyomja meg az 'Igen', az elvetéshez a 'Nem' "
+"gombot."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "A rendszer mostantól automatikusan állítja be az IPv6-címet:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "Gépnév"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "Tartománynév"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "nincs"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "IPv6 SLAAC használata"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "Névkiszolgáló"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr "Ha helyes, a megerősítéshez 'Igen', az elvetéshez 'Nem'."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "HÁLÓZATI BEÁLLÍTÁSOK MEGERŐSÍTÉSE"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "Elfogadás"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "Mégsem"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "Ezeket a beállításokat adta meg."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "Az elfogadáshoz és a hálózat beállításának befejezéséhez: ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"Ha módosítani szeretne, most megteheti a 'Szerkesztés' gombbal (vagy később "
+"a 'netsetup' paranccsal)."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "Tartománynév"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "IPv4-címek"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "IPv4-átjáró"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "IPv6-címek"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "IPv6-átjáró"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "A BEÁLLÍTÁS MEGERŐSÍTÉSE"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "A hálózat mostantól DHCP használatára van beállítva"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "DHCP-gépnév"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "DHCP-kiszolgálótól"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "Maszk és előtag"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "Átjárók"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr ""
+"Helyes ez?  A folytatáshoz nyomja meg az 'Igen', az újbóli beállításhoz a "
+"'Nem' gombot."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "Beállítások elfogadva.  Az alapvető hálózatbeállítás kész."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"Beállítások elvetve.  Ha újra be akarja állítani a hálózatot, futtassa ismét "
+"a 'netsetup' parancsot."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "BEÁLLÍTJA A HÁLÓZATOT?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "Szeretné beállítani a hálózatot?"

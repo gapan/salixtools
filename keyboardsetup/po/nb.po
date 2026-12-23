@@ -1,0 +1,129 @@
+# Norwegian Bokmal translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: keyboardsetup:16
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Du trenger root-rettigheter for å kjøre dette"
+
+#: keyboardsetup:62
+#, sh-format
+msgid "USAGE:"
+msgstr "BRUK:"
+
+#: keyboardsetup:64
+#, sh-format
+msgid "OPTIONS:"
+msgstr "ALTERNATIVER:"
+
+#: keyboardsetup:66
+#, sh-format
+msgid "a valid keyboard map"
+msgstr "et gyldig tastaturoppsett"
+
+#: keyboardsetup:67
+#, sh-format
+msgid "the numlock state, on or off"
+msgstr "tilstanden til numlock, on eller off"
+
+#: keyboardsetup:68
+#, sh-format
+msgid "the IBus state, on or off"
+msgstr "tilstanden til IBus, on eller off"
+
+#: keyboardsetup:69
+#, sh-format
+msgid "do not apply changes on the fly, only edit settings files"
+msgstr "ikke bruk endringene umiddelbart, bare rediger innstillingsfiler"
+
+#: keyboardsetup:112
+#, sh-format
+msgid ""
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"FEIL: $OPTARG er ikke et gyldig tastaturoppsett. Du finner en liste over "
+"gyldige oppsett i $salixtoolsdir/keymaps"
+
+#: keyboardsetup:126 keyboardsetup:135
+#, sh-format
+msgid "ERROR: $OPTARG is not a valid option."
+msgstr "FEIL: $OPTARG er ikke et gyldig alternativ."
+
+#: keyboardsetup:150
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "FEIL: For mange argumenter"
+
+#: keyboardsetup:202
+#, sh-format
+msgid "Keyboard configuration"
+msgstr "Konfigurasjon av tastatur"
+
+#: keyboardsetup:204
+#, sh-format
+msgid "OK"
+msgstr "OK"
+
+#: keyboardsetup:205
+#, sh-format
+msgid "Exit"
+msgstr "Avslutt"
+
+#: keyboardsetup:207
+#, sh-format
+msgid "Please select your preferred keyboard map:"
+msgstr "Velg ønsket tastaturoppsett:"
+
+#: keyboardsetup:230
+#, sh-format
+msgid "Numlock configuration"
+msgstr "Konfigurasjon av numlock"
+
+#: keyboardsetup:231 keyboardsetup:256
+#, sh-format
+msgid "Enabled"
+msgstr "Aktivert"
+
+#: keyboardsetup:232 keyboardsetup:257
+#, sh-format
+msgid "Disabled"
+msgstr "Deaktivert"
+
+#: keyboardsetup:235
+#, sh-format
+msgid "Do you want to have numlock enabled or disabled by default?"
+msgstr "Vil du at numlock skal være aktivert eller deaktivert som standard?"
+
+#: keyboardsetup:255
+#, sh-format
+msgid "IBus configuration"
+msgstr "Konfigurasjon av IBus"
+
+#: keyboardsetup:260
+#, sh-format
+msgid ""
+"IBus is an input platform for Chinese, Japanese, Korean and many other "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"take effect."
+msgstr ""
+"IBus er en inndataplattform for kinesisk, japansk, koreansk og mange andre "
+"språk i et grafisk miljø. Vil du ha det aktivert eller deaktivert ved "
+"oppstart?\\n\\nDu må starte systemet på nytt for at dette skal tre i kraft."

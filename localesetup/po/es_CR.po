@@ -1,0 +1,74 @@
+# Spanish translations for salixtools package
+# Traducciones al español para el paquete PACKAGE.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es_CR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "USO: localesetup [configuración-regional]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "EJEMPLO: localesetup en_US"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERROR: Demasiados argumentos"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Necesita privilegios de administrador para ejecutar esto"
+
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "Estableciendo la configuración regional en $locale"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "ERROR: $newlocale no es una configuración regional válida"
+
+#: localesetup:118
+#, sh-format
+msgid "System language configuration"
+msgstr "Configuración del idioma del sistema"
+
+#: localesetup:120
+#, sh-format
+msgid "OK"
+msgstr "Aceptar"
+
+#: localesetup:121
+#, sh-format
+msgid "Exit"
+msgstr "Salir"
+
+#: localesetup:123
+#, sh-format
+msgid "The current locale is $currentlocale."
+msgstr "La configuración regional actual es $currentlocale."
+
+#: localesetup:124
+#, sh-format
+msgid "Please select your preferred system language:"
+msgstr "Por favor, seleccione el idioma preferido del sistema:"

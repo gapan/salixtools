@@ -32,27 +32,27 @@ msgstr "उदाहरण : localesetup hi_IN"
 #: localesetup:52
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "त्रुटि : अनावश्यक मानदंड"
+msgstr "त्रूटि : अनावश्यक मानदंड"
 
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
+msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
 #: localesetup:70
 #, sh-format
 msgid "Setting locale to $locale"
-msgstr "स्थानिकी $locale सेट की गई"
+msgstr "स्थानिकी $locale सेट की जा रही है"
 
 #: localesetup:73
 #, sh-format
 msgid "ERROR: $newlocale is not a valid locale"
-msgstr "त्रुटि : $newlocale अमान्य स्थानिकी"
+msgstr "त्रूटि : $newlocale अमान्य स्थानिकी"
 
 #: localesetup:118
 #, sh-format
 msgid "System language configuration"
-msgstr "सिस्टम भाषा पुष्टिकरण"
+msgstr "सिस्टम भाषा विन्यास"
 
 #: localesetup:120
 #, sh-format

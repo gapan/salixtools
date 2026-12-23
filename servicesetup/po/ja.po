@@ -43,9 +43,9 @@ msgstr "終了"
 #: servicesetup:64
 #, sh-format
 msgid "The selected services will be started at boot time:"
-msgstr "次の選択サービスは、起動時に実行されます: "
+msgstr "次の選択サービスは、起動時に実行されます:"
 
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "$serviceサービス"
+msgstr "$service サービス"

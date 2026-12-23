@@ -27,7 +27,7 @@ msgstr "Necesita privilegios de administrador para ejecutarlo"
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "Servicios de Arranque"
+msgstr "Servicios de arranque"
 
 #: servicesetup:60
 #, sh-format

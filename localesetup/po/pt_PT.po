@@ -52,7 +52,7 @@ msgstr "ERRO: $newlocale não é um idioma válido"
 #: localesetup:118
 #, sh-format
 msgid "System language configuration"
-msgstr "Sistema de configuração do idioma"
+msgstr "Configuração do idioma do sistema"
 
 #: localesetup:120
 #, sh-format

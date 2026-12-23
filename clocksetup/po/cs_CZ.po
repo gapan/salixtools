@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 22:33+0000\n"
 "Last-Translator: Jiří Vírava <appukonrad@gmail.com>\n"
 "Language-Team: Czech (Czech Republic) (http://www.transifex.com/gapan/"
@@ -26,157 +26,167 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Pro spuštění musíte mít root oprávnění"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "POUŽITÍ:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "MOŽNOSTI:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "zobrazí pouze konfigurační dialogové okno hardwarových hodin"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "zobrazí pouze konfigurační dialogové okno datumu"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "zobrazí pouze konfigurační dialogové okno času"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "zobrazí pouze konfigurační dialogové okno časové zóny"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "tato zpráva nápovědy"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "CHYBA: Příliš mnoho argumentů"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Opustit"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Nastavení systémových hodin"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Aktuální nastavení hodin:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Prosím, zvolte jednu z možností:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Nastavení času ručně"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Nastavení datumu ručně"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Nastavení časového pásma"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Nastavení hardwarových hodin"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Synchronizace pomocí Network Time Protocolu (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Nastavení hodin"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Zrušit"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Prosím nastavte čas..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Nastavení data"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Prosím nastavte datum..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Nastavení časového pásama"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Prosím vyberte Vaše časové pásmo..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Chyba"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Došlo k chybě. Čas nebyl upraven."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Nastavení hodin"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Prosím nastavte čas..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Nastavení data"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Prosím nastavte datum..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Nastavení časového pásma"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Prosím vyberte Vaše časové pásmo..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Varování"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "Již používáte ntpd službu a hodiny by měly být správně."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Ano"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Ne"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Nastavit hardwarové hodiny na UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -186,25 +196,15 @@ msgid ""
 msgstr ""
 "Jsou hardwarové hodiny nastaveny na Coordinated Universal Time (UTC/GMT)? "
 "Pokud ano, vyberte ANO. Pokud jsou hardwarové hodiny nastaveny na aktuální "
-"místní čas (nastavení  většiny počítačů), tak odpovězte NE. Pokud si nejste "
+"místní čas (nastavení většiny počítačů), tak odpovězte NE. Pokud si nejste "
 "jisti, co to je, měli byste zde odpovědět NE."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Ne"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
-msgstr "Nastavit hardwarové hodiny na lokální čas"
+msgstr "Hardwarové hodiny jsou nastaveny na místní čas"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Ano"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Hardwarové hodiny jsou nastaveny na UTC"

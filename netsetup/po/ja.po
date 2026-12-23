@@ -21,89 +21,89 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "実行するには root 権限が必要です"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
-msgstr ""
+msgstr "入力された IP アドレスは正しくありません。"
 
 #: netsetup:433
 #, sh-format
 msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
-msgstr ""
+msgstr "次の例のように、ドットで区切られた $ArG2 個の数字が必要です:"
 
 #: netsetup:436
 msgid "Please correct any mistakes in the IP."
-msgstr ""
+msgstr "IP アドレスの誤りを修正して下さい。"
 
 #: netsetup:438 netsetup:455
 msgid "INVALID IP"
-msgstr ""
+msgstr "無効な IP アドレス"
 
 #: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
 msgid "Back"
-msgstr ""
+msgstr "戻る"
 
 #: netsetup:458
 msgid "Please enter a valid IPv6 address."
-msgstr ""
+msgstr "正しい IPv6 アドレスを入力して下さい。"
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr ""
+msgstr "IPv4 アドレスがありません"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
-msgstr ""
+msgstr "次の項目に IP アドレスがありません:"
 
 #: netsetup:482
 msgid "INVALID NETMASK"
-msgstr ""
+msgstr "無効なネットマスク"
 
 #: netsetup:483
 msgid "Invalid netmask specified for entry:"
-msgstr ""
+msgstr "次の項目のネットマスクが無効です:"
 
 #: netsetup:484
 msgid "Valid netmasks will be in the range 1-32."
-msgstr ""
+msgstr "有効なネットマスクの範囲は 1-32 です。"
 
 #: netsetup:502
 msgid "NO IPv6 ADDRESSES"
-msgstr ""
+msgstr "IPv6 アドレスがありません"
 
 #: netsetup:515
 msgid "INVALID PREFIX"
-msgstr ""
+msgstr "無効なプレフィックス"
 
 #: netsetup:516
 msgid "Invalid prefix specified for entry:"
-msgstr ""
+msgstr "次の項目のプレフィックスが無効です:"
 
 #: netsetup:517
 msgid "Valid prefixes will be in the range 1-128."
-msgstr ""
+msgstr "有効なプレフィックスの範囲は 1-128 です。"
 
 #: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
 #: netsetup:1142
 msgid "VLAN ID"
-msgstr ""
+msgstr "VLAN ID"
 
 #: netsetup:533
 msgid "That doesn't appear to be a valid VLAN ID."
-msgstr ""
+msgstr "正しい VLAN ID ではないようです。"
 
 #: netsetup:578
 msgid "First, we'll need the name you'd like to give your host."
-msgstr ""
+msgstr "まず、このホストに付ける名前を入力します。"
 
 #: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
-msgstr ""
+msgstr "ここではドメインを除いたホスト名だけを指定します。"
 
 #: netsetup:582
 msgid "Enter hostname:"
-msgstr ""
+msgstr "ホスト名を入力して下さい:"
 
 #: netsetup:583
 msgid "ENTER HOSTNAME"
@@ -111,70 +111,74 @@ msgstr "ホスト名を入力して下さい"
 
 #: netsetup:583 netsetup:604 netsetup:675 netsetup:701
 msgid "Exit"
-msgstr ""
+msgstr "終了"
 
 #: netsetup:598
 msgid "Now, we need the domain name for this machine, such as:"
-msgstr ""
+msgstr "次に、このマシンのドメイン名が必要です。例:"
 
 #: netsetup:600
 msgid "Do not supply a leading '.'"
-msgstr ""
+msgstr "先頭に '.' を付けないで下さい"
 
 #: netsetup:602
 msgid "Enter domain name for"
-msgstr ""
+msgstr "次のホストのドメイン名を入力して下さい:"
 
 #: netsetup:604
 msgid "ENTER DOMAINNAME"
-msgstr ""
+msgstr "ドメイン名を入力して下さい"
 
 #: netsetup:617
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
-msgstr ""
+msgstr "一部の高度な構成では、接続に VLAN ID が必要です。"
 
 #: netsetup:619
 msgid "Do you wish to configure a VLAN ID now?"
-msgstr ""
+msgstr "ここで VLAN ID を設定しますか？"
 
 #: netsetup:621
 msgid "Unless you are sure you require a VLAN ID, select 'No'."
-msgstr ""
+msgstr "VLAN ID が必要か不明な場合は「いいえ」を選んで下さい。"
 
 #: netsetup:622
 msgid "CONNECT VIA VLAN"
-msgstr ""
+msgstr "VLAN 経由で接続"
 
 #: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
 #: netsetup:860 netsetup:927
 msgid "Skip"
-msgstr ""
+msgstr "スキップ"
 
 #: netsetup:634
 msgid "Enter the VLAN ID used on this network:"
-msgstr ""
+msgstr "使用する VLAN ID を入力して下さい:"
 
 #: netsetup:654
 msgid "CONFIGURATION TYPE FOR"
-msgstr ""
+msgstr "接続方式の設定:"
 
 #: netsetup:657
 msgid "Now we need to know how your machine connects to the network."
-msgstr ""
+msgstr "このマシンがネットワークに接続する方法を指定します。"
 
 #: netsetup:659
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
+"内蔵ネットワークカードがあり、IP アドレス、ゲートウェイ、DNS が割り当てられて"
+"いる場合は、'static IP' を選んで入力して下さい。"
 
 #: netsetup:660
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
 msgstr ""
+"IP アドレスが DHCP サーバから割り当てられる場合 (ケーブルモデムや DSL で一般"
+"的) は、'DHCP' を選択して下さい。"
 
 #: netsetup:662
 msgid ""
@@ -182,20 +186,24 @@ msgid ""
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
 msgstr ""
+"有線と無線のインターフェースを NetworkManager デーモンに自動管理させる場合"
+"は、'NetworkManager' を選択して下さい (簡単で、通常はうまく動作します)。"
 
 #: netsetup:663
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
 msgstr ""
+"IPv6 ネットワークでは、SLAAC (ステートレスアドレス自動設定) でルータ広告に基"
+"づいてアドレスを割り当てることもあります。"
 
 #: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
-msgstr ""
+msgstr "ネットワークカードがない場合は 'loopback' を選択して下さい。"
 
 #: netsetup:666
 msgid "Which type of network setup would you like?"
-msgstr ""
+msgstr "どの方式でネットワークを設定しますか？"
 
 #: netsetup:678
 msgid "Use a static IP address to configure ethernet"
@@ -211,7 +219,7 @@ msgstr "NetworkManager を使用したネットワークの自動設定"
 
 #: netsetup:681
 msgid "Use SLAAC to configure ethernet (IPv6 only)"
-msgstr ""
+msgstr "有線設定に SLAAC を使用する (IPv6 のみ)"
 
 #: netsetup:682
 msgid "Set up a loopback connection (modem or no net)"
@@ -219,60 +227,64 @@ msgstr "ループバック接続の設定 (モデムまたはネット未使用)
 
 #: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
-msgstr ""
+msgstr "ネットワーク設定に使用する DHCP の種類を選択して下さい。"
 
 #: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
 msgstr ""
+"IPv4 ネットワークの場合は 'DHCPv4' を選択して下さい (最も一般的で、安全な選択"
+"です)。"
 
 #: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
-msgstr ""
+msgstr "IPv6 のみなら 'DHCPv6'、両方試すなら「両方」を選んで下さい。"
 
 #: netsetup:700
 msgid "SELECT DHCP TYPE"
-msgstr ""
+msgstr "DHCP の種類を選択して下さい"
 
 #: netsetup:702
 msgid "An IPv4 based network, with no IPv6 configuration"
-msgstr ""
+msgstr "IPv4 ネットワーク (IPv6 は設定しない)"
 
 #: netsetup:703
 msgid "An IPv6 based network, with no IPv4 configuration"
-msgstr ""
+msgstr "IPv6 ネットワーク (IPv4 は設定しない)"
 
 #: netsetup:704
 msgid "Both"
-msgstr ""
+msgstr "両方"
 
 #: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
-msgstr ""
+msgstr "IPv4 と IPv6 の併用ネットワーク"
 
 #: netsetup:719
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
-msgstr ""
+msgstr "プロバイダによっては、接続に DHCP ホスト名の設定が必要です。"
 
 #: netsetup:720
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
 msgstr ""
+"その場合は CC-NUMBER-A のようなホスト名が割り当てられています (ISP により異な"
+"ります)。"
 
 #: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
-msgstr ""
+msgstr "DHCP ホスト名が割り当てられている場合は、下に入力して下さい。"
 
 #: netsetup:722
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
-msgstr ""
+msgstr "ない場合は、空欄のままにするか「スキップ」を選択して下さい。"
 
 #: netsetup:723
 msgid "SET DHCP HOSTNAME"
@@ -280,130 +292,134 @@ msgstr "DHCP ホスト名を設定します"
 
 #: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
-msgstr ""
+msgstr "このホストの IPv4 アドレスを入力します。"
 
 #: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
 msgstr ""
+"ネットマスク付きの IPv4 アドレスを、次の形式で 1 つ以上 (スペース区切り) 指定"
+"できます:"
 
 #: netsetup:756 netsetup:829
 msgid "IP address"
-msgstr ""
+msgstr "IP アドレス"
 
 #: netsetup:756
 msgid "CIDR netmask"
-msgstr ""
+msgstr "CIDR ネットマスク"
 
 #: netsetup:757
 msgid "For example:"
-msgstr ""
+msgstr "例:"
 
 #: netsetup:759 netsetup:831
 msgid "or"
-msgstr ""
+msgstr "または"
 
 #: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
-msgstr ""
+msgstr "旧形式の 255.255.255.0 は、CIDR 形式の 24 に相当します。"
 
 #: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
-msgstr ""
+msgstr "ネットマスクを省略すると 24 になります。"
 
 #: netsetup:763
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
-msgstr ""
+msgstr "最初のアドレスがこのホストの主 IPv4 アドレスになります。"
 
 #: netsetup:764
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
-msgstr ""
+msgstr "固定 IPv4 アドレスを設定しない場合は、空欄か「スキップ」にして下さい。"
 
 #: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
-msgstr ""
+msgstr "IPv4 アドレスを入力して下さい"
 
 #: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv4 ゲートウェイアドレスを入力して下さい"
 
 #: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
-msgstr ""
+msgstr "ネットワークの IPv4 ゲートウェイのアドレスを入力して下さい。例:"
 
 #: netsetup:796
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "IPv4 ゲートウェイがない場合は、空欄か「スキップ」にして下さい。"
 
 #: netsetup:798
 msgid "Enter IPv4 gateway address:"
-msgstr ""
+msgstr "IPv4 ゲートウェイアドレス:"
 
 #: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
-msgstr ""
+msgstr "IPv6 アドレスを入力して下さい"
 
 #: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
-msgstr ""
+msgstr "このホストの IPv6 アドレスを入力します。"
 
 #: netsetup:828
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
-msgstr ""
+msgstr "IPv6 アドレス/プレフィックスを次の形式で指定 (スペースで複数可):"
 
 #: netsetup:829
 msgid "prefix"
-msgstr ""
+msgstr "プレフィックス"
 
 #: netsetup:830
 msgid "For example"
-msgstr ""
+msgstr "例"
 
 #: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
-msgstr ""
+msgstr "プレフィックスを省略すると 64 になります。"
 
 #: netsetup:834
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
-msgstr ""
+msgstr "固定 IPv6 アドレスが不要または不明なら空欄か「スキップ」"
 
 #: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
-msgstr ""
+msgstr "IPv6 ゲートウェイアドレスを入力して下さい"
 
 #: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
-msgstr ""
+msgstr "ネットワークの IPv6 ゲートウェイのアドレスを入力して下さい。例:"
 
 #: netsetup:864
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr ""
+msgstr "IPv6 ゲートウェイがない場合は、空欄か「スキップ」にして下さい。"
 
 #: netsetup:866
 msgid "Enter IPv6 gateway address:"
-msgstr ""
+msgstr "IPv6 ゲートウェイアドレス:"
 
 #: netsetup:890
 msgid "NO IP ADDRESSES"
-msgstr ""
+msgstr "IP アドレスがありません"
 
 #: netsetup:891
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
 msgstr ""
+"このホストには IP アドレスが設定されていません。IP アドレスなしで続行します"
+"か？"
 
 #: netsetup:904
 msgid "USE A NAMESERVER?"
@@ -415,19 +431,19 @@ msgstr "ネームサーバの入力を行いますか？"
 
 #: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
-msgstr ""
+msgstr "ネームサーバの IP アドレスを入力して下さい"
 
 #: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
-msgstr ""
+msgstr "使用するネームサーバの IP アドレスを入力して下さい。例:"
 
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
-msgstr ""
+msgstr "ネームサーバは後で次のファイルを編集して追加できます:"
 
 #: netsetup:934
 msgid "Primary name server to use:"
-msgstr ""
+msgstr "使用するプライマリネームサーバ:"
 
 #: netsetup:980
 msgid "PROBE FOR NETWORK CARD?"
@@ -443,22 +459,27 @@ msgid ""
 "etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
 msgstr ""
+"ご希望であれば、このマシンのネットワークカードの種類を調べ、見つかった場合は"
+"起動時にモジュールを読み込む /etc/rc.d/rc.netdevice スクリプトを作成します。"
+"探索で問題が起きる危険が少しありますが、ほぼ常にうまく動作します。手動で設定"
+"したい場合は探索をスキップし、後で /etc/rc.d/rc.modules か /etc/modules.conf "
+"を編集して、適切なモジュールを読み込むようにして下さい。"
 
 #: netsetup:988
 msgid "probe"
-msgstr ""
+msgstr "探索"
 
 #: netsetup:988
 msgid "look for network cards to set up"
-msgstr "セットアップするネットワークカードを見る"
+msgstr "セットアップするネットワークカードを探す"
 
 #: netsetup:989 netsetup:996
 msgid "skip"
-msgstr ""
+msgstr "スキップ"
 
 #: netsetup:989
 msgid "skip probe;  edit /etc/rc.d/rc.modules later"
-msgstr ""
+msgstr "探索せず、後で /etc/rc.d/rc.modules を編集"
 
 #: netsetup:1002 netsetup:1019
 msgid "CARD DETECTED"
@@ -467,7 +488,7 @@ msgstr "カードを検出しました"
 #: netsetup:1002 netsetup:1019
 #, sh-format
 msgid "A networking card using the $card.o module has been detected."
-msgstr ""
+msgstr "$card.o モジュールを使用するネットワークカードが検出されました。"
 
 #: netsetup:1027
 msgid "NO CARD DETECTED"
@@ -480,6 +501,9 @@ msgid ""
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
 msgstr ""
+"ネットワークカードは検出できませんでした。一部のカード (PCI ではない NE2000 "
+"など) は、使用する I/O アドレスの指定が必要で、安全に探索できません。後で /"
+"etc/rc.d/rc.modules を編集するか、カーネルを再コンパイルして設定して下さい。"
 
 #: netsetup:1038 netsetup:1049 netsetup:1059
 msgid "NETWORK SETUP COMPLETE"
@@ -487,59 +511,67 @@ msgstr "ネットワーク設定が完了しました"
 
 #: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
-msgstr ""
+msgstr "ネットワークはループバックを使用するように設定されました:"
 
 #: netsetup:1041 netsetup:1064 netsetup:1144
 msgid "IP addresses"
-msgstr ""
+msgstr "IP アドレス"
 
 #: netsetup:1043
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
 msgstr ""
+"これでよろしいですか？続行するには「はい」、中止するには「いいえ」を押して下"
+"さい。"
 
 #: netsetup:1050
 msgid ""
 "Your networking system is now configured to use NetworkManager for wired and "
 "wireless network management."
 msgstr ""
+"有線と無線のネットワーク管理に NetworkManager を使用するように設定されまし"
+"た。"
 
 #: netsetup:1051
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
 msgstr ""
+"無線ネットワークの設定や状態の確認には、デスクトップにネットワーク管理のコン"
+"トロールパネルウィジェットを追加して下さい。"
 
 #: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
 msgstr ""
+"これでよろしいですか？確定するには「はい」、中止するには「いいえ」を押して下"
+"さい。"
 
 #: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr ""
+msgstr "IPv6 アドレスを自動設定するように設定されました:"
 
 #: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
-msgstr ""
+msgstr "ホスト名"
 
 #: netsetup:1062
 msgid "Domain name"
-msgstr ""
+msgstr "ドメイン名"
 
 #: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
 msgid "none"
-msgstr ""
+msgstr "なし"
 
 #: netsetup:1064
 msgid "use IPv6 SLAAC"
-msgstr ""
+msgstr "IPv6 SLAAC を使用"
 
 #: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
 msgid "Nameserver"
-msgstr ""
+msgstr "ネームサーバ"
 
 #: netsetup:1067
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
-msgstr ""
+msgstr "よろしければ「はい」、中止するには「いいえ」を押して下さい。"
 
 #: netsetup:1074
 msgid "CONFIRM NETWORK SETUP"
@@ -547,93 +579,99 @@ msgstr "ネットワーク設定の確認"
 
 #: netsetup:1075
 msgid "Accept"
-msgstr ""
+msgstr "確定"
 
 #: netsetup:1076
 msgid "Edit"
-msgstr ""
+msgstr "編集"
 
 #: netsetup:1077
 msgid "Abandon"
-msgstr ""
+msgstr "中止"
 
 #: netsetup:1079
 msgid "These are the settings you have entered."
-msgstr ""
+msgstr "入力された設定は次のとおりです。"
 
 #: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
-msgstr ""
+msgstr "この設定でネットワーク設定を完了するには ENTER を押して下さい。"
 
 #: netsetup:1081
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
 msgstr ""
+"変更が必要な場合は「編集」で今すぐ変更できます (後で 'netsetup' を使って再設"
+"定することもできます)。"
 
 #: netsetup:1085 netsetup:1098 netsetup:1141
 msgid "Domain Name"
-msgstr ""
+msgstr "ドメイン名"
 
 #: netsetup:1087 netsetup:1104
 msgid "IPv4 Addresses"
-msgstr ""
+msgstr "IPv4 アドレス"
 
 #: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
-msgstr ""
+msgstr "IPv4 ゲートウェイ"
 
 #: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
-msgstr ""
+msgstr "IPv6 アドレス"
 
 #: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
-msgstr ""
+msgstr "IPv6 ゲートウェイ"
 
 #: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
-msgstr ""
+msgstr "設定完了の確認"
 
 #: netsetup:1138
 #, sh-format
 msgid "Your networking system is now configured to use DHCP"
-msgstr ""
+msgstr "ネットワークは DHCP を使用するように設定されました"
 
 #: netsetup:1143
 msgid "DHCP hostname"
-msgstr ""
+msgstr "DHCP ホスト名"
 
 #: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
-msgstr ""
+msgstr "DHCP サーバを使用"
 
 #: netsetup:1145
 msgid "Netmask & Prefix"
-msgstr ""
+msgstr "ネットマスクとプレフィックス"
 
 #: netsetup:1146
 msgid "Gateways"
-msgstr ""
+msgstr "ゲートウェイ"
 
 #: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
 msgstr ""
+"これでよろしいですか？続行するには「はい」、再設定するには「いいえ」を押して"
+"下さい。"
 
 #: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
-msgstr ""
+msgstr "設定を適用します。基本的なネットワーク設定は完了です。"
 
 #: netsetup:1168
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
 msgstr ""
+"設定は破棄されました。ネットワークを再設定する場合は 'netsetup' コマンドをも"
+"う一度実行して下さい。"
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"
-msgstr ""
+msgstr "ネットワークを設定しますか？"
 
 #: setup.netsetup:36
 msgid "Would you like to configure your network?"
-msgstr ""
+msgstr "ネットワークの設定を行いますか？"

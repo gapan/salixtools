@@ -27,7 +27,7 @@ msgstr "Du behöver root-behörighet för att köra det här"
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "Uppstarts tjänster"
+msgstr "Uppstartstjänster"
 
 #: servicesetup:60
 #, sh-format

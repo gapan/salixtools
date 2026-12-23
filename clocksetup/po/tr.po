@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 22:02+0000\n"
 "Last-Translator: Onur ÖZDEMİR\n"
 "Language-Team: Turkish (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,157 +24,167 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Bunu çalıştırmak için root yetkilerine sahip olmanız gerekmektedir"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "KULLANIM:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPSİYONLAR:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "yalnızca donanım saati yapılandırma iletişim kutusunu gösterin"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "yalnızca tarih yapılandırma iletişim kutusunu gösterin"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "yalnızca zaman yapılandırma iletişim kutusunu gösterin"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "yalnızca saat dilimi yapılandırma iletişim kutusunu gösterin"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "bu yardım mesajı"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "HATA: çok fazla parametre var"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "TAMAM"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Çıkış"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Sistem saati yapılandırması"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Şu anda saat şu şekilde ayarlanmıştır:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Lütfen bir opsiyon seçiniz:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Saati elle ayarla"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Tarihi elle ayarlayın"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Saat dilimini ayarlayın"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Donanım saatini yapılandır"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Ağ Zaman Protokolü (NTP) ile senkronize edin"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Saat ayarı"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "İptal et"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Lütfen saati ayarlayın..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Tarih ayarı"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Lütfen tarihi ayarlayın..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Saat dilimi yapılandırması"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Lütfen saat diliminizi seçiniz..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Hata"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Bir şeyler yanlış gitti. Zaman ayarlanmadı."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Saat ayarı"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "İptal et"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Lütfen saati ayarlayın..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Tarih ayarı"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Lütfen tarihi ayarlayın..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Saat dilimi yapılandırması"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Lütfen saat diliminizi seçiniz..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Uyarı"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "Zaten ntpd servisini kullanıyorsunuz ve saat doğru olmalıdır."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Evet"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Hayır"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Donanım saati UTC'ye göre ayarlansın mı?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -183,26 +193,16 @@ msgid ""
 "what this is, you should answer NO here."
 msgstr ""
 "Donanım saati Eş Güdümlü Evrensel Saat (UTC/GMT) olarak ayarlanmış mı? "
-"Öyleyse, burada EVET'i seçin. Donanım saati geçerli yerel saate ayarlanırsa "
-"(çoğu PC kuruldukları şekilde), burada HAYIR deyin. Bunun ne olduğundan emin "
-"değilseniz, burada hayır cevabınızdır."
+"Öyleyse, burada EVET'i seçin. Donanım saati geçerli yerel saate ayarlıysa "
+"(çoğu PC bu şekilde ayarlanır), burada HAYIR deyin. Bunun ne olduğundan emin "
+"değilseniz, burada HAYIR yanıtını vermelisiniz."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Hayır"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Donanım saati yerel saate ayarlandı"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Evet"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Donanım saati UTC'ye ayarlandı"

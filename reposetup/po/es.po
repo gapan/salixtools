@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 19:35+0000\n"
 "Last-Translator: Alejandro Simón <alejandrosimon@gmx.com>\n"
 "Language-Team: Spanish (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,34 +24,34 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Necesita privilegios de administrador para ejecutarlo"
 
-#: reposetup:139
+#: reposetup:147
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Seleccionar el repositorio espejo"
 
-#: reposetup:141
+#: reposetup:149
 #, sh-format
 msgid "Select"
 msgstr "Seleccionar"
 
-#: reposetup:142
+#: reposetup:150
 #, sh-format
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
 "the mirror is located is shown on the right. Your selection will be applied "
 "to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
 msgstr ""
-"Por favor, seleccione su repositorio espejo preferido. El código del pais "
-"donde se encentra el espejo se muestra a la derecha. Su selección se "
+"Por favor, seleccione su repositorio espejo preferido. El código del país "
+"donde se encuentra el espejo se muestra a la derecha. Su selección se "
 "aplicará a los archivos /etc/slapt-get/slapt-getrc y /etc/slapt-get/slapt-"
 "srcrc:"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -60,78 +60,78 @@ msgstr ""
 "ADVERTENCIA: ¡Todos los cambios realizados manualmente en las líneas SOURCE "
 "de estos archivos se perderán!"
 
-#: reposetup:158
+#: reposetup:166
 #, sh-format
 msgid "Update package caches?"
-msgstr "¿Actualizar los caches de paquetes?"
+msgstr "¿Actualizar los cachés de paquetes?"
 
-#: reposetup:159
+#: reposetup:167
 #, sh-format
 msgid "Update"
 msgstr "Actualizar"
 
-#: reposetup:160
+#: reposetup:168
 #, sh-format
 msgid "Do not update"
 msgstr "No actualizar"
 
-#: reposetup:161
+#: reposetup:169
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
-msgstr "¿Desea actualizar el paquete y los caches de SlackBuild ahora?"
+msgstr "¿Desea actualizar ahora los cachés de paquetes y de SlackBuild?"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "USAGE:"
 msgstr "USO:"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "mirror"
 msgstr "espejo"
 
-#: reposetup:225
+#: reposetup:233
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPCIONES:"
 
-#: reposetup:226
+#: reposetup:234
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Especificar manualmente el repositorio espejo"
 
-#: reposetup:227
+#: reposetup:235
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
-msgstr "Usar la lista espejo local y no descargar una nueva"
+msgstr "Usar la lista local de espejos y no descargar una nueva"
 
-#: reposetup:228
+#: reposetup:236
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr ""
-"No actualizar ni preguntar por actualizaciones de los cachés de paquete"
+"No actualizar ni preguntar por actualizaciones de los cachés de paquetes"
 
-#: reposetup:229
+#: reposetup:237
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Imprimir el espejo actualmente seleccionado"
 
-#: reposetup:230
+#: reposetup:238
 #, sh-format
 msgid "This help message"
-msgstr "Este mensaje de aydua"
+msgstr "Este mensaje de ayuda"
 
-#: reposetup:282
+#: reposetup:292
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ERROR: Demasiados argumentos"
 
-#: reposetup:297 reposetup:318
+#: reposetup:315 reposetup:336
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Refrescando la lista de espejos desde"
 
-#: reposetup:304 reposetup:325
+#: reposetup:322 reposetup:344
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Fallo al descargar la lista de espejos"

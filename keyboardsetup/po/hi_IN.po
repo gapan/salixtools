@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2020-06-26 13:00+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -22,7 +22,7 @@ msgstr ""
 #: keyboardsetup:16
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
+msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
 #: keyboardsetup:62
 #, sh-format
@@ -42,83 +42,83 @@ msgstr "मान्य कुंजीपटल अभिन्यास"
 #: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
-msgstr "नमलॉक, चालू या बंद"
+msgstr "नमलॉक, on या off"
 
 #: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
-msgstr "IBus, चालू या बंद"
+msgstr "IBus, on या off"
 
 #: keyboardsetup:69
 #, sh-format
 msgid "do not apply changes on the fly, only edit settings files"
-msgstr "बदलाव तुरंत लागू न करें, केवल सेटिंग्स फ़ाइलें की संपादित करें"
+msgstr "बदलाव तुरंत लागू न करें, केवल सेटिंग्स फ़ाइलें ही संपादित करें"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
 "for a list of valid keymaps"
 msgstr ""
-"त्रुटि : $OPTARG मान्य अभिन्यास नहीं है। मान्य अभिन्यासों की सूची हेतु $salixtoolsdir/"
+"त्रूटि : $OPTARG मान्य अभिन्यास नहीं है। मान्य अभिन्यासों की सूची हेतु $salixtoolsdir/"
 "keymaps देखें।"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
-msgstr "त्रुटि : $OPTARG मान्य विकल्प नहीं है।"
+msgstr "त्रूटि : $OPTARG मान्य विकल्प नहीं है।"
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "त्रुटि : अनावश्यक मानदंड"
+msgstr "त्रूटि : अनावश्यक मानदंड"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "कुंजीपटल विन्यास"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "ठीक है"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "बंद करें"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "कृपया इच्छित कुंजीपटल अभिन्यास चुनें :"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "नमलॉक विन्यास"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "सक्रिय"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "निष्क्रिय"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "डिफ़ॉल्ट रूप से, नमलॉक सक्रिय होना चाहिए या निष्क्रिय?"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "IBus विन्यास"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -126,7 +126,7 @@ msgid ""
 "or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
 msgstr ""
-"IBus, ग्राफ़िकल वातावरण में चीनी, जापानी, कोरियाई व कई अन्य भाषाओँ हेतु एक इनपुट मंच "
+"IBus, ग्राफ़िकल वातावरण में चीनी, जापानी, कोरियाई व कई अन्य भाषाओं हेतु एक इनपुट मंच "
 "है। क्या आप इसे सिस्टम आरंभ पर सक्रिय या निष्क्रिय करना चाहते हैं?\\n\\nयह बदलाव लागू "
 "करने हेतु सिस्टम पुनः आरंभ करना होगा।"
 

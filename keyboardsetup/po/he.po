@@ -1,0 +1,129 @@
+# Hebrew translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: keyboardsetup:16
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "נדרשות הרשאות root כדי להריץ זאת"
+
+#: keyboardsetup:62
+#, sh-format
+msgid "USAGE:"
+msgstr "שימוש:"
+
+#: keyboardsetup:64
+#, sh-format
+msgid "OPTIONS:"
+msgstr "אפשרויות:"
+
+#: keyboardsetup:66
+#, sh-format
+msgid "a valid keyboard map"
+msgstr "מפת מקלדת תקינה"
+
+#: keyboardsetup:67
+#, sh-format
+msgid "the numlock state, on or off"
+msgstr "מצב Numlock, on או off"
+
+#: keyboardsetup:68
+#, sh-format
+msgid "the IBus state, on or off"
+msgstr "מצב IBus, on או off"
+
+#: keyboardsetup:69
+#, sh-format
+msgid "do not apply changes on the fly, only edit settings files"
+msgstr "ללא החלה מיידית של השינויים, עריכת קובצי ההגדרות בלבד"
+
+#: keyboardsetup:112
+#, sh-format
+msgid ""
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"שגיאה: $OPTARG אינה מפת מקלדת תקינה. רשימת מפות המקלדת התקינות נמצאת ב-"
+"$salixtoolsdir/keymaps"
+
+#: keyboardsetup:126 keyboardsetup:135
+#, sh-format
+msgid "ERROR: $OPTARG is not a valid option."
+msgstr "שגיאה: $OPTARG אינה אפשרות תקינה."
+
+#: keyboardsetup:150
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "שגיאה: יותר מדי ארגומנטים"
+
+#: keyboardsetup:202
+#, sh-format
+msgid "Keyboard configuration"
+msgstr "תצורת מקלדת"
+
+#: keyboardsetup:204
+#, sh-format
+msgid "OK"
+msgstr "אישור"
+
+#: keyboardsetup:205
+#, sh-format
+msgid "Exit"
+msgstr "יציאה"
+
+#: keyboardsetup:207
+#, sh-format
+msgid "Please select your preferred keyboard map:"
+msgstr "נא לבחור את מפת המקלדת המועדפת:"
+
+#: keyboardsetup:230
+#, sh-format
+msgid "Numlock configuration"
+msgstr "תצורת Numlock"
+
+#: keyboardsetup:231 keyboardsetup:256
+#, sh-format
+msgid "Enabled"
+msgstr "מופעל"
+
+#: keyboardsetup:232 keyboardsetup:257
+#, sh-format
+msgid "Disabled"
+msgstr "מנוטרל"
+
+#: keyboardsetup:235
+#, sh-format
+msgid "Do you want to have numlock enabled or disabled by default?"
+msgstr "האם ברצונך ש-Numlock יהיה מופעל או מנוטרל כברירת מחדל?"
+
+#: keyboardsetup:255
+#, sh-format
+msgid "IBus configuration"
+msgstr "תצורת IBus"
+
+#: keyboardsetup:260
+#, sh-format
+msgid ""
+"IBus is an input platform for Chinese, Japanese, Korean and many other "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"take effect."
+msgstr ""
+"IBus היא תשתית קלט לסינית, ליפנית, לקוריאנית ולשפות רבות אחרות בסביבה גרפית. "
+"האם ברצונך שמצבה בעליית המערכת יהיה מופעל או מנוטרל?\\n\\nיש להפעיל מחדש את "
+"המערכת כדי שהשינוי ייכנס לתוקף."

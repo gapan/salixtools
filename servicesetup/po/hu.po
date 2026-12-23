@@ -22,12 +22,12 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "A futtatásához rendszergazdai (root) jogosultság szükséges"
 
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "Szolgáltatások indítása"
+msgstr "Induló szolgáltatások"
 
 #: servicesetup:60
 #, sh-format

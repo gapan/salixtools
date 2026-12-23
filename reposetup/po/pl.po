@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 19:35+0000\n"
 "Last-Translator: Lukasz Kaminski <elpikej@gmail.com>\n"
 "Language-Team: Polish (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,115 +24,115 @@ msgstr ""
 #: reposetup:8
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Musisz mieć uprawnienia administratora aby to uruchomić "
+msgstr "Musisz mieć uprawnienia administratora, aby to uruchomić"
 
-#: reposetup:139
+#: reposetup:147
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Wybierz serwer lustrzany repozytorium"
 
-#: reposetup:141
+#: reposetup:149
 #, sh-format
 msgid "Select"
 msgstr "Wybierz"
 
-#: reposetup:142
+#: reposetup:150
 #, sh-format
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
 "the mirror is located is shown on the right. Your selection will be applied "
 "to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
 msgstr ""
-"Proszę wybrać swój preferowany serwer lustrzany repozytoriów. Kod kraju w "
-"którym zlokalizowany jest serwer lustrzany jest widoczny po prawej. Twój "
+"Proszę wybrać swój preferowany serwer lustrzany repozytoriów. Kod kraju, w "
+"którym zlokalizowany jest serwer lustrzany, jest widoczny po prawej. Twój "
 "wybór będzie zapisany w plikach /etc/slapt-get/slapt-getrc i /etc/slapt-get/"
-"slapt-srcrc "
+"slapt-srcrc:"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
 "files will be lost!"
 msgstr ""
-"UWAGA: Wszystkie zmiany ręcznie wprowadzone w LINIACH ŹRÓDŁOWYCH tych plików "
+"UWAGA: Wszystkie zmiany ręcznie wprowadzone w liniach SOURCE tych plików "
 "będą utracone!"
 
-#: reposetup:158
+#: reposetup:166
 #, sh-format
 msgid "Update package caches?"
-msgstr "Uaktualnić  pamięć podręczną pakietów?"
+msgstr "Uaktualnić pamięć podręczną pakietów?"
 
-#: reposetup:159
+#: reposetup:167
 #, sh-format
 msgid "Update"
 msgstr "Uaktualnij"
 
-#: reposetup:160
+#: reposetup:168
 #, sh-format
 msgid "Do not update"
 msgstr "Nie uaktualniaj"
 
-#: reposetup:161
+#: reposetup:169
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
-msgstr "Czy chciałbyś teraz uaktualnić pamięć podręczną pakietu i SlackBuild?"
+msgstr "Czy chciałbyś teraz uaktualnić pamięć podręczną pakietów i SlackBuild?"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "USAGE:"
 msgstr "UŻYCIE:"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "mirror"
 msgstr "serwer lustrzany"
 
-#: reposetup:225
+#: reposetup:233
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPCJE:"
 
-#: reposetup:226
+#: reposetup:234
 #, sh-format
 msgid "Specify a repository mirror manually"
-msgstr "Wybierz serwer lustrzany repozytorium"
+msgstr "Podaj ręcznie serwer lustrzany repozytorium"
 
-#: reposetup:227
+#: reposetup:235
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
-msgstr "Wybierz lokalną listę serwerów lustrzanych i nie pobieraj nowej"
+msgstr "Użyj lokalnej listy serwerów lustrzanych i nie pobieraj nowej"
 
-#: reposetup:228
+#: reposetup:236
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Nie uaktualniaj/pytaj o uaktualnienie pamięci podręcznej pakietów"
 
-#: reposetup:229
+#: reposetup:237
 #, sh-format
 msgid "Print currently selected mirror"
-msgstr "Wydrukuj obecnie zaznaczony serwer lustrzany"
+msgstr "Wyświetl obecnie wybrany serwer lustrzany"
 
-#: reposetup:230
+#: reposetup:238
 #, sh-format
 msgid "This help message"
 msgstr "ten komunikat pomocy"
 
-#: reposetup:282
+#: reposetup:292
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "BŁĄD: Zbyt wiele argumentów"
 
-#: reposetup:297 reposetup:318
+#: reposetup:315 reposetup:336
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Odświeżanie listy serwerów lustrzanych z"
 
-#: reposetup:304 reposetup:325
+#: reposetup:322 reposetup:344
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Pobieranie listy serwerów lustrzanych się nie powiodło"

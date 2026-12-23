@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Finnish (http://www.transifex.com/gapan/salixtools/language/"
@@ -21,159 +21,169 @@ msgstr ""
 #: clocksetup:7
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Tämän suorittamiseen tarvitaan pääkäyttäjän oikeudet"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
-msgstr ""
+msgstr "KÄYTTÖ:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "VAIHTOEHDOT:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
-msgstr ""
+msgstr "näytä vain laitteistokellon asetusikkuna"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
-msgstr ""
+msgstr "näytä vain päiväyksen asetusikkuna"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
-msgstr ""
+msgstr "näytä vain ajan asetusikkuna"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
-msgstr ""
+msgstr "näytä vain aikavyöhykkeen asetusikkuna"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
-msgstr ""
+msgstr "tämä ohje"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "VIRHE: Liian monta argumenttia"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Poistu"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Järjestelmän ajan asetukset"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Nykyinen aika on:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Ole hyvä ja valitse vaihtoehto:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Aseta aika käsin"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Aseta päiväys käsin"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Aseta aikavyöhyke"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Muuta laitteistokellon asetuksia"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Synkronoi verkon aikapalvelimen kanssa (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Ajan asetus"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Peruuta"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Ole hyvä ja aseta aika..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Päiväyksen asetus"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Ole hyvä ja aseta päiväys..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Aikavyöhykkeen asetukset"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Ole hyvä ja valitse aikavyöhyke..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Virhe"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
-msgstr "Jotain meni väärin. Aikaa ei asetettu."
+msgstr "Jotain meni pieleen. Aikaa ei asetettu."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ajan asetus"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Ole hyvä ja aseta aika..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Päiväyksen asetus"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Ole hyvä ja aseta päiväys..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Aikavyöhykkeen asetukset"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Ole hyvä ja valitse aikavyöhyke..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Varoitus"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
-msgstr "Käytät jo verkon aikapalvelinta ja ajan pitäisi olla oikein."
+msgstr "Käytät jo verkon aikapalvelinta, ja ajan pitäisi olla oikein."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Kyllä"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Ei"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
-msgstr ""
+msgstr "Onko laitteistokello asetettu UTC-aikaan?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -181,27 +191,17 @@ msgid ""
 "(this is how most PCs are set up), then say NO here.  If you are not sure "
 "what this is, you should answer NO here."
 msgstr ""
-"Onko laitteistokellon asetus Coordinated Universal Time (UTC/GMT)? Jos on, "
-"valitse tähän KYLLÄ.  Jos laitteistokellon asetus on nykyinen paikallinen "
-"aika (kuten useimmissa PC:ssä), niin laita tähän EI.  Jos et ole varma mikä "
-"tämä on, laita tähän EI."
+"Onko laitteistokello asetettu Coordinated Universal Time -aikaan (UTC/GMT)? "
+"Jos on, valitse tähän KYLLÄ.  Jos laitteistokellon asetus on nykyinen "
+"paikallinen aika (kuten useimmissa PC-koneissa), niin laita tähän EI.  Jos "
+"et ole varma, mikä tämä on, laita tähän EI."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Ei"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Laitteistokellon asetus on paikallinen aika"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Kyllä"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Laitteistokellon asetus on UTC"

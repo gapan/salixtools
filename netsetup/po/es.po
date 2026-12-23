@@ -27,7 +27,7 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Necesita privilegios de administrador para ejecutarlo"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
@@ -56,11 +56,11 @@ msgstr "Por favor, ingrese una dirección IPv6 válida."
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr "SIN DIRECCIÓN IPv4"
+msgstr "SIN DIRECCIONES IPv4"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
-msgstr "No se indicó dirección IP:"
+msgstr "No se indicó dirección IP en la entrada:"
 
 #: netsetup:482
 msgid "INVALID NETMASK"
@@ -84,7 +84,7 @@ msgstr "PREFIJO INVÁLIDO"
 
 #: netsetup:516
 msgid "Invalid prefix specified for entry:"
-msgstr "Se especificó un prefijo inválido para la entrada: "
+msgstr "Se especificó un prefijo inválido para la entrada:"
 
 #: netsetup:517
 msgid "Valid prefixes will be in the range 1-128."
@@ -106,7 +106,7 @@ msgstr ""
 
 #: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
-msgstr " Ahora solo es necesario el nombre de host del equipo, no el dominio."
+msgstr "Ahora solo es necesario el nombre de host del equipo, no el dominio."
 
 #: netsetup:582
 msgid "Enter hostname:"
@@ -126,7 +126,7 @@ msgstr "Ahora se necesita el nombre de dominio de esta máquina, tal como:"
 
 #: netsetup:600
 msgid "Do not supply a leading '.'"
-msgstr "No proporcione un '.' inicial."
+msgstr "No proporcione un '.' inicial"
 
 #: netsetup:602
 msgid "Enter domain name for"
@@ -155,12 +155,12 @@ msgstr ""
 
 #: netsetup:622
 msgid "CONNECT VIA VLAN"
-msgstr "CONECTAR VIA VLAN"
+msgstr "CONECTAR VÍA VLAN"
 
 #: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
 #: netsetup:860 netsetup:927
 msgid "Skip"
-msgstr "Saltear"
+msgstr "Saltar"
 
 #: netsetup:634
 msgid "Enter the VLAN ID used on this network:"
@@ -180,8 +180,9 @@ msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
-"Si posee una tarjeta de red interna y ha asignado una dirección IP, puerta "
-"de enlace, y DNS, elija la opción 'IP estática' para ingresar estos valores. "
+"Si posee una tarjeta de red interna y tiene asignada una dirección IP, "
+"puerta de enlace y DNS, elija la opción 'static IP' para ingresar estos "
+"valores."
 
 #: netsetup:660
 msgid ""
@@ -189,7 +190,7 @@ msgid ""
 "modem and DSL services), select 'DHCP'."
 msgstr ""
 "Si su dirección IP es provista por un servidor DHCP (usualmente utilizado "
-"por cablemodem y servicios DSL), seleccione 'DHCP'"
+"por cablemodem y servicios DSL), seleccione 'DHCP'."
 
 #: netsetup:662
 msgid ""
@@ -292,7 +293,7 @@ msgid ""
 "something like CC-NUMBER-A (this depends on your ISP)."
 msgstr ""
 "Si es así, le habrán asignado un nombre de host a su equipo, del tipo CC-"
-"NUMERO-A (esto depende de su ISP)."
+"NÚMERO-A (esto depende de su ISP)."
 
 #: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
@@ -303,7 +304,7 @@ msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
 msgstr ""
 "Si no posee un nombre de host DHCP, solo déjelo en blanco o seleccione "
-"'Saltear'."
+"'Saltar'."
 
 #: netsetup:723
 msgid "SET DHCP HOSTNAME"
@@ -311,15 +312,15 @@ msgstr "CONFIGURAR EL NOMBRE DE HOST DHCP"
 
 #: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
-msgstr "Ingresar la dirección IPv4 para este equipo."
+msgstr "Ingresar las direcciones IPv4 para este equipo."
 
 #: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
 msgstr ""
-"Puede inidcar una o más direcciones IPv4 con sus máscaras de red, separadas "
-"por espacio, con el siguiente formato: "
+"Puede indicar una o más direcciones IPv4 con sus máscaras de red, separadas "
+"por espacio, con el siguiente formato:"
 
 #: netsetup:756 netsetup:829
 msgid "IP address"
@@ -352,7 +353,7 @@ msgid ""
 "The first address entered will become the primary IPv4 address of this host."
 msgstr ""
 "La primera dirección ingresada será la dirección IPv4 primaria de este "
-"equipo. "
+"equipo."
 
 #: netsetup:764
 msgid ""
@@ -360,11 +361,11 @@ msgid ""
 "or select 'Skip'."
 msgstr ""
 "Si no desea configurar una dirección IPv4 estática, solo debe dejarla en "
-"blanco o seleccionar 'Saltear'."
+"blanco o seleccionar 'Saltar'."
 
 #: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
-msgstr "INGRESE LA DIRECCIÓN IPv4"
+msgstr "INGRESAR LAS DIRECCIONES IPv4"
 
 #: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
@@ -408,7 +409,7 @@ msgstr "prefijo"
 
 #: netsetup:830
 msgid "For example"
-msgstr "Por ejemplo,"
+msgstr "Por ejemplo"
 
 #: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
@@ -476,8 +477,7 @@ msgstr ""
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
 msgstr ""
-"Podrá agregar más Servidores de Nombres de Dominios más adelante, mediante "
-"la edición"
+"Podrá agregar más servidores de nombres de dominio más adelante editando"
 
 #: netsetup:934
 msgid "Primary name server to use:"
@@ -528,7 +528,7 @@ msgstr "TARJETA DETECTADA"
 #: netsetup:1002 netsetup:1019
 #, sh-format
 msgid "A networking card using the $card.o module has been detected."
-msgstr "Se ha detectado una tarjeta de red que utiliza el módulo $card.o"
+msgstr "Se ha detectado una tarjeta de red que utiliza el módulo $card.o."
 
 #: netsetup:1027
 msgid "NO CARD DETECTED"
@@ -576,8 +576,8 @@ msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
 msgstr ""
-"Para activar las redes inalámbricas y ver su estado, agregar el complemento "
-"del panel de control de Administración de Redes a su escritorio."
+"Para configurar las redes inalámbricas y ver su estado, agregue el "
+"complemento del panel de control de Administración de Redes a su escritorio."
 
 #: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
@@ -635,7 +635,7 @@ msgstr "Se ha ingresado la siguiente configuración:"
 
 #: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
-msgstr "Para aceptar y finalizar la configuración de red, presione ENTRAR"
+msgstr "Para aceptar y finalizar la configuración de red, presione ENTRAR."
 
 #: netsetup:1081
 msgid ""

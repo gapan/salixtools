@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2020-05-10 12:38+0000\n"
 "Last-Translator: abc Def <hdogan1974@gmail.com>\n"
 "Language-Team: Turkish (http://www.transifex.com/gapan/salixtools/language/"
@@ -29,7 +29,7 @@ msgstr "Bunu çalıştırmak için root yetkilerine sahip olmanız gerekmektedir
 #: usersetup:43
 #, sh-format
 msgid "Select"
-msgstr "Seçim"
+msgstr "Seç"
 
 #: usersetup:44
 #, sh-format
@@ -44,7 +44,7 @@ msgstr "Kullanıcı hesapları yönetimi"
 #: usersetup:47
 #, sh-format
 msgid "Please choose an option..."
-msgstr "Lütfen opsiyonu seçiniz..."
+msgstr "Lütfen bir opsiyon seçiniz..."
 
 #: usersetup:49
 #, sh-format
@@ -89,20 +89,20 @@ msgstr "Grup adını değiştir"
 #: usersetup:57
 #, sh-format
 msgid "Delete groups"
-msgstr "Grubu sil"
+msgstr "Grupları sil"
 
 #: usersetup:73 usersetup:196
 #, sh-format
 msgid "Account properties"
 msgstr "Hesap özellikleri"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
 msgstr "Özellikler"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
 msgstr "Geri"
@@ -117,7 +117,7 @@ msgstr "Özelliklerini görüntülemek için bir hesap seçin..."
 msgid "Account deletion"
 msgstr "Hesap silme"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
 msgstr "Sil"
@@ -157,7 +157,7 @@ msgstr "Üyelikler"
 msgid "Select a group to view memberships for..."
 msgstr "Üyelikleri görüntülemek için bir grup seçin..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
 msgstr "Grup adı"
@@ -187,288 +187,292 @@ msgstr "Silmek için bir grup seçin..."
 msgid "Detailed information for account"
 msgstr "Hesap için ayrıntılı bilgi"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
 msgstr "Tam isim"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
 msgstr "Hesap adı"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
 msgstr "Ana grup"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
 msgstr "Ev dizini"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
 msgstr "Kabuk"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
 msgstr "Diğer gruplar"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
 msgstr "Son kullanma tarihi"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
 msgstr "Ofis"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
 msgstr "İş telefonu"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
 msgstr "Ev telefonu"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
 msgstr "Grup kullanıcıları"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
 msgstr "Grup üyeleri"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
-msgstr ""
-
-#: usersetup:263
-#, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr ""
+msgstr "Şu grupta hiç hesap yok:"
 
 #: usersetup:265
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr ""
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Hesap adı boşluk içeremez, lütfen düzeltin..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name is empty, please correct it..."
-msgstr ""
+msgid "The account name $user already exists, please choose another name..."
+msgstr "$user hesap adı zaten var, lütfen başka bir ad seçin..."
 
 #: usersetup:269
 #, sh-format
-msgid "An account name cannot begin with a number, please correct it..."
-msgstr ""
+msgid "The account name is empty, please correct it..."
+msgstr "Hesap adı boş, lütfen düzeltin..."
 
 #: usersetup:271
 #, sh-format
-msgid ""
-"An account name cannot contain uppercase characters, please correct it..."
-msgstr ""
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "Hesap adı rakamla başlayamaz, lütfen düzeltin..."
 
 #: usersetup:273
 #, sh-format
-msgid "An account name cannot contain punctuation marks, please correct it..."
-msgstr ""
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr "Hesap adı büyük harf içeremez, lütfen düzeltin..."
 
-#: usersetup:286
+#: usersetup:275
+#, sh-format
+msgid "An account name cannot contain punctuation marks, please correct it..."
+msgstr "Hesap adı noktalama işareti içeremez, lütfen düzeltin..."
+
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
-msgstr ""
+msgstr "Yeni hesap adını girin..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
-#, fuzzy, sh-format
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
 msgid "Failed to modify account"
-msgstr "Kullanıcıları sil"
+msgstr "Hesap değiştirilemedi:"
 
-#: usersetup:321
-#, fuzzy, sh-format
+#: usersetup:323
+#, sh-format
 msgid "Failed to create account"
-msgstr "Kullanıcıları sil"
+msgstr "Hesap oluşturulamadı:"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
-msgstr ""
+msgstr "Grup üyeliği"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
 msgstr "TAMAM"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
-msgstr ""
+msgstr "Şu hesabın ana grubunu girin:"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
-msgstr ""
+msgstr "Uyarı"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
-msgstr ""
+msgstr "Şu hesabın ev dizinini girin:"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
 msgstr ""
+"Ev dizini değiştirildi, ancak hiçbir dosya taşınmadı ve dosya sahipliği "
+"değiştirilmedi."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
-msgstr ""
+msgstr "Şu hesabın kabuk yorumlayıcısını girin:"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
-msgstr ""
+msgstr "Ek grup üyeliği"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
-msgstr ""
+msgstr "Listeye ek gruplar ekleyin..."
 
-#: usersetup:482
+#: usersetup:484
 #, sh-format
 msgid "Expiry date"
 msgstr "Süresi dolma tarihi"
 
-#: usersetup:484
+#: usersetup:486
 #, sh-format
 msgid "Never"
-msgstr ""
+msgstr "Süresiz"
 
-#: usersetup:487
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
-msgstr ""
+msgstr "Hesabın son kullanma tarihini ayarlayın..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
-msgstr ""
+msgstr "Şu hesabın şifresini girin:"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
-msgstr ""
+msgstr "Şifreler eşleşmiyor, lütfen yeniden deneyin..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
 msgstr ""
+"Şifre çok kısa (en az ${minlength} karakter), lütfen başka bir şifre "
+"deneyin..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
-msgstr ""
+msgstr "Şu hesabın şifresini tekrar girin:"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
-msgstr ""
+msgstr "Şu hesabın şifresi ayarlanamadı:"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
-msgstr ""
+msgstr "Şu kullanıcının tam adını girin:"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
-msgstr ""
+msgstr "Ofis bilgisi"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
-msgstr ""
+msgstr "Şu kullanıcının ofis bilgisini girin:"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
-msgstr ""
+msgstr "Şu kullanıcının iş telefonu numarasını girin:"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
-msgstr ""
+msgstr "Şu kullanıcının ev telefonu numarasını girin:"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
-msgstr ""
+msgstr "Yeni grup adını girin"
 
-#: usersetup:637
-#, fuzzy, sh-format
-msgid "Failed to rename group"
-msgstr "Grubu sil"
-
-#: usersetup:642
-#, fuzzy, sh-format
-msgid "Failed to create group"
-msgstr "Grubu sil"
-
-#: usersetup:763
+#: usersetup:639
 #, sh-format
-msgid "You cannot delete the account"
-msgstr ""
+msgid "Failed to rename group"
+msgstr "Grup yeniden adlandırılamadı:"
+
+#: usersetup:644
+#, sh-format
+msgid "Failed to create group"
+msgstr "Grup oluşturulamadı:"
 
 #: usersetup:765
 #, sh-format
-msgid "Confirm user deletion"
-msgstr ""
+msgid "You cannot delete the account"
+msgstr "Şu hesabı silemezsiniz:"
 
-#: usersetup:767 usersetup:835
+#: usersetup:767
+#, sh-format
+msgid "Confirm user deletion"
+msgstr "Kullanıcı silmeyi onaylayın"
+
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
-msgstr ""
+msgstr "İptal et"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
-msgstr ""
+msgstr "$user kullanıcısını silmek istediğinizden emin misiniz?"
 
-#: usersetup:773
-#, fuzzy, sh-format
-msgid "Failed to delete account"
-msgstr "Kullanıcıları sil"
-
-#: usersetup:831
+#: usersetup:775
 #, sh-format
-msgid "You cannot delete the group"
-msgstr ""
+msgid "Failed to delete account"
+msgstr "Hesap silinemedi:"
 
 #: usersetup:833
 #, sh-format
-msgid "Confirm group deletion"
-msgstr ""
+msgid "You cannot delete the group"
+msgstr "Şu grubu silemezsiniz:"
 
-#: usersetup:837
+#: usersetup:835
+#, sh-format
+msgid "Confirm group deletion"
+msgstr "Grup silmeyi onaylayın"
+
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
-msgstr ""
+msgstr "$group grubunu silmek istediğinizden emin misiniz?"
 
-#: usersetup:841
-#, fuzzy, sh-format
+#: usersetup:843
+#, sh-format
 msgid "Failed to delete group"
-msgstr "Grubu sil"
+msgstr "Grup silinemedi:"

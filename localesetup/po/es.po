@@ -42,12 +42,12 @@ msgstr "Necesita privilegios de administrador para ejecutarlo"
 #: localesetup:70
 #, sh-format
 msgid "Setting locale to $locale"
-msgstr "Configurar locaización a $locale"
+msgstr "Configurando la localización a $locale"
 
 #: localesetup:73
 #, sh-format
 msgid "ERROR: $newlocale is not a valid locale"
-msgstr "ERROR: $newlocale no es una localizaqción válida"
+msgstr "ERROR: $newlocale no es una localización válida"
 
 #: localesetup:118
 #, sh-format
@@ -72,4 +72,4 @@ msgstr "La localización actual es $currentlocale."
 #: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
-msgstr "Por favor seleccione su idioma preferido del sistema:"
+msgstr "Por favor, seleccione su idioma preferido del sistema:"

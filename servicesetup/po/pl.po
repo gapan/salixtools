@@ -25,12 +25,12 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Musisz mieć uprawnienia administratora aby to uruchomić "
+msgstr "Musisz mieć uprawnienia administratora, aby to uruchomić"
 
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "Uruchomienie usługi"
+msgstr "Usługi startowe"
 
 #: servicesetup:60
 #, sh-format
@@ -50,4 +50,4 @@ msgstr "Wybrane usługi zostaną uruchomione przy starcie systemu:"
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "$service usługa"
+msgstr "Usługa $service"

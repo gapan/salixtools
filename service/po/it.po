@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:08+0000\n"
 "Last-Translator: Antonio Sardei <laplume@libero.it>\n"
 "Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,46 +23,46 @@ msgstr ""
 #: service:25
 #, sh-format
 msgid "This action requires root privileges."
-msgstr "Devi avere i privilegi di amministratore per avviare questa utilità"
+msgstr "Devi avere i privilegi di amministratore per avviare questa utilità."
 
-#: service:46
-#, sh-format
-msgid ""
-"${BOLDCYAN}Starting${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr ""
-"${BOLDCYAN}Starting${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} service"
-
-#: service:50 service:62 service:80
+#: service:41 service:67 service:78 service:97
 #, sh-format
 msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "Nessun servizio ${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:56
+#: service:63
+#, sh-format
+msgid ""
+"${BOLDCYAN}Starting${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDCYAN}Avvio${COLOR_RESET} del servizio "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDYELLOW}Stopping${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+"${BOLDYELLOW}Arresto${COLOR_RESET} del servizio "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
-"${BOLDCYAN}Restarting${COLOR_RESET} the "
-"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+"${BOLDCYAN}Riavvio${COLOR_RESET} del servizio "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
-msgstr "The $service service"
+msgstr "Il servizio $service"
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
-msgstr "utilizzo : service start|stop|restart|list [service_name]"
+msgstr "utilizzo : service start|stop|restart|list [nome_servizio]"

@@ -47,12 +47,12 @@ msgstr "Sätter språk till $locale"
 #: localesetup:73
 #, sh-format
 msgid "ERROR: $newlocale is not a valid locale"
-msgstr "FEL: $newlocale är inte giltigt språk"
+msgstr "FEL: $newlocale är inte ett giltigt språk"
 
 #: localesetup:118
 #, sh-format
 msgid "System language configuration"
-msgstr "System språks konfiguration"
+msgstr "Konfiguration av systemspråk"
 
 #: localesetup:120
 #, sh-format
@@ -72,4 +72,4 @@ msgstr "Det nuvarande språket är $currentlocale."
 #: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
-msgstr "Välj önskat system språk:"
+msgstr "Välj önskat systemspråk:"

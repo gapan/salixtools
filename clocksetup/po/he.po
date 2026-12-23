@@ -1,0 +1,205 @@
+# Hebrew translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: clocksetup:7
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "נדרשות הרשאות root כדי להריץ זאת"
+
+#: clocksetup:42
+#, sh-format
+msgid "USAGE:"
+msgstr "שימוש:"
+
+#: clocksetup:44
+#, sh-format
+msgid "OPTIONS:"
+msgstr "אפשרויות:"
+
+#: clocksetup:46
+#, sh-format
+msgid "only show the hardware clock configuration dialog"
+msgstr "הצגת חלון הגדרת שעון החומרה בלבד"
+
+#: clocksetup:47
+#, sh-format
+msgid "only show the date configuration dialog"
+msgstr "הצגת חלון הגדרת התאריך בלבד"
+
+#: clocksetup:48
+#, sh-format
+msgid "only show the time configuration dialog"
+msgstr "הצגת חלון הגדרת השעה בלבד"
+
+#: clocksetup:49
+#, sh-format
+msgid "only show the timezone configuration dialog"
+msgstr "הצגת חלון הגדרת אזור הזמן בלבד"
+
+#: clocksetup:50
+#, sh-format
+msgid "this help message"
+msgstr "הודעת עזרה זו"
+
+#: clocksetup:89
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "שגיאה: יותר מדי ארגומנטים"
+
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
+#, sh-format
+msgid "OK"
+msgstr "אישור"
+
+#: clocksetup:100
+#, sh-format
+msgid "Exit"
+msgstr "יציאה"
+
+#: clocksetup:101
+#, sh-format
+msgid "System clock configuration"
+msgstr "תצורת שעון המערכת"
+
+#: clocksetup:103
+#, sh-format
+msgid "Currently the clock is set to:"
+msgstr "השעון מכוון כעת ל:"
+
+#: clocksetup:104
+#, sh-format
+msgid "Please choose an option:"
+msgstr "נא לבחור באפשרות:"
+
+#: clocksetup:106
+#, sh-format
+msgid "Set the time manually"
+msgstr "קביעת השעה ידנית"
+
+#: clocksetup:107
+#, sh-format
+msgid "Set the date manually"
+msgstr "קביעת התאריך ידנית"
+
+#: clocksetup:108
+#, sh-format
+msgid "Set the time zone"
+msgstr "קביעת אזור הזמן"
+
+#: clocksetup:109
+#, sh-format
+msgid "Configure the hardware clock"
+msgstr "הגדרת שעון החומרה"
+
+#: clocksetup:110
+#, sh-format
+msgid "Synchronize with Network Time Protocol (NTP)"
+msgstr "סנכרון באמצעות Network Time Protocol (NTP)"
+
+#: clocksetup:191
+#, sh-format
+msgid "Error"
+msgstr "שגיאה"
+
+#: clocksetup:193
+#, sh-format
+msgid "Something went wrong. Time was not adjusted."
+msgstr "משהו השתבש. השעה לא כווננה."
+
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "כוונון השעון"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "ביטול"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "נא לקבוע את השעה..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "כוונון התאריך"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "נא לקבוע את התאריך..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "תצורת אזור הזמן"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "נא לבחור את אזור הזמן שלך..."
+
+#: clocksetup:286
+#, sh-format
+msgid "Warning"
+msgstr "אזהרה"
+
+#: clocksetup:288
+#, sh-format
+msgid "You are already using the ntpd service and clock should be correct."
+msgstr "השירות ntpd כבר בשימוש והשעון אמור להיות מדויק."
+
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "כן"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "לא"
+
+#: clocksetup:314
+#, sh-format
+msgid "Hardware clock set to UTC?"
+msgstr "האם שעון החומרה מכוון ל-UTC?"
+
+#: clocksetup:316
+#, sh-format
+msgid ""
+"Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
+"select YES here.  If the hardware clock is set to the current local time "
+"(this is how most PCs are set up), then say NO here.  If you are not sure "
+"what this is, you should answer NO here."
+msgstr ""
+"האם שעון החומרה מכוון לזמן אוניברסלי מתואם (UTC/GMT)? אם כן, נא לבחור כאן "
+"\"כן\".  אם שעון החומרה מכוון לזמן המקומי הנוכחי (כך מוגדרים רוב המחשבים "
+"האישיים), נא לבחור כאן \"לא\".  אם לא ברור לך מה זה, כדאי לענות כאן \"לא\"."
+
+#: clocksetup:317
+#, sh-format
+msgid "Hardware clock is set to local time"
+msgstr "שעון החומרה מכוון לזמן המקומי"
+
+#: clocksetup:318
+#, sh-format
+msgid "Hardware clock is set to UTC"
+msgstr "שעון החומרה מכוון ל-UTC"

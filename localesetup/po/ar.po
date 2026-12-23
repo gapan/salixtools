@@ -23,22 +23,22 @@ msgstr ""
 #: localesetup:22
 #, sh-format
 msgid "USAGE: localesetup [locale]"
-msgstr "إسنعمال: localesetup [locale]"
+msgstr "استعمال: localesetup [locale]"
 
 #: localesetup:23
 #, sh-format
 msgid "EXAMPLE: localesetup en_US"
-msgstr "مثال: localsetup ar_MA"
+msgstr "مثال: localesetup ar_MA"
 
 #: localesetup:52
 #, sh-format
 msgid "ERROR: Too many arguments"
-msgstr "خطا: العديد من المعطيات"
+msgstr "خطأ: عدد المعطيات أكثر من اللازم"
 
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "تحتاج إلى صلاحيات الجذر لتشغيل هذا"
 
 #: localesetup:70
 #, sh-format
@@ -58,7 +58,7 @@ msgstr "إعدادات لغة النظام"
 #: localesetup:120
 #, sh-format
 msgid "OK"
-msgstr "نعم"
+msgstr "موافق"
 
 #: localesetup:121
 #, sh-format
@@ -73,4 +73,4 @@ msgstr "اللغة الحالية هي $currentlocale."
 #: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
-msgstr "المرجوا إختيار لغة النظام المفضلة:"
+msgstr "المرجو اختيار لغة النظام المفضلة:"

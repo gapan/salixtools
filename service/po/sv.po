@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:08+0000\n"
 "Last-Translator: Ingemar Karlsson <ingemar@ingk.se>\n"
 "Language-Team: Swedish (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,44 +24,44 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Den här åtgärden kräver rootbehörighet."
 
-#: service:46
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "Tjänsten ${BOLDWHITE}${servicename}${COLOR_RESET} finns inte"
+
+#: service:63
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 "${BOLDCYAN}Startar${COLOR_RESET} tjänsten "
-"${BOLDWHITE}${servicename}${COLOR_RESET} "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:50 service:62 service:80
-#, sh-format
-msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "Tjänsten ${BOLDWHITE}${servicename}${COLOR_RESET} finns inte"
-
-#: service:56
+#: service:73
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 "${BOLDYELLOW}Stoppar${COLOR_RESET} tjänsten "
-"${BOLDWHITE}${servicename}${COLOR_RESET} "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:69
+#: service:85
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr ""
 "${BOLDCYAN}Startar om${COLOR_RESET} tjänsten "
-"${BOLDWHITE}${servicename}${COLOR_RESET} "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:89
+#: service:106
 #, sh-format
 msgid "The $service service"
 msgstr "Tjänsten $service"
 
-#: service:115
+#: service:135
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
-msgstr "användning : tjänst start|stop|restart|list [service_name]"
+msgstr "användning : service start|stop|restart|list [tjänstnamn]"

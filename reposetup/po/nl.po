@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2013-08-29 23:21+0000\n"
 "Last-Translator: Gambit <gambit73@gmail.com>, 2022\n"
 "Language-Team: Dutch (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,22 +24,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "U heeft root privileges nodig om dit te draaien"
 
-#: reposetup:139
+#: reposetup:147
 #, sh-format
 msgid "Select repository mirror"
-msgstr "Selecteer de gespiegelde 'repository' "
+msgstr "Selecteer de gespiegelde 'repository'"
 
-#: reposetup:141
+#: reposetup:149
 #, sh-format
 msgid "Select"
 msgstr "Selecteer"
 
-#: reposetup:142
+#: reposetup:150
 #, sh-format
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -51,87 +51,87 @@ msgstr ""
 "rechterzijde. Uw keus zal in de /etc/slapt-get/slapt-getrc en /etc/slapt-get/"
 "slapt-srcrc bestanden worden toegepast:"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
 "files will be lost!"
 msgstr ""
 "WAARSCHUWING: Elke wijziging welke u handmatig heeft gemaakt in de SOURCE "
-"regels van deze bestanden gaan verloren!"
+"regels van deze bestanden gaat verloren!"
 
-#: reposetup:158
+#: reposetup:166
 #, sh-format
 msgid "Update package caches?"
-msgstr "Ververs de pakket cache?"
+msgstr "Pakketcaches verversen?"
 
-#: reposetup:159
+#: reposetup:167
 #, sh-format
 msgid "Update"
 msgstr "Ververs"
 
-#: reposetup:160
+#: reposetup:168
 #, sh-format
 msgid "Do not update"
 msgstr "Ververs niet"
 
-#: reposetup:161
+#: reposetup:169
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
-msgstr "Wilt u nu het pakket en de SlackBuild caches verversen?"
+msgstr "Wilt u nu de pakket- en SlackBuildcaches verversen?"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "USAGE:"
 msgstr "GEBRUIK:"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "mirror"
 msgstr "gespiegelde 'repository'"
 
-#: reposetup:225
+#: reposetup:233
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPTIES:"
 
-#: reposetup:226
+#: reposetup:234
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Specificeer handmatig een 'repository'"
 
-#: reposetup:227
+#: reposetup:235
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr ""
-"Gebruik een lokale lijst van 'repositories' en download geen nieuwe lijst."
+"Gebruik een lokale lijst van 'repositories' en download geen nieuwe lijst"
 
-#: reposetup:228
+#: reposetup:236
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
-msgstr "Ververs niet/vraag niet om verversing van de pakket caches "
+msgstr "Ververs niet/vraag niet om verversing van de pakketcaches"
 
-#: reposetup:229
+#: reposetup:237
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Print de momenteel geselecteerde 'repository'"
 
-#: reposetup:230
+#: reposetup:238
 #, sh-format
 msgid "This help message"
 msgstr "Dit helpbericht"
 
-#: reposetup:282
+#: reposetup:292
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "FOUT: Te veel argumenten"
 
-#: reposetup:297 reposetup:318
+#: reposetup:315 reposetup:336
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Ververs de lijst van 'repositories' van"
 
-#: reposetup:304 reposetup:325
+#: reposetup:322 reposetup:344
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Verkrijgen van de lijst van 'repositories' mislukt"

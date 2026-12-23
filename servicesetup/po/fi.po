@@ -21,12 +21,12 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Tämän suorittamiseen tarvitaan pääkäyttäjän oikeudet"
 
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "Käynnistyt palvelut"
+msgstr "Käynnistyspalvelut"
 
 #: servicesetup:60
 #, sh-format
@@ -46,4 +46,4 @@ msgstr "Valitut palvelut käynnistetään järjestelmän käynnistyessä:"
 #: servicesetup:73
 #, sh-format
 msgid "The $service service"
-msgstr "$service palvelu"
+msgstr "Palvelu $service"

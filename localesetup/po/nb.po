@@ -1,0 +1,73 @@
+# Norwegian Bokmal translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: localesetup:22
+#, sh-format
+msgid "USAGE: localesetup [locale]"
+msgstr "BRUK: localesetup [lokale]"
+
+#: localesetup:23
+#, sh-format
+msgid "EXAMPLE: localesetup en_US"
+msgstr "EKSEMPEL: localesetup en_US"
+
+#: localesetup:52
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "FEIL: For mange argumenter"
+
+#: localesetup:58
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Du trenger root-rettigheter for å kjøre dette"
+
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "Setter lokale til $locale"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "FEIL: $newlocale er ikke et gyldig lokale"
+
+#: localesetup:118
+#, sh-format
+msgid "System language configuration"
+msgstr "Konfigurasjon av systemspråk"
+
+#: localesetup:120
+#, sh-format
+msgid "OK"
+msgstr "OK"
+
+#: localesetup:121
+#, sh-format
+msgid "Exit"
+msgstr "Avslutt"
+
+#: localesetup:123
+#, sh-format
+msgid "The current locale is $currentlocale."
+msgstr "Gjeldende lokale er $currentlocale."
+
+#: localesetup:124
+#, sh-format
+msgid "Please select your preferred system language:"
+msgstr "Velg ønsket systemspråk:"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Greek (http://www.transifex.com/gapan/salixtools/language/"
@@ -57,7 +57,7 @@ msgstr ""
 "χωρίς άμεση εφαρμογή των αλλαγών, οι αλλαγές θα γίνουν μόνο στα αρχεία "
 "ρυθμίσεων"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
@@ -66,62 +66,62 @@ msgstr ""
 "ΣΦΑΛΜΑ: Το $OPTARG δεν είναι έγκυρη διάταξη πληκτρολογίου. Μπορείτε να "
 "ανατρέξετε στο $salixtoolsdir/keymaps για μια λίστα έγκυρων διατάξεων"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
-msgstr "ΣΦΑΛΜΑ: Το $OPTARG δεν είναι έγκυρη παράμετρος"
+msgstr "ΣΦΑΛΜΑ: Το $OPTARG δεν είναι έγκυρη παράμετρος."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ΣΦΑΛΜΑ: Πολλές παράμετροι"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Προτιμήσεις πληκτρολογίου"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "Εντάξει"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "Έξοδος"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "Παρακαλώ επιλέξτε την επιθυμητή διάταξη πληκτρολογίου:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Προτίμηση numlock"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "Ενεργό"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "Ανενεργό"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "Θέλετε να είναι το numlock ενεργό ή ανενεργό εξ ορισμού;"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "Προτίμηση IBus"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
@@ -129,12 +129,10 @@ msgid ""
 "or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
 msgstr ""
-"Το IBus είναι μια πλατφόρμα εισαγωγής για Κινέζικα, Γιαπωνέζικια, Κορεάτικα "
+"Το IBus είναι μια πλατφόρμα εισαγωγής για Κινέζικα, Γιαπωνέζικα, Κορεάτικα "
 "και άλλες γλώσσες όταν χρησιμοποιείτε κάποιο γραφικό περιβάλλον. Θέλετε να "
-"είναι ενεργό ή ανενεργό κατά την εκκίνηση;\n"
-"\n"
-"Θα πρέπει να επανεκκινήσετε το σύστημά σας για να εφαρμοστούν οι αλλαγές στο "
-"IBus."
+"είναι ενεργό ή ανενεργό κατά την εκκίνηση;\\n\\nΘα πρέπει να επανεκκινήσετε "
+"το σύστημά σας για να εφαρμοστούν οι αλλαγές στο IBus."
 
 #, sh-format
 #~ msgid "the SCIM state, on or off"

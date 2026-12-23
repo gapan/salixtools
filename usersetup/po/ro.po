@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-22 15:56+0000\n"
 "Last-Translator: GabiT. <splanckx@gmail.com>\n"
 "Language-Team: Romanian (http://www.transifex.com/gapan/salixtools/language/"
@@ -22,7 +22,7 @@ msgstr ""
 #: usersetup:18
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Aveți nevoie de privilegii root pentru a rula"
+msgstr "Aveți nevoie de privilegii root pentru a rula aceasta"
 
 #: usersetup:43
 #, sh-format
@@ -42,22 +42,22 @@ msgstr "Instrument pentru gestionarea conturilor userilor"
 #: usersetup:47
 #, sh-format
 msgid "Please choose an option..."
-msgstr "Vă rugăm alegeti o opțiune..."
+msgstr "Vă rugăm să alegeți o opțiune..."
 
 #: usersetup:49
 #, sh-format
 msgid "Create a new account"
-msgstr "Crează un cont nou"
+msgstr "Creează un cont nou"
 
 #: usersetup:50
 #, sh-format
 msgid "Create a new account (advanced mode)"
-msgstr "Crează un cont nou (mod avansat)"
+msgstr "Creează un cont nou (mod avansat)"
 
 #: usersetup:51
 #, sh-format
 msgid "Modify account properties"
-msgstr "Modifică proprietăți cont "
+msgstr "Modifică proprietăți cont"
 
 #: usersetup:52
 #, sh-format
@@ -77,7 +77,7 @@ msgstr "Listează grupuri și membri"
 #: usersetup:55
 #, sh-format
 msgid "Create a new group"
-msgstr "Crează un nou grup"
+msgstr "Creează un nou grup"
 
 #: usersetup:56
 #, sh-format
@@ -94,13 +94,13 @@ msgstr "Șterge grupuri"
 msgid "Account properties"
 msgstr "Proprietăți cont"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
 msgstr "Proprietăți"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
 msgstr "Înapoi"
@@ -108,14 +108,14 @@ msgstr "Înapoi"
 #: usersetup:77
 #, sh-format
 msgid "Select an account to view its properties..."
-msgstr "Selectează un cont pentru a vedea proprietățile acestuia"
+msgstr "Selectați un cont pentru a vedea proprietățile acestuia..."
 
 #: usersetup:90
 #, sh-format
 msgid "Account deletion"
 msgstr "Ștergere cont"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
 msgstr "Ștergere"
@@ -123,7 +123,7 @@ msgstr "Ștergere"
 #: usersetup:94
 #, sh-format
 msgid "Select an account to delete..."
-msgstr "Selectează un cont pentru ștergere..."
+msgstr "Selectați un cont pentru ștergere..."
 
 #: usersetup:107
 #, sh-format
@@ -138,7 +138,7 @@ msgstr "Modificare"
 #: usersetup:111
 #, sh-format
 msgid "Select an account to change password for..."
-msgstr "Selectare cont pentru modificare parolă..."
+msgstr "Selectați un cont pentru modificarea parolei..."
 
 #: usersetup:124
 #, sh-format
@@ -153,9 +153,9 @@ msgstr "Membri"
 #: usersetup:128
 #, sh-format
 msgid "Select a group to view memberships for..."
-msgstr "Selectează un grup pentru a vedea membrii..."
+msgstr "Selectați un grup pentru a vedea membrii..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
 msgstr "Nume grup"
@@ -168,7 +168,7 @@ msgstr "Modifică"
 #: usersetup:145
 #, sh-format
 msgid "Select group name to modify..."
-msgstr "Selectează nume grup pentru modificare..."
+msgstr "Selectați numele grupului pentru modificare..."
 
 #: usersetup:159
 #, sh-format
@@ -178,298 +178,301 @@ msgstr "Ștergere grup"
 #: usersetup:163
 #, sh-format
 msgid "Select a group to delete..."
-msgstr "Selectează grup pentru ștergere..."
+msgstr "Selectați un grup pentru ștergere..."
 
 #: usersetup:200
 #, sh-format
 msgid "Detailed information for account"
 msgstr "Informații detaliate despre cont"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
 msgstr "Nume complet"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
 msgstr "Nume cont"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
 msgstr "Grup principal"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
-msgstr "Directorul casă"
+msgstr "Director home"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
 msgstr "Interpretor"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
 msgstr "Alte grupuri"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
 msgstr "Expiră"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
 msgstr "Birou"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
 msgstr "Telefon serviciu"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
 msgstr "Telefon acasă"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
 msgstr "Membri grup"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
 msgstr "Membri ai grupului"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
 msgstr "Fără conturi în grup"
 
-#: usersetup:263
-#, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr "Numele contului nu poate conține spațiu, vă rugăm corectați..."
-
 #: usersetup:265
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr "Contul cu numele $user există deja, vă rugăm alegeți alt nume..."
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Numele contului nu poate conține spațiu, vă rugăm să corectați..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name is empty, please correct it..."
-msgstr "Numele contului nu este completat, vă rugăm corectați..."
+msgid "The account name $user already exists, please choose another name..."
+msgstr "Contul cu numele $user există deja, vă rugăm să alegeți alt nume..."
 
 #: usersetup:269
 #, sh-format
-msgid "An account name cannot begin with a number, please correct it..."
-msgstr "Numele contului nu poate începe cu un număr, vă rugăm corectați..."
+msgid "The account name is empty, please correct it..."
+msgstr "Numele contului nu este completat, vă rugăm să corectați..."
 
 #: usersetup:271
 #, sh-format
-msgid ""
-"An account name cannot contain uppercase characters, please correct it..."
-msgstr "Numele contului nu poate conține majuscule, vă rugăm corectați..."
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "Numele contului nu poate începe cu un număr, vă rugăm să corectați..."
 
 #: usersetup:273
 #, sh-format
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr "Numele contului nu poate conține majuscule, vă rugăm să corectați..."
+
+#: usersetup:275
+#, sh-format
 msgid "An account name cannot contain punctuation marks, please correct it..."
 msgstr ""
-"Numele contului nu poate conține semne de punctuație, vă rugăm corectați..."
+"Numele contului nu poate conține semne de punctuație, vă rugăm să "
+"corectați..."
 
-#: usersetup:286
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
-msgstr "Introduceți un nou nume de cont"
+msgstr "Introduceți un nou nume de cont..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
-#, fuzzy, sh-format
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
 msgid "Failed to modify account"
-msgstr "Eșuare în setarea parolei pentru cont"
+msgstr "Eșuare în modificarea contului"
 
-#: usersetup:321
-#, fuzzy, sh-format
+#: usersetup:323
+#, sh-format
 msgid "Failed to create account"
-msgstr "Eșuare în setarea parolei pentru cont"
+msgstr "Eșuare în crearea contului"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
 msgstr "Membri grup"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "Introduceți grupul principal pentru cont"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
 msgstr "Atenție"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "Introduceți directorul home pentru cont"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
 msgstr ""
+"Directorul home a fost schimbat, dar nu s-au mutat fișiere și nu s-a "
+"modificat proprietarul acestora."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "Introduceți interpretorul pentru cont"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
 msgstr "Membri grup suplimentari"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
-msgstr "Adaugă grupuri suplimentare la listă..."
-
-#: usersetup:482
-#, sh-format
-msgid "Expiry date"
-msgstr "Data expirare"
+msgstr "Adăugați grupuri suplimentare la listă..."
 
 #: usersetup:484
+#, sh-format
+msgid "Expiry date"
+msgstr "Data expirării"
+
+#: usersetup:486
 #, sh-format
 msgid "Never"
 msgstr "Niciodată"
 
-#: usersetup:487
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
-msgstr "Setează data de expirare a contului..."
+msgstr "Setați data de expirare a contului..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
-msgstr "Introdeceți parolă pentru cont"
+msgstr "Introduceți parola pentru cont"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
-msgstr "Parolele nu se potrivesc, vă rugăm încercați din nou..."
+msgstr "Parolele nu se potrivesc, vă rugăm să încercați din nou..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
 msgstr ""
-"Parola este prea scurtă (${minlength} caractere minim), vă rugăm încercați "
-"alta..."
+"Parola este prea scurtă (${minlength} caractere minim), vă rugăm să "
+"încercați alta..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
 msgstr "Introduceți parola din nou pentru cont"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "Eșuare în setarea parolei pentru cont"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Introduceți numele complet al userului"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
 msgstr "Informații birou"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Introduceți informații birou pentru user"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Introduceți telefonul de serviciu al userului"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Introduceți telefonul de acasă al userului"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Introduceți un nou nume de grup"
 
-#: usersetup:637
-#, fuzzy, sh-format
+#: usersetup:639
+#, sh-format
 msgid "Failed to rename group"
-msgstr "Șterge grupuri"
+msgstr "Eșuare în redenumirea grupului"
 
-#: usersetup:642
-#, fuzzy, sh-format
+#: usersetup:644
+#, sh-format
 msgid "Failed to create group"
-msgstr "Șterge grupuri"
+msgstr "Eșuare în crearea grupului"
 
-#: usersetup:763
+#: usersetup:765
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "Nu puteți șterge contul"
 
-#: usersetup:765
+#: usersetup:767
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Confirmare ștergere user"
 
-#: usersetup:767 usersetup:835
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
 msgstr "Renunță"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Sunteți sigur că doriți să ștergeți userul $user?"
 
-#: usersetup:773
-#, fuzzy, sh-format
+#: usersetup:775
+#, sh-format
 msgid "Failed to delete account"
-msgstr "Eșuare în setarea parolei pentru cont"
+msgstr "Eșuare în ștergerea contului"
 
-#: usersetup:831
+#: usersetup:833
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Nu puteți șterge grupul"
 
-#: usersetup:833
+#: usersetup:835
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Confirmare ștergere grup"
 
-#: usersetup:837
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Sunteți sigur că doriți să ștergeți grupul $group?"
 
-#: usersetup:841
-#, fuzzy, sh-format
+#: usersetup:843
+#, sh-format
 msgid "Failed to delete group"
-msgstr "Șterge grupuri"
+msgstr "Eșuare în ștergerea grupului"

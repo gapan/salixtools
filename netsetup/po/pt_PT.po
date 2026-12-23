@@ -29,7 +29,7 @@ msgstr ""
 
 #: netsetup:41
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "Precisa de privilégios root para executar isto"
 
 #: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
@@ -59,7 +59,7 @@ msgstr "Introduza um endereço IPv6 válido."
 
 #: netsetup:469
 msgid "NO IPv4 ADDRESSES"
-msgstr "SEM ENDEREÇOS IPV4"
+msgstr "SEM ENDEREÇOS IPv4"
 
 #: netsetup:470 netsetup:503
 msgid "No IP specified in entry:"
@@ -87,11 +87,11 @@ msgstr "PREFIXO INVÁLIDO"
 
 #: netsetup:516
 msgid "Invalid prefix specified for entry:"
-msgstr "Prefixo inválido especificado para entrada:"
+msgstr "Prefixo inválido especificado para a entrada:"
 
 #: netsetup:517
 msgid "Valid prefixes will be in the range 1-128."
-msgstr "Prefixos válidos estarão no intervalo 1-128."
+msgstr "Os prefixos válidos estarão no intervalo 1-128."
 
 #: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
 #: netsetup:1142
@@ -157,7 +157,7 @@ msgstr ""
 
 #: netsetup:622
 msgid "CONNECT VIA VLAN"
-msgstr "LIGAR VIA LAN"
+msgstr "LIGAR VIA VLAN"
 
 #: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
 #: netsetup:860 netsetup:927
@@ -182,7 +182,7 @@ msgid ""
 "and DNS, use the 'static IP' choice to enter these values."
 msgstr ""
 "Se tem uma placa de rede interna e um endereço IP atribuído, gateway e DNS, "
-"use a opção 'IP estático' para introduzir esses valores."
+"use a opção 'static IP' para introduzir esses valores."
 
 #: netsetup:660
 msgid ""
@@ -198,9 +198,9 @@ msgid ""
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
 msgstr ""
-"Selecionar 'NetworkManager' se desejar que o daemon NetworkManager trate "
+"Selecione 'NetworkManager' se desejar que o daemon NetworkManager trate "
 "automaticamente das suas interfaces de rede com e sem fios (isto é simples e "
-"normalmente funciona)"
+"normalmente funciona)."
 
 #: netsetup:663
 msgid ""
@@ -208,7 +208,8 @@ msgid ""
 "assign an address based on Router Advertisments."
 msgstr ""
 "As redes IPv6 também podem usar o SLAAC (Configuração automática de endereço "
-"sem estado) para atribuir um endereço baseado em Router Advertisments."
+"sem estado) para atribuir um endereço baseado em anúncios de router (Router "
+"Advertisements)."
 
 #: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
@@ -240,22 +241,22 @@ msgstr "Estabelecer uma ligação loopback (modem ou sem rede)"
 
 #: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
-msgstr "Selecionar o tipo de DHCP a usar para configurar a sua rede."
+msgstr "Selecione o tipo de DHCP a usar para configurar a sua rede."
 
 #: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
 msgstr ""
-"Selecionar 'DHCPv4' para configurar para uma rede IPv4 (este é o tipo de "
-"rede mais comum e a escolha segura)."
+"Selecione 'DHCPv4' para configurar uma rede IPv4 (este é o tipo de rede mais "
+"comum e a escolha segura)."
 
 #: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
 msgstr ""
-"Selecionar 'DHCPv6' para uma rede IPv6 genuína, ou 'Ambas' para tentar "
+"Selecione 'DHCPv6' para uma rede IPv6 genuína, ou 'Ambas' para tentar "
 "configurar ambos os tipos de rede."
 
 #: netsetup:700
@@ -322,7 +323,7 @@ msgstr ""
 
 #: netsetup:756 netsetup:829
 msgid "IP address"
-msgstr "Endereço de IP"
+msgstr "Endereço IP"
 
 #: netsetup:756
 msgid "CIDR netmask"
@@ -330,7 +331,7 @@ msgstr "Máscara de rede CIDR"
 
 #: netsetup:757
 msgid "For example:"
-msgstr "Como texto (por exemplo: 7.5/10)"
+msgstr "Por exemplo:"
 
 #: netsetup:759 netsetup:831
 msgid "or"
@@ -388,7 +389,7 @@ msgstr "Introduzir o endereço de gateway IPv4:"
 
 #: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
-msgstr "INTRODUZIR ENDEREÇOS IPV6"
+msgstr "INTRODUZIR ENDEREÇOS IPv6"
 
 #: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
@@ -424,7 +425,7 @@ msgstr ""
 
 #: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
-msgstr "INTRODUZIR ENDEREÇO DE GATEWAY IPV6"
+msgstr "INTRODUZIR ENDEREÇO DE GATEWAY IPv6"
 
 #: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
@@ -457,7 +458,7 @@ msgstr ""
 
 #: netsetup:904
 msgid "USE A NAMESERVER?"
-msgstr "USAR UM SERVIDOR DE NOME?"
+msgstr "USAR UM SERVIDOR DE NOMES?"
 
 #: netsetup:904
 msgid "Will you be accessing a nameserver?"
@@ -465,7 +466,7 @@ msgstr "Vai aceder a um servidor de nomes?"
 
 #: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
-msgstr "INTRODUZIR ENDEREÇO DO SERVIDORDENOMES"
+msgstr "INTRODUZIR ENDEREÇO DO SERVIDOR DE NOMES"
 
 #: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
@@ -474,7 +475,7 @@ msgstr "Indique o endereço IP do servidor de nomes a usar, como por exemplo"
 #: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
 msgstr ""
-"Pode adicionar mais servidores de nome de domínio (DNS) depois ao editar"
+"Pode adicionar mais servidores de nomes de domínio (DNS) mais tarde, editando"
 
 #: netsetup:934
 msgid "Primary name server to use:"
@@ -496,11 +497,10 @@ msgid ""
 msgstr ""
 "Se quiser, podemos olhar para ver qual o tipo de placa de rede que tem na "
 "sua máquina, e se acharmos uma, criar um script /etc/rc.d/rc.netdevice para "
-"carregar o módulo na hora do arranque. Há um leve grau de perigo em que a "
-"sondagem poderá causar problemas, mas quase sempre funciona. Se preferir "
-"configurar o sistema manualmente, pode ignorar o processo de sondagem e "
-"editar o /etc/rc.d/rc.modules ou o /etc/modules.conf depois para carregar o "
-"módulo correto."
+"carregar o módulo na hora do arranque. Há um pequeno risco de a sondagem "
+"causar problemas, mas quase sempre funciona. Se preferir configurar o "
+"sistema manualmente, pode ignorar o processo de sondagem e editar o /etc/rc."
+"d/rc.modules ou o /etc/modules.conf depois para carregar o módulo correto."
 
 #: netsetup:988
 msgid "probe"
@@ -541,7 +541,7 @@ msgstr ""
 "Lamentamos, mas nenhuma placa de rede pôde ser examinada no seu sistema. "
 "Algumas placas (como as NE2000 não-PCI) devem ser informadas com o endereço "
 "de I/O a ser utilizado e não podem ser sondadas com segurança. Terá que "
-"tentar configurar a placa depois ao editar o /etc/rc.d/rc.modules ou "
+"tentar configurar a placa mais tarde editando o /etc/rc.d/rc.modules ou "
 "recompilando o kernel."
 
 #: netsetup:1038 netsetup:1049 netsetup:1059
@@ -567,7 +567,7 @@ msgid ""
 "wireless network management."
 msgstr ""
 "O seu sistema de rede está agora configurado para utilizar o NetworkManager "
-"para a gestão de redes por cabo de rede e sem fios."
+"para a gestão de redes com e sem fios."
 
 #: netsetup:1051
 msgid ""
@@ -688,7 +688,7 @@ msgstr "Máscara de rede e Prefixo"
 
 #: netsetup:1146
 msgid "Gateways"
-msgstr "Entradas"
+msgstr "Gateways"
 
 #: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."

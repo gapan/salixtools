@@ -71,7 +71,7 @@ msgstr "Выход"
 #: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
-msgstr "Текущие языковые параметры $currentlocale."
+msgstr "Текущие языковые параметры: $currentlocale."
 
 #: localesetup:124
 #, sh-format

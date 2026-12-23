@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 22:33+0000\n"
 "Last-Translator: Jiří Vírava <appukonrad@gmail.com>\n"
 "Language-Team: Czech (Czech Republic) (http://www.transifex.com/gapan/"
@@ -25,22 +25,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Pro spuštění musíte mít root oprávnění"
 
-#: reposetup:139
+#: reposetup:147
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Vyberte zrcadlo úložiště"
 
-#: reposetup:141
+#: reposetup:149
 #, sh-format
 msgid "Select"
 msgstr "Vybrat"
 
-#: reposetup:142
+#: reposetup:150
 #, sh-format
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -49,88 +49,88 @@ msgid ""
 msgstr ""
 "Vyberte prosím preferované zrcadlo úložiště. Kód země, kde se nachází "
 "zrcadlo, je zobrazen vpravo. Váš výběr bude použit na soubory /etc/slapt-get/"
-"slapt-getrc a /etc/slapt-get/slapt-srcrc :"
+"slapt-getrc a /etc/slapt-get/slapt-srcrc:"
 
-#: reposetup:144
+#: reposetup:152
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
 "files will be lost!"
 msgstr ""
-"UPOZORNĚNÍ: Jakékoli změny, které jste ručně provedli ve ZDROJOVÝCH řádcích  "
+"UPOZORNĚNÍ: Jakékoli změny, které jste ručně provedli v řádcích SOURCE "
 "těchto souborů, budou ztraceny!"
 
-#: reposetup:158
+#: reposetup:166
 #, sh-format
 msgid "Update package caches?"
 msgstr "Aktualizovat mezipaměť balíčků?"
 
-#: reposetup:159
+#: reposetup:167
 #, sh-format
 msgid "Update"
 msgstr "Aktualizovat"
 
-#: reposetup:160
+#: reposetup:168
 #, sh-format
 msgid "Do not update"
 msgstr "Neaktualizovat"
 
-#: reposetup:161
+#: reposetup:169
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
-msgstr "Chcete nyní aktualizovat balíček a mezipaměť SlackBuildí?"
+msgstr "Chcete nyní aktualizovat mezipaměť balíčků a SlackBuildů?"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "USAGE:"
 msgstr "POUŽITÍ:"
 
-#: reposetup:223
+#: reposetup:231
 #, sh-format
 msgid "mirror"
 msgstr "zrcadlo"
 
-#: reposetup:225
+#: reposetup:233
 #, sh-format
 msgid "OPTIONS:"
 msgstr "MOŽNOSTI:"
 
-#: reposetup:226
+#: reposetup:234
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Zadat zrcadlo úložiště ručně"
 
-#: reposetup:227
+#: reposetup:235
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
-msgstr ""
+msgstr "Použít místní seznam zrcadel a nestahovat nový"
 
-#: reposetup:228
+#: reposetup:236
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
-msgstr ""
+msgstr "Neaktualizovat mezipaměti balíčků a neptat se na to"
 
-#: reposetup:229
+#: reposetup:237
 #, sh-format
 msgid "Print currently selected mirror"
-msgstr ""
+msgstr "Vypsat aktuálně vybrané zrcadlo"
 
-#: reposetup:230
+#: reposetup:238
 #, sh-format
 msgid "This help message"
 msgstr "Tato nápověda"
 
-#: reposetup:282
+#: reposetup:292
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "CHYBA: Příliš mnoho argumentů"
 
-#: reposetup:297 reposetup:318
+#: reposetup:315 reposetup:336
 #, sh-format
 msgid "Refreshing mirror list from"
-msgstr ""
+msgstr "Obnovuje se seznam zrcadel z"
 
-#: reposetup:304 reposetup:325
+#: reposetup:322 reposetup:344
 #, sh-format
 msgid "Getting mirror list failed"
-msgstr ""
+msgstr "Nepodařilo se získat seznam zrcadel"

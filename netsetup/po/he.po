@@ -1,0 +1,670 @@
+# Hebrew translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr "נדרשות הרשאות root כדי להריץ זאת"
+
+#: netsetup:431 netsetup:456
+msgid "The IP address you have entered is not valid."
+msgstr "כתובת ה-IP שהוזנה אינה תקינה."
+
+#: netsetup:433
+#, sh-format
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr "אמורות להיות $ArG2 קבוצות של מספרים המופרדות בנקודות, לדוגמה:"
+
+#: netsetup:436
+msgid "Please correct any mistakes in the IP."
+msgstr "נא לתקן את השגיאות בכתובת ה-IP."
+
+#: netsetup:438 netsetup:455
+msgid "INVALID IP"
+msgstr "כתובת IP שגויה"
+
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
+msgid "Back"
+msgstr "חזרה"
+
+#: netsetup:458
+msgid "Please enter a valid IPv6 address."
+msgstr "נא להזין כתובת IPv6 תקינה."
+
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "אין כתובות IPv4"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "לא צוינה כתובת IP ברשומה:"
+
+#: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "מסכת רשת שגויה"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "צוינה מסכת רשת שגויה ברשומה:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "מסכות רשת תקינות הן בטווח 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "אין כתובות IPv6"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "תחילית שגויה"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "צוינה תחילית שגויה ברשומה:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "תחיליות תקינות הן בטווח 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "מזהה VLAN"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "זה לא נראה כמזהה VLAN תקין."
+
+#: netsetup:578
+msgid "First, we'll need the name you'd like to give your host."
+msgstr "ראשית, נדרש השם שברצונך לתת למחשב."
+
+#: netsetup:580
+msgid "Only the base hostname is needed right now - not the domain."
+msgstr "כעת נדרש רק שם המארח הבסיסי - ללא המתחם."
+
+#: netsetup:582
+msgid "Enter hostname:"
+msgstr "נא להזין שם מארח:"
+
+#: netsetup:583
+msgid "ENTER HOSTNAME"
+msgstr "הזנת שם מארח"
+
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
+msgid "Exit"
+msgstr "יציאה"
+
+#: netsetup:598
+msgid "Now, we need the domain name for this machine, such as:"
+msgstr "כעת נדרש שם המתחם של מחשב זה, כגון:"
+
+#: netsetup:600
+msgid "Do not supply a leading '.'"
+msgstr "אין להוסיף '.' בהתחלה"
+
+#: netsetup:602
+msgid "Enter domain name for"
+msgstr "נא להזין שם מתחם עבור"
+
+#: netsetup:604
+msgid "ENTER DOMAINNAME"
+msgstr "הזנת שם מתחם"
+
+#: netsetup:617
+msgid ""
+"Some advanced networking set ups require a VLAN ID in order to connect to "
+"the network."
+msgstr "תצורות רשת מתקדמות מסוימות דורשות מזהה VLAN כדי להתחבר לרשת."
+
+#: netsetup:619
+msgid "Do you wish to configure a VLAN ID now?"
+msgstr "האם ברצונך להגדיר מזהה VLAN כעת?"
+
+#: netsetup:621
+msgid "Unless you are sure you require a VLAN ID, select 'No'."
+msgstr "אם לא ברור לך שנדרש מזהה VLAN, נא לבחור 'לא'."
+
+#: netsetup:622
+msgid "CONNECT VIA VLAN"
+msgstr "התחברות דרך VLAN"
+
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
+msgid "Skip"
+msgstr "דילוג"
+
+#: netsetup:634
+msgid "Enter the VLAN ID used on this network:"
+msgstr "נא להזין את מזהה ה-VLAN של רשת זו:"
+
+#: netsetup:654
+msgid "CONFIGURATION TYPE FOR"
+msgstr "סוג התצורה עבור"
+
+#: netsetup:657
+msgid "Now we need to know how your machine connects to the network."
+msgstr "כעת יש לציין כיצד המחשב מתחבר לרשת."
+
+#: netsetup:659
+msgid ""
+"If you have an internal network card and an assigned IP address, gateway, "
+"and DNS, use the 'static IP' choice to enter these values."
+msgstr ""
+"אם יש לך כרטיס רשת פנימי וכתובת IP, שער גישה ו-DNS שהוקצו לך, יש לבחור "
+"ב-'static IP' כדי להזין ערכים אלה."
+
+#: netsetup:660
+msgid ""
+"If your IP address is assigned by a DHCP server (commonly used by cable "
+"modem and DSL services), select 'DHCP'."
+msgstr ""
+"אם כתובת ה-IP מוקצית על ידי שרת DHCP (נפוץ בשירותי כבלים ו-DSL), יש לבחור "
+"ב-'DHCP'."
+
+#: netsetup:662
+msgid ""
+"Select 'NetworkManager' if you would like to have the NetworkManager daemon "
+"automatically handle your wired and wireless network interfaces (this is "
+"simple and usually works)."
+msgstr ""
+"יש לבחור ב-'NetworkManager' כדי שהסוכן NetworkManager ינהל אוטומטית את ממשקי "
+"הרשת הקווית והאלחוטית (פשוט ולרוב עובד)."
+
+#: netsetup:663
+msgid ""
+"IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
+"assign an address based on Router Advertisments."
+msgstr ""
+"רשתות IPv6 יכולות גם להשתמש ב-SLAAC (Stateless Address Autoconfiguration) "
+"להקצאת כתובת על סמך Router Advertisments."
+
+#: netsetup:664
+msgid "If you do not have a network card, select the 'loopback' choice."
+msgstr "אם אין לך כרטיס רשת, יש לבחור באפשרות 'loopback'."
+
+#: netsetup:666
+msgid "Which type of network setup would you like?"
+msgstr "איזה סוג של תצורת רשת ברצונך להגדיר?"
+
+#: netsetup:678
+msgid "Use a static IP address to configure ethernet"
+msgstr "הגדרת ethernet עם כתובת IP קבועה"
+
+#: netsetup:679
+msgid "Use a DHCP server to configure ethernet"
+msgstr "הגדרת ethernet באמצעות שרת DHCP"
+
+#: netsetup:680
+msgid "Autoconfigure network using NetworkManager"
+msgstr "הגדרת רשת אוטומטית עם NetworkManager"
+
+#: netsetup:681
+msgid "Use SLAAC to configure ethernet (IPv6 only)"
+msgstr "הגדרת ethernet באמצעות SLAAC (IPv6 בלבד)"
+
+#: netsetup:682
+msgid "Set up a loopback connection (modem or no net)"
+msgstr "הגדרת חיבור loopback (מודם או ללא רשת)"
+
+#: netsetup:691
+msgid "Please select the type of DHCP to use to configure your networking."
+msgstr "נא לבחור את סוג ה-DHCP להגדרת הרשת."
+
+#: netsetup:693
+msgid ""
+"Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
+"type of network, and the safe choice)."
+msgstr ""
+"יש לבחור ב-'DHCPv4' להגדרת רשת IPv4 (זה סוג הרשת הנפוץ ביותר, והבחירה "
+"הבטוחה)."
+
+#: netsetup:695
+msgid ""
+"Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
+"types of network."
+msgstr ""
+"יש לבחור ב-'DHCPv6' לרשת IPv6 בלבד, או ב-'שניהם' כדי לנסות להגדיר את שני "
+"סוגי הרשת."
+
+#: netsetup:700
+msgid "SELECT DHCP TYPE"
+msgstr "בחירת סוג DHCP"
+
+#: netsetup:702
+msgid "An IPv4 based network, with no IPv6 configuration"
+msgstr "רשת מבוססת IPv4, ללא תצורת IPv6"
+
+#: netsetup:703
+msgid "An IPv6 based network, with no IPv4 configuration"
+msgstr "רשת מבוססת IPv6, ללא תצורת IPv4"
+
+#: netsetup:704
+msgid "Both"
+msgstr "שניהם"
+
+#: netsetup:704
+msgid "A combination of IPv4 and IPv6 networks"
+msgstr "שילוב של רשתות IPv4 ו-IPv6"
+
+#: netsetup:719
+msgid ""
+"Some network providers require that the DHCP hostname be set in order to "
+"connect."
+msgstr "ספקיות רשת מסוימות דורשות להגדיר שם מארח DHCP כדי להתחבר."
+
+#: netsetup:720
+msgid ""
+"If so, they'll have assigned a hostname to your machine, which may look "
+"something like CC-NUMBER-A (this depends on your ISP)."
+msgstr ""
+"במקרה כזה הספקית הקצתה למחשב שם מארח, שעשוי להיראות בערך כמו CC-NUMBER-A "
+"(תלוי בספקית)."
+
+#: netsetup:721
+msgid "If you were assigned a DHCP hostname, please enter it below."
+msgstr "אם הוקצה לך שם מארח DHCP, נא להזין אותו להלן."
+
+#: netsetup:722
+msgid ""
+"If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
+msgstr "אם אין לך שם מארח DHCP, ניתן להשאיר ריק או לבחור 'דילוג'."
+
+#: netsetup:723
+msgid "SET DHCP HOSTNAME"
+msgstr "קביעת שם מארח DHCP"
+
+#: netsetup:753
+msgid "Enter the IPv4 addresses for this host."
+msgstr "נא להזין את כתובות ה-IPv4 של מארח זה."
+
+#: netsetup:754
+msgid ""
+"You may list one or more, space delimited, IPv4 addresses with netmasks in "
+"the format:"
+msgstr "ניתן לציין כתובת IPv4 אחת או יותר עם מסכות רשת, מופרדות ברווח, בתבנית:"
+
+#: netsetup:756 netsetup:829
+msgid "IP address"
+msgstr "כתובת IP"
+
+#: netsetup:756
+msgid "CIDR netmask"
+msgstr "מסכת רשת CIDR"
+
+#: netsetup:757
+msgid "For example:"
+msgstr "לדוגמה:"
+
+#: netsetup:759 netsetup:831
+msgid "or"
+msgstr "או"
+
+#: netsetup:760
+msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
+msgstr "מסכת רשת בסגנון הישן 255.255.255.0 שקולה ל-24 בסגנון CIDR."
+
+#: netsetup:761
+msgid "If a netmask is not specified a default of 24 will be used."
+msgstr "אם לא צוינה מסכת רשת, ברירת המחדל היא 24."
+
+#: netsetup:763
+msgid ""
+"The first address entered will become the primary IPv4 address of this host."
+msgstr "הכתובת הראשונה שתוזן תהיה כתובת ה-IPv4 הראשית של מארח זה."
+
+#: netsetup:764
+msgid ""
+"If you do not want to configure a static IPv4 address, just leave it blank "
+"or select 'Skip'."
+msgstr ""
+"אם אין ברצונך להגדיר כתובת IPv4 קבועה, ניתן להשאיר ריק או לבחור 'דילוג'."
+
+#: netsetup:765
+msgid "ENTER IPv4 ADDRESSES"
+msgstr "הזנת כתובות IPv4"
+
+#: netsetup:792
+msgid "ENTER IPv4 GATEWAY ADDRESS"
+msgstr "הזנת כתובת שער הגישה של IPv4"
+
+#: netsetup:793
+msgid "Enter the address for the IPv4 gateway on your network, such as:"
+msgstr "נא להזין את כתובת שער הגישה של IPv4 ברשת, כגון:"
+
+#: netsetup:796
+msgid ""
+"If you don't have an IPv4 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr "אם אין ברשת שער גישה של IPv4, יש להשאיר ריק או לבחור 'דילוג'."
+
+#: netsetup:798
+msgid "Enter IPv4 gateway address:"
+msgstr "נא להזין כתובת שער גישה IPv4:"
+
+#: netsetup:825
+msgid "ENTER IPv6 ADDRESSES"
+msgstr "הזנת כתובות IPv6"
+
+#: netsetup:827
+msgid "Enter the IPv6 addresses for this host."
+msgstr "נא להזין את כתובות ה-IPv6 של מארח זה."
+
+#: netsetup:828
+msgid ""
+"You may list one or more, space delimited, IPv6 addresses with their "
+"prefixes in the format:"
+msgstr ""
+"ניתן לציין כתובת IPv6 אחת או יותר עם התחיליות שלהן, מופרדות ברווח, בתבנית:"
+
+#: netsetup:829
+msgid "prefix"
+msgstr "תחילית"
+
+#: netsetup:830
+msgid "For example"
+msgstr "לדוגמה"
+
+#: netsetup:832
+msgid "If a prefix is not specified a default of 64 will be used."
+msgstr "אם לא צוינה תחילית, ברירת המחדל היא 64."
+
+#: netsetup:834
+msgid ""
+"If you do not want to configure a static IPv6 address or don't know what to "
+"put, just leave it blank or select 'Skip'."
+msgstr ""
+"אם אין ברצונך להגדיר כתובת IPv6 קבועה או שלא ברור מה להזין, ניתן להשאיר ריק "
+"או לבחור 'דילוג'."
+
+#: netsetup:860
+msgid "ENTER IPv6 GATEWAY ADDRESS"
+msgstr "הזנת כתובת שער הגישה של IPv6"
+
+#: netsetup:861
+msgid "Enter the address for the IPv6 gateway on your network, such as:"
+msgstr "נא להזין את כתובת שער הגישה של IPv6 ברשת, כגון:"
+
+#: netsetup:864
+msgid ""
+"If you don't have an IPv6 gateway on your network, leave it blank or select "
+"'Skip'."
+msgstr "אם אין ברשת שער גישה של IPv6, יש להשאיר ריק או לבחור 'דילוג'."
+
+#: netsetup:866
+msgid "Enter IPv6 gateway address:"
+msgstr "נא להזין כתובת שער גישה IPv6:"
+
+#: netsetup:890
+msgid "NO IP ADDRESSES"
+msgstr "אין כתובות IP"
+
+#: netsetup:891
+msgid ""
+"You have not configured any IP addresses for this host. Are you sure you "
+"want to proceed with no IPs?"
+msgstr "לא הוגדרו כתובות IP למארח זה. האם ברצונך להמשיך ללא כתובות IP?"
+
+#: netsetup:904
+msgid "USE A NAMESERVER?"
+msgstr "להשתמש בשרת שמות?"
+
+#: netsetup:904
+msgid "Will you be accessing a nameserver?"
+msgstr "האם תהיה גישה לשרת שמות?"
+
+#: netsetup:927
+msgid "ENTER NAMESERVER IP ADDRESS"
+msgstr "הזנת כתובת IP של שרת שמות"
+
+#: netsetup:929
+msgid "Please give the IP address of the name server to use, such as"
+msgstr "נא לציין את כתובת ה-IP של שרת השמות, כגון"
+
+#: netsetup:931
+msgid "You can add more Domain Name Servers later by editing"
+msgstr "ניתן להוסיף בהמשך שרתי DNS נוספים על ידי עריכת"
+
+#: netsetup:934
+msgid "Primary name server to use:"
+msgstr "שרת השמות הראשי לשימוש:"
+
+#: netsetup:980
+msgid "PROBE FOR NETWORK CARD?"
+msgstr "לחפש כרטיס רשת?"
+
+#: netsetup:980
+msgid ""
+"If you like, we can look to see what kind of network card you have in your "
+"machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
+"the module for it at boot time.  There's a slight bit of danger that the "
+"probing can cause problems, but it almost always works.  If you'd rather "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"module."
+msgstr ""
+"ניתן לבדוק איזה כרטיס רשת מותקן במחשב, ואם יימצא כזה, ליצור את התסריט /etc/"
+"rc.d/rc.netdevice שיטען את המודול שלו בעליית המערכת.  יש סיכון קל שהחיפוש "
+"יגרום לתקלות, אך כמעט תמיד הוא עובד.  אם עדיף לך להגדיר את המערכת ידנית, "
+"ניתן לדלג על החיפוש ולערוך בהמשך את /etc/rc.d/rc.modules או את /etc/modules."
+"conf כדי שייטען המודול המתאים."
+
+#: netsetup:988
+msgid "probe"
+msgstr "חיפוש"
+
+#: netsetup:988
+msgid "look for network cards to set up"
+msgstr "חיפוש כרטיסי רשת להגדרה"
+
+#: netsetup:989 netsetup:996
+msgid "skip"
+msgstr "דילוג"
+
+#: netsetup:989
+msgid "skip probe;  edit /etc/rc.d/rc.modules later"
+msgstr "דילוג על החיפוש;  עריכת /etc/rc.d/rc.modules בהמשך"
+
+#: netsetup:1002 netsetup:1019
+msgid "CARD DETECTED"
+msgstr "זוהה כרטיס"
+
+#: netsetup:1002 netsetup:1019
+#, sh-format
+msgid "A networking card using the $card.o module has been detected."
+msgstr "זוהה כרטיס רשת המשתמש במודול $card.o."
+
+#: netsetup:1027
+msgid "NO CARD DETECTED"
+msgstr "לא זוהה כרטיס"
+
+#: netsetup:1027
+msgid ""
+"Sorry, but no network card could be probed for on your system.  Some cards "
+"(like non-PCI NE2000s) must be supplied with the I/O address to use and "
+"can't be probed for safely. You'll have to try to configure the card later "
+"by editing /etc/rc.d/rc.modules or recompiling your kernel."
+msgstr ""
+"לא ניתן היה לאתר כרטיס רשת במערכת.  כרטיסים מסוימים (כגון NE2000 שאינם PCI) "
+"מחייבים לציין את כתובת ה-I/O ולא ניתן לחפש אותם בבטחה. יש לנסות להגדיר את "
+"הכרטיס בהמשך על ידי עריכת /etc/rc.d/rc.modules או הידור מחדש של הליבה."
+
+#: netsetup:1038 netsetup:1049 netsetup:1059
+msgid "NETWORK SETUP COMPLETE"
+msgstr "הגדרת הרשת הושלמה"
+
+#: netsetup:1038
+msgid "Your networking system is now configured to use loopback:"
+msgstr "מערכת הרשת מוגדרת כעת לשימוש ב-loopback:"
+
+#: netsetup:1041 netsetup:1064 netsetup:1144
+msgid "IP addresses"
+msgstr "כתובות IP"
+
+#: netsetup:1043
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
+msgstr "האם זה נכון?  יש ללחוץ על 'כן' להמשך, או על 'לא' לביטול."
+
+#: netsetup:1050
+msgid ""
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"מערכת הרשת מוגדרת כעת להשתמש ב-NetworkManager לניהול רשתות קוויות ואלחוטיות."
+
+#: netsetup:1051
+msgid ""
+"To set up wireless networks and view status, add the Network Management "
+"control panel widget to your desktop."
+msgstr ""
+"להגדרת רשתות אלחוטיות ולצפייה במצבן, יש להוסיף לשולחן העבודה את הווידג׳ט "
+"Network Management של לוח הבקרה."
+
+#: netsetup:1053
+msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
+msgstr "האם זה נכון?  יש ללחוץ על 'כן' לאישור, או על 'לא' לביטול."
+
+#: netsetup:1060
+msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
+msgstr "המערכת מוגדרת כעת לקביעה אוטומטית של כתובת IPv6:"
+
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
+msgid "Hostname"
+msgstr "שם מארח"
+
+#: netsetup:1062
+msgid "Domain name"
+msgstr "שם מתחם"
+
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
+msgid "none"
+msgstr "ללא"
+
+#: netsetup:1064
+msgid "use IPv6 SLAAC"
+msgstr "שימוש ב-IPv6 SLAAC"
+
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
+msgid "Nameserver"
+msgstr "שרת שמות"
+
+#: netsetup:1067
+msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
+msgstr "אם זה נכון, יש ללחוץ על 'כן' לאישור, או על 'לא' לביטול."
+
+#: netsetup:1074
+msgid "CONFIRM NETWORK SETUP"
+msgstr "אישור הגדרת הרשת"
+
+#: netsetup:1075
+msgid "Accept"
+msgstr "אישור"
+
+#: netsetup:1076
+msgid "Edit"
+msgstr "עריכה"
+
+#: netsetup:1077
+msgid "Abandon"
+msgstr "ביטול"
+
+#: netsetup:1079
+msgid "These are the settings you have entered."
+msgstr "אלה ההגדרות שהזנת."
+
+#: netsetup:1080
+msgid "To accept them and complete the networking setup, press ENTER."
+msgstr "לאישורן ולהשלמת הגדרת הרשת, יש להקיש ENTER."
+
+#: netsetup:1081
+msgid ""
+"If you need to make any changes, you can do that now using 'Edit' (or "
+"reconfigure later using 'netsetup')."
+msgstr ""
+"לביצוע שינויים ניתן להשתמש כעת ב-'עריכה' (או להגדיר מחדש בהמשך עם "
+"'netsetup')."
+
+#: netsetup:1085 netsetup:1098 netsetup:1141
+msgid "Domain Name"
+msgstr "שם מתחם"
+
+#: netsetup:1087 netsetup:1104
+msgid "IPv4 Addresses"
+msgstr "כתובות IPv4"
+
+#: netsetup:1088 netsetup:1108
+msgid "IPv4 Gateway"
+msgstr "שער גישה IPv4"
+
+#: netsetup:1089 netsetup:1112
+msgid "IPv6 Addresses"
+msgstr "כתובות IPv6"
+
+#: netsetup:1090 netsetup:1116
+msgid "IPv6 Gateway"
+msgstr "שער גישה IPv6"
+
+#: netsetup:1137
+msgid "CONFIRM SETUP COMPLETE"
+msgstr "אישור השלמת ההגדרה"
+
+#: netsetup:1138
+#, sh-format
+msgid "Your networking system is now configured to use DHCP"
+msgstr "מערכת הרשת מוגדרת כעת לשימוש ב-DHCP"
+
+#: netsetup:1143
+msgid "DHCP hostname"
+msgstr "שם מארח DHCP"
+
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
+msgid "use DHCP server"
+msgstr "שימוש בשרת DHCP"
+
+#: netsetup:1145
+msgid "Netmask & Prefix"
+msgstr "מסכת רשת ותחילית"
+
+#: netsetup:1146
+msgid "Gateways"
+msgstr "שערי גישה"
+
+#: netsetup:1149
+msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
+msgstr "האם זה נכון?  יש ללחוץ על 'כן' להמשך, או על 'לא' להגדרה מחדש."
+
+#: netsetup:1166
+msgid "Settings accepted.  Basic network configuration is complete."
+msgstr "ההגדרות התקבלו.  תצורת הרשת הבסיסית הושלמה."
+
+#: netsetup:1168
+msgid ""
+"Settings discarded.  Run the 'netsetup' command again if you need to "
+"reconfigure your network settings."
+msgstr ""
+"ההגדרות נמחקו.  אם יש צורך להגדיר מחדש את הרשת, יש להריץ שוב את הפקודה "
+"'netsetup'."
+
+#: setup.netsetup:36
+msgid "CONFIGURE NETWORK?"
+msgstr "להגדיר את הרשת?"
+
+#: setup.netsetup:36
+msgid "Would you like to configure your network?"
+msgstr "האם ברצונך להגדיר את הרשת?"

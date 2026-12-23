@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,159 +23,169 @@ msgstr ""
 #: clocksetup:7
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Вам потрібно права суперкористувача для запуску цього"
+msgstr "Вам потрібні права суперкористувача для запуску цього"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "ВИКОРИСТАННЯ:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "ОПЦІЇ:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "показує тільки діалог налаштування часу периферії"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "показує тільки діалог налаштування дати"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
-msgstr "показує тільки діалог налаштування дати"
+msgstr "показує тільки діалог налаштування часу"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "показує тільки діалог налаштування часової зони"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
-msgstr "це повідомлення"
+msgstr "це повідомлення довідки"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ПОМИЛКА: Забагато аргументів"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "ОК"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Вийти"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Налаштування системного часу"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Зараз час встановлено на:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Виберіть опцію:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Встановити час вручну"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Встановити дату вручну"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Встановити часову зону"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Налаштувати час периферії"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
-msgstr "Синхронізувати Мережний Протокол Часу (NTP)"
+msgstr "Синхронізувати за протоколом мережевого часу (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Налаштування часу"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Відмінити"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Будь ласка встановіть час"
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Налаштування дати"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Будь ласка встановіть дату..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Налаштування часової зони"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Будь ласка виберіть Вашу часову зону"
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Помилка"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Щось пішло не так. Час не налаштовано."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Налаштування часу"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Відмінити"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Будь ласка, встановіть час..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Налаштування дати"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Будь ласка, встановіть дату..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Налаштування часової зони"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Будь ласка, виберіть Вашу часову зону..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Попередження"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr "Ви вже використовуєте сервіс ntpd і час повинен бути правильним."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Так"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Ні"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
-msgstr "Чи час периферії встановлювати на UTC?"
+msgstr "Час периферії встановлено на UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -183,27 +193,17 @@ msgid ""
 "(this is how most PCs are set up), then say NO here.  If you are not sure "
 "what this is, you should answer NO here."
 msgstr ""
-"Чи час периферії встановлено до Універсального Часу (UTC/GMT)? Якщо так, то "
-"виберіть ТАК. Якщо час периферії встановлено на поточний локальний час (так "
-"як встановлюється на більшості комп’ютерів), тоді виберіть НІ. Якщо не "
-"впевнені, то Ви повинні вибрати НІ."
+"Чи час периферії встановлено на Універсальний Час (UTC/GMT)? Якщо так, то "
+"виберіть ТАК.  Якщо час периферії встановлено на поточний локальний час "
+"(так, як встановлюється на більшості комп’ютерів), тоді виберіть НІ.  Якщо "
+"не впевнені, то Ви повинні вибрати НІ."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Ні"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
-msgstr "Час периферії встановлено на локальгий час"
+msgstr "Час периферії встановлено на локальний час"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Так"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Час периферії встановлено на UTC"

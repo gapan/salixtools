@@ -1,0 +1,65 @@
+# Norwegian Bokmal translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: nb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: service:25
+#, sh-format
+msgid "This action requires root privileges."
+msgstr "Denne handlingen krever root-rettigheter."
+
+#: service:41 service:67 service:78 service:97
+#, sh-format
+msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr "Ingen tjeneste med navnet ${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:63
+#, sh-format
+msgid ""
+"${BOLDCYAN}Starting${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDCYAN}Starter${COLOR_RESET} tjenesten "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:73
+#, sh-format
+msgid ""
+"${BOLDYELLOW}Stopping${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDYELLOW}Stopper${COLOR_RESET} tjenesten "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:85
+#, sh-format
+msgid ""
+"${BOLDCYAN}Restarting${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDCYAN}Starter${COLOR_RESET} tjenesten "
+"${BOLDWHITE}${servicename}${COLOR_RESET} på nytt"
+
+#: service:106
+#, sh-format
+msgid "The $service service"
+msgstr "Tjenesten $service"
+
+#: service:135
+#, sh-format
+msgid "usage : service start|stop|restart|list [service_name]"
+msgstr "bruk : service start|stop|restart|list [tjenestenavn]"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 16:19+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Arabic (http://www.transifex.com/gapan/salixtools/language/"
@@ -23,7 +23,7 @@ msgstr ""
 #: usersetup:18
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr ""
+msgstr "تحتاج إلى صلاحيات الجذر لتشغيل هذا"
 
 #: usersetup:43
 #, sh-format
@@ -33,441 +33,442 @@ msgstr "حدد"
 #: usersetup:44
 #, sh-format
 msgid "Exit user setup"
-msgstr ""
+msgstr "الخروج من إعداد المستخدمين"
 
 #: usersetup:45
 #, sh-format
 msgid "Users accounts management"
-msgstr ""
+msgstr "إدارة حسابات المستخدمين"
 
 #: usersetup:47
 #, sh-format
 msgid "Please choose an option..."
-msgstr ""
+msgstr "المرجو اختيار أحد الخيارات..."
 
 #: usersetup:49
 #, sh-format
 msgid "Create a new account"
-msgstr ""
+msgstr "إنشاء حساب جديد"
 
 #: usersetup:50
 #, sh-format
 msgid "Create a new account (advanced mode)"
-msgstr ""
+msgstr "إنشاء حساب جديد (الوضع المتقدم)"
 
 #: usersetup:51
 #, sh-format
 msgid "Modify account properties"
-msgstr ""
+msgstr "تعديل خصائص حساب"
 
 #: usersetup:52
 #, sh-format
 msgid "Change account password"
-msgstr ""
+msgstr "تغيير كلمة سر حساب"
 
 #: usersetup:53
 #, sh-format
 msgid "Delete accounts"
-msgstr ""
+msgstr "حذف حسابات"
 
 #: usersetup:54
 #, sh-format
 msgid "List groups and memberships"
-msgstr ""
+msgstr "سرد المجموعات والعضويات"
 
 #: usersetup:55
 #, sh-format
 msgid "Create a new group"
-msgstr ""
+msgstr "إنشاء مجموعة جديدة"
 
 #: usersetup:56
 #, sh-format
 msgid "Change group name"
-msgstr ""
+msgstr "تغيير اسم مجموعة"
 
 #: usersetup:57
 #, sh-format
 msgid "Delete groups"
-msgstr ""
+msgstr "حذف مجموعات"
 
 #: usersetup:73 usersetup:196
 #, sh-format
 msgid "Account properties"
-msgstr ""
+msgstr "خصائص الحساب"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
-msgstr ""
+msgstr "الخصائص"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
-msgstr ""
+msgstr "رجوع"
 
 #: usersetup:77
 #, sh-format
 msgid "Select an account to view its properties..."
-msgstr ""
+msgstr "حدد حسابا لعرض خصائصه..."
 
 #: usersetup:90
 #, sh-format
 msgid "Account deletion"
-msgstr ""
+msgstr "حذف حساب"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: usersetup:94
 #, sh-format
 msgid "Select an account to delete..."
-msgstr ""
+msgstr "حدد حسابا لحذفه..."
 
 #: usersetup:107
 #, sh-format
 msgid "Change password"
-msgstr ""
+msgstr "تغيير كلمة السر"
 
 #: usersetup:108
 #, sh-format
 msgid "Change"
-msgstr ""
+msgstr "تغيير"
 
 #: usersetup:111
 #, sh-format
 msgid "Select an account to change password for..."
-msgstr ""
+msgstr "حدد حسابا لتغيير كلمة سره..."
 
 #: usersetup:124
 #, sh-format
 msgid "Group memberships"
-msgstr ""
+msgstr "عضويات المجموعات"
 
 #: usersetup:125
 #, sh-format
 msgid "Memberships"
-msgstr ""
+msgstr "العضويات"
 
 #: usersetup:128
 #, sh-format
 msgid "Select a group to view memberships for..."
-msgstr ""
+msgstr "حدد مجموعة لعرض أعضائها..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
-msgstr ""
+msgstr "اسم المجموعة"
 
 #: usersetup:142 usersetup:197
 #, sh-format
 msgid "Modify"
-msgstr ""
+msgstr "تعديل"
 
 #: usersetup:145
 #, sh-format
 msgid "Select group name to modify..."
-msgstr ""
+msgstr "حدد اسم المجموعة المراد تعديلها..."
 
 #: usersetup:159
 #, sh-format
 msgid "Group deletion"
-msgstr ""
+msgstr "حذف مجموعة"
 
 #: usersetup:163
 #, sh-format
 msgid "Select a group to delete..."
-msgstr ""
+msgstr "حدد مجموعة لحذفها..."
 
 #: usersetup:200
 #, sh-format
 msgid "Detailed information for account"
-msgstr ""
+msgstr "معلومات مفصلة عن الحساب"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
-msgstr ""
+msgstr "الاسم الكامل"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
-msgstr ""
+msgstr "اسم الحساب"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
-msgstr ""
+msgstr "المجموعة الرئيسية"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
-msgstr ""
+msgstr "مجلد المنزل"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
-msgstr ""
+msgstr "الصدفة"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
-msgstr ""
+msgstr "مجموعات أخرى"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
-msgstr ""
+msgstr "انتهاء الصلاحية"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
-msgstr ""
+msgstr "المكتب"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
-msgstr ""
+msgstr "هاتف العمل"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
-msgstr ""
+msgstr "هاتف المنزل"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
-msgstr ""
+msgstr "أعضاء المجموعة"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
-msgstr ""
+msgstr "أعضاء المجموعة"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
-msgstr ""
-
-#: usersetup:263
-#, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr ""
+msgstr "لا توجد حسابات في المجموعة"
 
 #: usersetup:265
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr ""
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "لا يمكن أن يحتوي اسم الحساب على مسافة، المرجو تصحيحه..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name is empty, please correct it..."
-msgstr ""
+msgid "The account name $user already exists, please choose another name..."
+msgstr "اسم الحساب $user موجود من قبل، المرجو اختيار اسم آخر..."
 
 #: usersetup:269
 #, sh-format
-msgid "An account name cannot begin with a number, please correct it..."
-msgstr ""
+msgid "The account name is empty, please correct it..."
+msgstr "اسم الحساب فارغ، المرجو تصحيحه..."
 
 #: usersetup:271
 #, sh-format
-msgid ""
-"An account name cannot contain uppercase characters, please correct it..."
-msgstr ""
+msgid "An account name cannot begin with a number, please correct it..."
+msgstr "لا يمكن أن يبدأ اسم الحساب برقم، المرجو تصحيحه..."
 
 #: usersetup:273
 #, sh-format
-msgid "An account name cannot contain punctuation marks, please correct it..."
-msgstr ""
+msgid ""
+"An account name cannot contain uppercase characters, please correct it..."
+msgstr "لا يمكن أن يحتوي اسم الحساب على أحرف كبيرة، المرجو تصحيحه..."
 
-#: usersetup:286
+#: usersetup:275
+#, sh-format
+msgid "An account name cannot contain punctuation marks, please correct it..."
+msgstr "لا يمكن أن يحتوي اسم الحساب على علامات ترقيم، المرجو تصحيحه..."
+
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
-msgstr ""
+msgstr "أدخل اسم الحساب الجديد..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
 #, sh-format
 msgid "Failed to modify account"
-msgstr ""
+msgstr "تعذر تعديل الحساب"
 
-#: usersetup:321
+#: usersetup:323
 #, sh-format
 msgid "Failed to create account"
-msgstr ""
+msgstr "تعذر إنشاء الحساب"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
-msgstr ""
+msgstr "عضوية المجموعة"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
-msgstr ""
+msgstr "موافق"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
-msgstr ""
+msgstr "أدخل المجموعة الرئيسية للحساب"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
-msgstr ""
+msgstr "تحذير"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
-msgstr ""
+msgstr "أدخل مجلد المنزل للحساب"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
-msgstr ""
+msgstr "تم تغيير مجلد المنزل، لكن لم تنقل أي ملفات ولم تعدل ملكية الملفات."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
-msgstr ""
+msgstr "أدخل مفسر الصدفة للحساب"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
-msgstr ""
+msgstr "عضوية مجموعات إضافية"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
-msgstr ""
-
-#: usersetup:482
-#, sh-format
-msgid "Expiry date"
-msgstr ""
+msgstr "أضف مجموعات إضافية إلى القائمة..."
 
 #: usersetup:484
 #, sh-format
-msgid "Never"
-msgstr ""
+msgid "Expiry date"
+msgstr "تاريخ انتهاء الصلاحية"
 
-#: usersetup:487
+#: usersetup:486
+#, sh-format
+msgid "Never"
+msgstr "أبدا"
+
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
-msgstr ""
+msgstr "اضبط تاريخ انتهاء صلاحية الحساب..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
-msgstr ""
+msgstr "أدخل كلمة السر للحساب"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
-msgstr ""
+msgstr "كلمتا السر غير متطابقتين، المرجو المحاولة من جديد..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
 msgstr ""
+"كلمة السر قصيرة جدا (الحد الأدنى للأحرف: ${minlength})، المرجو تجربة أخرى..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
-msgstr ""
+msgstr "أدخل كلمة السر مرة أخرى للحساب"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
-msgstr ""
+msgstr "تعذر ضبط كلمة السر للحساب"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
-msgstr ""
+msgstr "أدخل الاسم الكامل للمستخدم"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
-msgstr ""
+msgstr "معلومات المكتب"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
-msgstr ""
+msgstr "أدخل معلومات مكتب المستخدم"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
-msgstr ""
+msgstr "أدخل رقم هاتف عمل المستخدم"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
-msgstr ""
+msgstr "أدخل رقم هاتف منزل المستخدم"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
-msgstr ""
+msgstr "أدخل اسم المجموعة الجديد"
 
-#: usersetup:637
+#: usersetup:639
 #, sh-format
 msgid "Failed to rename group"
-msgstr ""
+msgstr "تعذر تغيير اسم المجموعة"
 
-#: usersetup:642
+#: usersetup:644
 #, sh-format
 msgid "Failed to create group"
-msgstr ""
-
-#: usersetup:763
-#, sh-format
-msgid "You cannot delete the account"
-msgstr ""
+msgstr "تعذر إنشاء المجموعة"
 
 #: usersetup:765
 #, sh-format
-msgid "Confirm user deletion"
-msgstr ""
+msgid "You cannot delete the account"
+msgstr "لا يمكنك حذف الحساب"
 
-#: usersetup:767 usersetup:835
+#: usersetup:767
+#, sh-format
+msgid "Confirm user deletion"
+msgstr "تأكيد حذف المستخدم"
+
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
-msgstr ""
+msgstr "هل أنت متأكد من حذف المستخدم $user؟"
 
-#: usersetup:773
+#: usersetup:775
 #, sh-format
 msgid "Failed to delete account"
-msgstr ""
-
-#: usersetup:831
-#, sh-format
-msgid "You cannot delete the group"
-msgstr ""
+msgstr "تعذر حذف الحساب"
 
 #: usersetup:833
 #, sh-format
-msgid "Confirm group deletion"
-msgstr ""
+msgid "You cannot delete the group"
+msgstr "لا يمكنك حذف المجموعة"
 
-#: usersetup:837
+#: usersetup:835
+#, sh-format
+msgid "Confirm group deletion"
+msgstr "تأكيد حذف المجموعة"
+
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
-msgstr ""
+msgstr "هل أنت متأكد من حذف المجموعة $group؟"
 
-#: usersetup:841
+#: usersetup:843
 #, sh-format
 msgid "Failed to delete group"
-msgstr ""
+msgstr "تعذر حذف المجموعة"

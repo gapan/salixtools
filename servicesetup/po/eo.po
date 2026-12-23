@@ -1,0 +1,48 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: servicesetup:23
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: servicesetup:59
+#, sh-format
+msgid "Startup services"
+msgstr "Startigaj servoj"
+
+#: servicesetup:60
+#, sh-format
+msgid "OK"
+msgstr "Bone"
+
+#: servicesetup:61
+#, sh-format
+msgid "Exit"
+msgstr "Eliri"
+
+#: servicesetup:64
+#, sh-format
+msgid "The selected services will be started at boot time:"
+msgstr "La elektitaj servoj startos dum la startigo de la sistemo:"
+
+#: servicesetup:73
+#, sh-format
+msgid "The $service service"
+msgstr "La $service servo"

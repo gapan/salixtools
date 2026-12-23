@@ -1,0 +1,133 @@
+# Danish translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: reposetup:8
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Du skal have root-rettigheder for at køre dette"
+
+#: reposetup:147
+#, sh-format
+msgid "Select repository mirror"
+msgstr "Vælg spejlserver"
+
+#: reposetup:149
+#, sh-format
+msgid "Select"
+msgstr "Vælg"
+
+#: reposetup:150
+#, sh-format
+msgid "Cancel"
+msgstr "Annullér"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"Please select your preferred repository mirror. The country code of where "
+"the mirror is located is shown on the right. Your selection will be applied "
+"to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
+msgstr ""
+"Vælg venligst din foretrukne spejlserver. Landekoden for spejlserverens "
+"placering vises til højre. Dit valg skrives til filerne /etc/slapt-get/slapt-"
+"getrc og /etc/slapt-get/slapt-srcrc:"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"WARNING: Any changes you have manually made in the SOURCE lines of those "
+"files will be lost!"
+msgstr ""
+"ADVARSEL: Ændringer, du manuelt har foretaget i SOURCE-linjerne i disse "
+"filer, går tabt!"
+
+#: reposetup:166
+#, sh-format
+msgid "Update package caches?"
+msgstr "Opdatér pakkemellemlagre?"
+
+#: reposetup:167
+#, sh-format
+msgid "Update"
+msgstr "Opdatér"
+
+#: reposetup:168
+#, sh-format
+msgid "Do not update"
+msgstr "Opdatér ikke"
+
+#: reposetup:169
+#, sh-format
+msgid "Would you like to update the package and SlackBuild caches now?"
+msgstr "Vil du opdatere mellemlagrene for pakker og SlackBuilds nu?"
+
+#: reposetup:231
+#, sh-format
+msgid "USAGE:"
+msgstr "BRUG:"
+
+#: reposetup:231
+#, sh-format
+msgid "mirror"
+msgstr "spejlserver"
+
+#: reposetup:233
+#, sh-format
+msgid "OPTIONS:"
+msgstr "TILVALG:"
+
+#: reposetup:234
+#, sh-format
+msgid "Specify a repository mirror manually"
+msgstr "Angiv en spejlserver manuelt"
+
+#: reposetup:235
+#, sh-format
+msgid "Use local mirror list and do not download a new one"
+msgstr "Brug den lokale spejlliste og hent ikke en ny"
+
+#: reposetup:236
+#, sh-format
+msgid "Do not update/ask for updating the package caches"
+msgstr "Opdatér ikke pakkemellemlagre, og spørg ikke om det"
+
+#: reposetup:237
+#, sh-format
+msgid "Print currently selected mirror"
+msgstr "Udskriv den aktuelt valgte spejlserver"
+
+#: reposetup:238
+#, sh-format
+msgid "This help message"
+msgstr "Denne hjælpetekst"
+
+#: reposetup:292
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "FEJL: For mange argumenter"
+
+#: reposetup:315 reposetup:336
+#, sh-format
+msgid "Refreshing mirror list from"
+msgstr "Genindlæser spejllisten fra"
+
+#: reposetup:322 reposetup:344
+#, sh-format
+msgid "Getting mirror list failed"
+msgstr "Kunne ikke hente spejllisten"

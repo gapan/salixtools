@@ -22,12 +22,12 @@ msgstr ""
 #: servicesetup:23
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "इस हेतु रुट उपयोक्ता विशेषाधिकार होना आवश्यक है"
+msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
 #: servicesetup:59
 #, sh-format
 msgid "Startup services"
-msgstr "आरंभिकरण सेवाएँ"
+msgstr "आरंभीकरण सेवाएँ"
 
 #: servicesetup:60
 #, sh-format

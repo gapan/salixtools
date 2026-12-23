@@ -38,7 +38,7 @@ msgstr "ПОМИЛКА: Забагато аргументів"
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Вам потрібно права суперкористувача для запуску цього"
+msgstr "Вам потрібні права суперкористувача для запуску цього"
 
 #: localesetup:70
 #, sh-format

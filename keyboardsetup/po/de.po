@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Thorsten\n"
 "Language-Team: German (http://www.transifex.com/gapan/salixtools/language/"
@@ -44,12 +44,12 @@ msgstr "ein gültiges Tastaturlayout"
 #: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
-msgstr "der Numlock-Status, an oder aus"
+msgstr "der Numlock-Status, on oder off"
 
 #: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
-msgstr "der IBus-Status, an oder aus"
+msgstr "der IBus-Status, on oder off"
 
 #: keyboardsetup:69
 #, sh-format
@@ -58,71 +58,71 @@ msgstr ""
 "Änderungen nicht sofort anwenden, sondern nur die Konfigurationsdateien "
 "bearbeiten"
 
-#: keyboardsetup:119
+#: keyboardsetup:112
 #, sh-format
 msgid ""
 "ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
 "for a list of valid keymaps"
 msgstr ""
-"Fehler: $OPTARG ist keine gültige Keymap. Schauen Sie in das Verzeichnis "
+"FEHLER: $OPTARG ist keine gültige Keymap. Schauen Sie in die Datei "
 "$salixtoolsdir/keymaps für eine Liste gültiger Keymaps"
 
-#: keyboardsetup:133 keyboardsetup:142
+#: keyboardsetup:126 keyboardsetup:135
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
-msgstr "FEHLER: $OPTARG ist keine gültige Option"
+msgstr "FEHLER: $OPTARG ist keine gültige Option."
 
-#: keyboardsetup:159
+#: keyboardsetup:150
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "FEHLER: Zu viele Argumente"
 
-#: keyboardsetup:211
+#: keyboardsetup:202
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Tastaturkonfiguration"
 
-#: keyboardsetup:213
+#: keyboardsetup:204
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: keyboardsetup:214
+#: keyboardsetup:205
 #, sh-format
 msgid "Exit"
 msgstr "Beenden"
 
-#: keyboardsetup:216
+#: keyboardsetup:207
 #, sh-format
 msgid "Please select your preferred keyboard map:"
-msgstr "Bitte wählen Sie ihr bevorzugtes Tastaturlayout:"
+msgstr "Bitte wählen Sie Ihr bevorzugtes Tastaturlayout:"
 
-#: keyboardsetup:239
+#: keyboardsetup:230
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Numlock-Konfiguration"
 
-#: keyboardsetup:240 keyboardsetup:265
+#: keyboardsetup:231 keyboardsetup:256
 #, sh-format
 msgid "Enabled"
 msgstr "Aktiviert"
 
-#: keyboardsetup:241 keyboardsetup:266
+#: keyboardsetup:232 keyboardsetup:257
 #, sh-format
 msgid "Disabled"
 msgstr "Deaktiviert"
 
-#: keyboardsetup:244
+#: keyboardsetup:235
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "Wollen Sie Numlock standardmäßig aktiviert oder deaktiviert haben?"
 
-#: keyboardsetup:264
+#: keyboardsetup:255
 #, sh-format
 msgid "IBus configuration"
 msgstr "IBus-Konfiguration"
 
-#: keyboardsetup:269
+#: keyboardsetup:260
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "

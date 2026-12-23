@@ -37,7 +37,7 @@ msgstr "EROARE: Prea multe argumente"
 #: localesetup:58
 #, sh-format
 msgid "You need root privileges to run this"
-msgstr "Ai nevoie de privilegii root pentru a rula aceasta"
+msgstr "Aveți nevoie de privilegii root pentru a rula aceasta"
 
 #: localesetup:70
 #, sh-format

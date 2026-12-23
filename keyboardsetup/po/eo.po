@@ -1,0 +1,129 @@
+# Esperanto translations for salixtools package.
+# Copyright (C) 2026 THE salixtools COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: keyboardsetup:16
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
+
+#: keyboardsetup:62
+#, sh-format
+msgid "USAGE:"
+msgstr "UZADO:"
+
+#: keyboardsetup:64
+#, sh-format
+msgid "OPTIONS:"
+msgstr "OPCIOJ:"
+
+#: keyboardsetup:66
+#, sh-format
+msgid "a valid keyboard map"
+msgstr "valida klavararanĝo"
+
+#: keyboardsetup:67
+#, sh-format
+msgid "the numlock state, on or off"
+msgstr "la stato de NumLock: on aŭ off"
+
+#: keyboardsetup:68
+#, sh-format
+msgid "the IBus state, on or off"
+msgstr "la stato de IBus: on aŭ off"
+
+#: keyboardsetup:69
+#, sh-format
+msgid "do not apply changes on the fly, only edit settings files"
+msgstr "ne apliki ŝanĝojn tuj, nur redakti la agordajn dosierojn"
+
+#: keyboardsetup:112
+#, sh-format
+msgid ""
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"ERARO: $OPTARG ne estas valida klavararanĝo. Vi povas trovi liston de "
+"validaj klavararanĝoj en $salixtoolsdir/keymaps"
+
+#: keyboardsetup:126 keyboardsetup:135
+#, sh-format
+msgid "ERROR: $OPTARG is not a valid option."
+msgstr "ERARO: $OPTARG ne estas valida opcio."
+
+#: keyboardsetup:150
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERARO: Tro da argumentoj"
+
+#: keyboardsetup:202
+#, sh-format
+msgid "Keyboard configuration"
+msgstr "Agordo de la klavaro"
+
+#: keyboardsetup:204
+#, sh-format
+msgid "OK"
+msgstr "Bone"
+
+#: keyboardsetup:205
+#, sh-format
+msgid "Exit"
+msgstr "Eliri"
+
+#: keyboardsetup:207
+#, sh-format
+msgid "Please select your preferred keyboard map:"
+msgstr "Bonvolu elekti vian preferatan klavararanĝon:"
+
+#: keyboardsetup:230
+#, sh-format
+msgid "Numlock configuration"
+msgstr "Agordo de NumLock"
+
+#: keyboardsetup:231 keyboardsetup:256
+#, sh-format
+msgid "Enabled"
+msgstr "Ŝaltita"
+
+#: keyboardsetup:232 keyboardsetup:257
+#, sh-format
+msgid "Disabled"
+msgstr "Malŝaltita"
+
+#: keyboardsetup:235
+#, sh-format
+msgid "Do you want to have numlock enabled or disabled by default?"
+msgstr "Ĉu vi volas, ke NumLock estu defaŭlte ŝaltita aŭ malŝaltita?"
+
+#: keyboardsetup:255
+#, sh-format
+msgid "IBus configuration"
+msgstr "Agordo de IBus"
+
+#: keyboardsetup:260
+#, sh-format
+msgid ""
+"IBus is an input platform for Chinese, Japanese, Korean and many other "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"take effect."
+msgstr ""
+"IBus estas enigplatformo por la ĉina, japana, korea kaj multaj aliaj lingvoj "
+"en grafika medio. Ĉu vi volas, ke ĝi estu ŝaltita aŭ malŝaltita ĉe la "
+"startigo?\\n\\nVi devos restartigi vian sistemon, por ke tio efektiviĝu."

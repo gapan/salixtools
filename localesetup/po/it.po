@@ -24,7 +24,7 @@ msgstr ""
 #: localesetup:22
 #, sh-format
 msgid "USAGE: localesetup [locale]"
-msgstr "UTILIZZO: impostazioni localizzazione [locale]"
+msgstr "UTILIZZO: localesetup [localizzazione]"
 
 #: localesetup:23
 #, sh-format
@@ -70,7 +70,7 @@ msgstr "Esci"
 #: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
-msgstr "La Lingua corrente è $currentlocale."
+msgstr "La localizzazione corrente è $currentlocale."
 
 #: localesetup:124
 #, sh-format

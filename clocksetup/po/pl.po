@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: Lukasz Kaminski <elpikej@gmail.com>\n"
 "Language-Team: Polish (http://www.transifex.com/gapan/salixtools/language/"
@@ -27,159 +27,167 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Potrzebujesz uprawnień administratora"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "UŻYCIE:"
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPCJE:"
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
-msgstr "pokazuje tylko zegar sprzętowy w oknie konfiguracji"
+msgstr "pokazuj tylko okno konfiguracji zegara sprzętowego"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "pokazuj tylko okno konfiguracji daty"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "pokazuj tylko okno konfiguracji czasu"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "pokazuj tylko okno konfiguracji strefy czasowej"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "ten komunikat pomocy"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "BŁĄD: Zbyt wiele argumentów"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "Wyjście"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "Konfiguracja zegara systemowego"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "Obecnie zegar jest ustawiony na:"
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "Proszę wybrać opcję:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "Ustaw czas ręcznie"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "Ustaw datę ręcznie"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "Ustaw strefę czasową"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "Konfiguracja zegara sprzętowego"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Synchronizacja z Network Time Protocol (NTP)"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "Ustawienie zegara"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "Anuluj"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "Proszę ustawić czas ..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "Ustawienie daty"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "Proszę ustawić datę ..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "Konfiguracja strefy czasowej"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "Wybierz strefę czasową ..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "Błąd"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "Coś poszło nie tak. Czas nie został skorygowany."
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "Ustawienie zegara"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "Proszę ustawić czas..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "Ustawienie daty"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "Proszę ustawić datę..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "Konfiguracja strefy czasowej"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "Wybierz strefę czasową..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "Ostrzeżenie"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
-msgstr ""
-"Już korzystasz z usług serwera ntpd  i zegar powinnien być poprawnie "
-"ustawiony."
+msgstr "Już korzystasz z usługi ntpd i zegar powinien być poprawnie ustawiony."
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "Tak"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "Nie"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr "Ustawić zegar sprzętowy na UTC?"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -187,27 +195,17 @@ msgid ""
 "(this is how most PCs are set up), then say NO here.  If you are not sure "
 "what this is, you should answer NO here."
 msgstr ""
-"Jest  zegar sprzętowy ustawiony do uniwersalnego  koordynowanego czasu (UTC/"
+"Czy zegar sprzętowy jest ustawiony na uniwersalny czas koordynowany (UTC/"
 "GMT)? Jeśli jest, wybierz tutaj TAK.  Jeśli zegar sprzętowy jest ustawiony "
 "na bieżący czas lokalny (tak jest najczęściej), wybierz tutaj NIE.  Jeśli "
 "nie jesteś pewien, co to jest, należy odpowiedzieć tutaj NIE."
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "Nie"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "Zegar sprzętowy jest ustawiony na lokalny czas"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "Tak"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr "Zegar sprzętowy jest ustawiony na UTC"

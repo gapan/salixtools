@@ -72,4 +72,4 @@ msgstr "Η τρέχουσα γλώσσα συστήματος είναι $curren
 #: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
-msgstr "Παρακαλώ επιλέξτε τη γλώσσα συστήματος."
+msgstr "Παρακαλώ επιλέξτε τη γλώσσα συστήματος:"

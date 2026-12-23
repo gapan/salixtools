@@ -72,4 +72,4 @@ msgstr "A localidade atual é $currentlocale."
 #: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
-msgstr "Por favor, selecione o idioma desejado para o sistema"
+msgstr "Por favor, selecione o idioma desejado para o sistema:"

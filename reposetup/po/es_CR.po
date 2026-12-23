@@ -1,0 +1,134 @@
+# Spanish translations for salixtools package
+# Traducciones al español para el paquete PACKAGE.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the salixtools package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: salixtools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"PO-Revision-Date: 2026-12-23 14:31+0200\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: es_CR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: reposetup:8
+#, sh-format
+msgid "You need root privileges to run this"
+msgstr "Necesita privilegios de administrador para ejecutar esto"
+
+#: reposetup:147
+#, sh-format
+msgid "Select repository mirror"
+msgstr "Seleccione el repositorio espejo"
+
+#: reposetup:149
+#, sh-format
+msgid "Select"
+msgstr "Seleccionar"
+
+#: reposetup:150
+#, sh-format
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"Please select your preferred repository mirror. The country code of where "
+"the mirror is located is shown on the right. Your selection will be applied "
+"to the /etc/slapt-get/slapt-getrc and /etc/slapt-get/slapt-srcrc files:"
+msgstr ""
+"Por favor, seleccione su repositorio espejo preferido. A la derecha se "
+"muestra el código del país donde está ubicado. Su selección se aplicará a "
+"los archivos /etc/slapt-get/slapt-getrc y /etc/slapt-get/slapt-srcrc:"
+
+#: reposetup:152
+#, sh-format
+msgid ""
+"WARNING: Any changes you have manually made in the SOURCE lines of those "
+"files will be lost!"
+msgstr ""
+"ADVERTENCIA: ¡Se perderá cualquier cambio que haya hecho manualmente en las "
+"líneas SOURCE de esos archivos!"
+
+#: reposetup:166
+#, sh-format
+msgid "Update package caches?"
+msgstr "¿Actualizar los cachés de paquetes?"
+
+#: reposetup:167
+#, sh-format
+msgid "Update"
+msgstr "Actualizar"
+
+#: reposetup:168
+#, sh-format
+msgid "Do not update"
+msgstr "No actualizar"
+
+#: reposetup:169
+#, sh-format
+msgid "Would you like to update the package and SlackBuild caches now?"
+msgstr "¿Desea actualizar ahora los cachés de paquetes y de SlackBuilds?"
+
+#: reposetup:231
+#, sh-format
+msgid "USAGE:"
+msgstr "USO:"
+
+#: reposetup:231
+#, sh-format
+msgid "mirror"
+msgstr "espejo"
+
+#: reposetup:233
+#, sh-format
+msgid "OPTIONS:"
+msgstr "OPCIONES:"
+
+#: reposetup:234
+#, sh-format
+msgid "Specify a repository mirror manually"
+msgstr "Indicar manualmente un repositorio espejo"
+
+#: reposetup:235
+#, sh-format
+msgid "Use local mirror list and do not download a new one"
+msgstr "Usar la lista local de espejos sin descargar una nueva"
+
+#: reposetup:236
+#, sh-format
+msgid "Do not update/ask for updating the package caches"
+msgstr "No actualizar ni preguntar por actualizar los cachés de paquetes"
+
+#: reposetup:237
+#, sh-format
+msgid "Print currently selected mirror"
+msgstr "Mostrar el espejo seleccionado actualmente"
+
+#: reposetup:238
+#, sh-format
+msgid "This help message"
+msgstr "Este mensaje de ayuda"
+
+#: reposetup:292
+#, sh-format
+msgid "ERROR: Too many arguments"
+msgstr "ERROR: Demasiados argumentos"
+
+#: reposetup:315 reposetup:336
+#, sh-format
+msgid "Refreshing mirror list from"
+msgstr "Actualizando la lista de espejos desde"
+
+#: reposetup:322 reposetup:344
+#, sh-format
+msgid "Getting mirror list failed"
+msgstr "Falló la obtención de la lista de espejos"

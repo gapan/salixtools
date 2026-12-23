@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 13:20+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Greek (http://www.transifex.com/gapan/salixtools/language/"
@@ -37,7 +37,7 @@ msgstr "Έξοδος"
 #: usersetup:45
 #, sh-format
 msgid "Users accounts management"
-msgstr "Διαχείρηση λογαριασμών χρηστών"
+msgstr "Διαχείριση λογαριασμών χρηστών"
 
 #: usersetup:47
 #, sh-format
@@ -94,13 +94,13 @@ msgstr "Διαγραφή ομάδας"
 msgid "Account properties"
 msgstr "Στοιχεία λογαριασμού χρήστη"
 
-#: usersetup:74 usersetup:241
+#: usersetup:74 usersetup:243
 #, sh-format
 msgid "Properties"
 msgstr "Στοιχεία χρήστη"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:242
+#: usersetup:161 usersetup:198 usersetup:244
 #, sh-format
 msgid "Back"
 msgstr "Επιστροφή"
@@ -115,7 +115,7 @@ msgstr "Επιλέξτε ένα λογαριασμό χρήστη για να δ
 msgid "Account deletion"
 msgstr "Διαγραφή λογαριασμού χρήστη"
 
-#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
+#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
 #, sh-format
 msgid "Delete"
 msgstr "Διαγραφή"
@@ -153,9 +153,9 @@ msgstr "Συμμετοχή"
 #: usersetup:128
 #, sh-format
 msgid "Select a group to view memberships for..."
-msgstr "Επιλέξετε μία ομάδα για να δείτε τους χρήστες που περιλαμβάνει..."
+msgstr "Επιλέξτε μία ομάδα για να δείτε τους χρήστες που περιλαμβάνει..."
 
-#: usersetup:141 usersetup:629
+#: usersetup:141 usersetup:631
 #, sh-format
 msgid "Group name"
 msgstr "Όνομα ομάδας"
@@ -168,7 +168,7 @@ msgstr "Αλλαγή"
 #: usersetup:145
 #, sh-format
 msgid "Select group name to modify..."
-msgstr "Επιλέξετε μία ομάδα για αλλαγή του ονόματός της..."
+msgstr "Επιλέξτε μία ομάδα για αλλαγή του ονόματός της..."
 
 #: usersetup:159
 #, sh-format
@@ -185,192 +185,194 @@ msgstr "Επιλέξτε την ομάδα προς διαγραφή..."
 msgid "Detailed information for account"
 msgstr "Λεπτομερείς πληροφορίες λογαριασμού χρήστη"
 
-#: usersetup:202 usersetup:551 usersetup:684
+#: usersetup:202 usersetup:553 usersetup:686
 #, sh-format
 msgid "Full name"
 msgstr "Πλήρες όνομα"
 
-#: usersetup:203 usersetup:284 usersetup:660
+#: usersetup:203 usersetup:286 usersetup:662
 #, sh-format
 msgid "Account name"
 msgstr "Όνομα λογαριασμού"
 
-#: usersetup:204 usersetup:664
+#: usersetup:204 usersetup:666
 #, sh-format
 msgid "Main Group"
 msgstr "Κύρια ομάδα"
 
-#: usersetup:205 usersetup:390 usersetup:668
+#: usersetup:205 usersetup:392 usersetup:670
 #, sh-format
 msgid "Home directory"
 msgstr "Βασικός κατάλογος χρήστη"
 
-#: usersetup:206 usersetup:427 usersetup:676
+#: usersetup:206 usersetup:429 usersetup:678
 #, sh-format
 msgid "Shell"
 msgstr "Κέλυφος"
 
-#: usersetup:207 usersetup:672
+#: usersetup:207 usersetup:674
 #, sh-format
 msgid "Other groups"
 msgstr "Άλλες ομάδες"
 
-#: usersetup:208 usersetup:680
+#: usersetup:208 usersetup:682
 #, sh-format
 msgid "Expiry"
 msgstr "Λήξη"
 
-#: usersetup:209 usersetup:688
+#: usersetup:209 usersetup:690
 #, sh-format
 msgid "Office"
 msgstr "Γραφείο"
 
-#: usersetup:210 usersetup:589 usersetup:692
+#: usersetup:210 usersetup:591 usersetup:694
 #, sh-format
 msgid "Work phone"
 msgstr "Τηλέφωνο εργασίας"
 
-#: usersetup:211 usersetup:608 usersetup:696
+#: usersetup:211 usersetup:610 usersetup:698
 #, sh-format
 msgid "Home phone"
 msgstr "Τηλέφωνο σπιτιού"
 
-#: usersetup:240 usersetup:250
+#: usersetup:242 usersetup:252
 #, sh-format
 msgid "Group members"
 msgstr "Μέλη ομάδας"
 
-#: usersetup:244
+#: usersetup:246
 #, sh-format
 msgid "Members of group"
 msgstr "Μέλη ομάδας"
 
-#: usersetup:252
+#: usersetup:254
 #, sh-format
 msgid "There are no accounts in group"
 msgstr "Δεν υπάρχουν λογαριασμοί στην ομάδα"
 
-#: usersetup:263
+#: usersetup:265
 #, sh-format
 msgid "An account name cannot contain a space, please correct it..."
 msgstr "Το όνομα χρήστη δεν μπορεί να περιέχει τον κενό χαρακτήρα..."
 
-#: usersetup:265
+#: usersetup:267
 #, sh-format
 msgid "The account name $user already exists, please choose another name..."
 msgstr "Ο χρήστης $user υπάρχει ήδη, παρακαλώ επιλέξτε κάποιο άλλο όνομα..."
 
-#: usersetup:267
+#: usersetup:269
 #, sh-format
 msgid "The account name is empty, please correct it..."
 msgstr "Το όνομα χρήστη είναι κενό..."
 
-#: usersetup:269
+#: usersetup:271
 #, sh-format
 msgid "An account name cannot begin with a number, please correct it..."
 msgstr "Το όνομα χρήστη δεν μπορεί να ξεκινά με αριθμό..."
 
-#: usersetup:271
+#: usersetup:273
 #, sh-format
 msgid ""
 "An account name cannot contain uppercase characters, please correct it..."
 msgstr "Το όνομα χρήστη δεν μπορεί να περιλαμβάνει κεφαλαία..."
 
-#: usersetup:273
+#: usersetup:275
 #, sh-format
 msgid "An account name cannot contain punctuation marks, please correct it..."
-msgstr "Το όνομα χρήστη δεν μπορεί να περιλαμβάνει σημεία στήξης..."
+msgstr "Το όνομα χρήστη δεν μπορεί να περιλαμβάνει σημεία στίξης..."
 
-#: usersetup:286
+#: usersetup:288
 #, sh-format
 msgid "Enter the new account name..."
 msgstr "Εισάγετε το νέο όνομα χρήστη..."
 
-#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
-#, fuzzy, sh-format
+#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#, sh-format
 msgid "Failed to modify account"
-msgstr "Αποτυχία ορισμού κωδικού χρήστη"
+msgstr "Αποτυχία αλλαγής λογαριασμού χρήστη"
 
-#: usersetup:321
-#, fuzzy, sh-format
+#: usersetup:323
+#, sh-format
 msgid "Failed to create account"
-msgstr "Αποτυχία ορισμού κωδικού χρήστη"
+msgstr "Αποτυχία δημιουργίας λογαριασμού χρήστη"
 
-#: usersetup:342
+#: usersetup:344
 #, sh-format
 msgid "Group membership"
 msgstr "Συμμετοχή σε ομάδες"
 
-#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
-#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
+#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
+#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
 #, sh-format
 msgid "OK"
 msgstr "Εντάξει"
 
-#: usersetup:346
+#: usersetup:348
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "Εισάγετε την κύρια ομάδα για το χρήστη"
 
-#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
-#: usersetup:831 usersetup:841
+#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
+#: usersetup:833 usersetup:843
 #, sh-format
 msgid "Warning"
 msgstr "Προειδοποίηση"
 
-#: usersetup:393
+#: usersetup:395
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "Εισάγετε το βασικό κατάλογο του χρήστη"
 
-#: usersetup:402
+#: usersetup:404
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
 "was not modified."
 msgstr ""
+"Ο βασικός κατάλογος άλλαξε, αλλά δεν μετακινήθηκαν αρχεία και δεν "
+"τροποποιήθηκε η ιδιοκτησία των αρχείων."
 
-#: usersetup:431
+#: usersetup:433
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "Εισάγετε το κέλυφος του χρήστη"
 
-#: usersetup:452
+#: usersetup:454
 #, sh-format
 msgid "Additional group membership"
 msgstr "Επιπρόσθετες πληροφορίες συμμετοχής σε ομάδες"
 
-#: usersetup:455
+#: usersetup:457
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "Προσθήκη επιπλέον ομάδας στη λίστα..."
 
-#: usersetup:482
+#: usersetup:484
 #, sh-format
 msgid "Expiry date"
 msgstr "Ημερομηνία λήξης"
 
-#: usersetup:484
+#: usersetup:486
 #, sh-format
 msgid "Never"
 msgstr "Ποτέ"
 
-#: usersetup:487
+#: usersetup:489
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "Ορισμός ημερομηνίας λήξης λογαριασμού..."
 
-#: usersetup:520
+#: usersetup:522
 #, sh-format
 msgid "Enter password for account"
-msgstr "Εισάγετε τον κωδικού του χρήστη"
+msgstr "Εισάγετε τον κωδικό του χρήστη"
 
-#: usersetup:521
+#: usersetup:523
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "Οι κωδικοί δεν είναι ίδιοι, προσπαθήστε ξανά..."
 
-#: usersetup:524
+#: usersetup:526
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
@@ -378,97 +380,97 @@ msgstr ""
 "Ο κωδικός είναι πολύ μικρός (ελάχιστο ${minlength} χαρακτήρες), εισάγετε "
 "κάποιον άλλο κωδικό..."
 
-#: usersetup:527
+#: usersetup:529
 #, sh-format
 msgid "Enter password again for account"
 msgstr "Επανεισάγετε τον κωδικό του χρήστη"
 
-#: usersetup:535
+#: usersetup:537
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "Αποτυχία ορισμού κωδικού χρήστη"
 
-#: usersetup:554
+#: usersetup:556
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Εισάγετε το πλήρες όνομα του χρήστη"
 
-#: usersetup:570
+#: usersetup:572
 #, sh-format
 msgid "Office information"
 msgstr "Πληροφορίες γραφείου"
 
-#: usersetup:573
+#: usersetup:575
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Εισάγετε πληροφορίες γραφείου για το χρήστη"
 
-#: usersetup:592
+#: usersetup:594
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Εισάγετε το τηλέφωνο εργασίας του χρήστη"
 
-#: usersetup:611
+#: usersetup:613
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Εισάγετε το τηλέφωνο σπιτιού του χρήστη"
 
-#: usersetup:632
+#: usersetup:634
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Εισάγετε το νέο όνομα ομάδας"
 
-#: usersetup:637
-#, fuzzy, sh-format
+#: usersetup:639
+#, sh-format
 msgid "Failed to rename group"
-msgstr "Διαγραφή ομάδας"
+msgstr "Αποτυχία μετονομασίας ομάδας"
 
-#: usersetup:642
-#, fuzzy, sh-format
+#: usersetup:644
+#, sh-format
 msgid "Failed to create group"
-msgstr "Διαγραφή ομάδας"
+msgstr "Αποτυχία δημιουργίας ομάδας"
 
-#: usersetup:763
+#: usersetup:765
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "Δεν μπορείτε να διαγράψετε το λογαριασμό"
 
-#: usersetup:765
+#: usersetup:767
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Επιβεβαίωση διαγραφής χρήστη"
 
-#: usersetup:767 usersetup:835
+#: usersetup:769 usersetup:837
 #, sh-format
 msgid "Cancel"
 msgstr "Άκυρο"
 
-#: usersetup:769
+#: usersetup:771
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε το χρήστη $user;"
 
-#: usersetup:773
-#, fuzzy, sh-format
+#: usersetup:775
+#, sh-format
 msgid "Failed to delete account"
-msgstr "Αποτυχία ορισμού κωδικού χρήστη"
+msgstr "Αποτυχία διαγραφής λογαριασμού χρήστη"
 
-#: usersetup:831
+#: usersetup:833
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Δεν μπορείτε να διαγράψετε την ομάδα"
 
-#: usersetup:833
+#: usersetup:835
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Επιβεβαίωση διαγραφής ομάδας"
 
-#: usersetup:837
+#: usersetup:839
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε την ομάδα $group;"
 
-#: usersetup:841
-#, fuzzy, sh-format
+#: usersetup:843
+#, sh-format
 msgid "Failed to delete group"
-msgstr "Διαγραφή ομάδας"
+msgstr "Αποτυχία διαγραφής ομάδας"

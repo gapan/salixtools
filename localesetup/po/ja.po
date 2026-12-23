@@ -68,7 +68,7 @@ msgstr "終了"
 #: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
-msgstr "現在ロケールは $currentlocale です"
+msgstr "現在のロケールは $currentlocale です。"
 
 #: localesetup:124
 #, sh-format

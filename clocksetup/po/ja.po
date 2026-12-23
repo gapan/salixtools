@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 14:03+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: ふうせん Fu-sen. | BALLOON a.k.a. Fu-sen.\n"
 "Language-Team: Japanese (http://www.transifex.com/gapan/salixtools/language/"
@@ -26,158 +26,168 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "実行するには root 権限が必要です"
 
-#: clocksetup:47
+#: clocksetup:42
 #, sh-format
 msgid "USAGE:"
 msgstr "使用方法："
 
-#: clocksetup:49
+#: clocksetup:44
 #, sh-format
 msgid "OPTIONS:"
 msgstr "オプション："
 
-#: clocksetup:51
+#: clocksetup:46
 #, sh-format
 msgid "only show the hardware clock configuration dialog"
 msgstr "ハードウェアクロックの設定ダイアログのみを表示"
 
-#: clocksetup:52
+#: clocksetup:47
 #, sh-format
 msgid "only show the date configuration dialog"
 msgstr "日付設定のダイアログのみを表示"
 
-#: clocksetup:53
+#: clocksetup:48
 #, sh-format
 msgid "only show the time configuration dialog"
 msgstr "時間設定のダイアログのみを表示"
 
-#: clocksetup:54
+#: clocksetup:49
 #, sh-format
 msgid "only show the timezone configuration dialog"
 msgstr "タイムゾーン設定のダイアログのみを表示"
 
-#: clocksetup:55
+#: clocksetup:50
 #, sh-format
 msgid "this help message"
 msgstr "ヘルプメッセージ"
 
-#: clocksetup:94
+#: clocksetup:89
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "エラー: 引数が多すぎます"
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
+#: clocksetup:99 clocksetup:200 clocksetup:226 clocksetup:252 clocksetup:312
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: clocksetup:105
+#: clocksetup:100
 #, sh-format
 msgid "Exit"
 msgstr "閉じる"
 
-#: clocksetup:106
+#: clocksetup:101
 #, sh-format
 msgid "System clock configuration"
 msgstr "システム時計設定"
 
-#: clocksetup:108
+#: clocksetup:103
 #, sh-format
 msgid "Currently the clock is set to:"
 msgstr "現在時計の設定："
 
-#: clocksetup:109
+#: clocksetup:104
 #, sh-format
 msgid "Please choose an option:"
 msgstr "オプションを選択してください:"
 
-#: clocksetup:111
+#: clocksetup:106
 #, sh-format
 msgid "Set the time manually"
 msgstr "時間を手動で設定する"
 
-#: clocksetup:112
+#: clocksetup:107
 #, sh-format
 msgid "Set the date manually"
 msgstr "日付を手動で設定する"
 
-#: clocksetup:113
+#: clocksetup:108
 #, sh-format
 msgid "Set the time zone"
 msgstr "タイムゾーンを設定する"
 
-#: clocksetup:114
+#: clocksetup:109
 #, sh-format
 msgid "Configure the hardware clock"
 msgstr "ハードウェアの時計を設定"
 
-#: clocksetup:115
+#: clocksetup:110
 #, sh-format
 msgid "Synchronize with Network Time Protocol (NTP)"
 msgstr "Network Time Protocol (NTP) で同期する"
 
-#: clocksetup:167
-#, sh-format
-msgid "Clock adjustment"
-msgstr "時間の調整"
-
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
-#, sh-format
-msgid "Cancel"
-msgstr "キャンセル"
-
-#: clocksetup:171
-#, sh-format
-msgid "Please set the time..."
-msgstr "時間を設定して下さい..."
-
-#: clocksetup:188
-#, sh-format
-msgid "Date adjustment"
-msgstr "日付の調整"
-
-#: clocksetup:192
-#, sh-format
-msgid "Please set the date..."
-msgstr "日付を設定して下さい..."
-
-#: clocksetup:212
-#, sh-format
-msgid "Time zone configuration"
-msgstr "タイムゾーンの設定"
-
-#: clocksetup:214
-#, sh-format
-msgid "Please select your time zone..."
-msgstr "タイムゾーンを設定して下さい..."
-
-#: clocksetup:238
+#: clocksetup:191
 #, sh-format
 msgid "Error"
 msgstr "エラー"
 
-#: clocksetup:240
+#: clocksetup:193
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr "なにか問題があります。時間設定できませんでした。"
 
-#: clocksetup:244
+#: clocksetup:199
+#, sh-format
+msgid "Clock adjustment"
+msgstr "時間の調整"
+
+#: clocksetup:201 clocksetup:227 clocksetup:253 clocksetup:313
+#, sh-format
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: clocksetup:203
+#, sh-format
+msgid "Please set the time..."
+msgstr "時間を設定して下さい..."
+
+#: clocksetup:225
+#, sh-format
+msgid "Date adjustment"
+msgstr "日付の調整"
+
+#: clocksetup:229
+#, sh-format
+msgid "Please set the date..."
+msgstr "日付を設定して下さい..."
+
+#: clocksetup:254
+#, sh-format
+msgid "Time zone configuration"
+msgstr "タイムゾーンの設定"
+
+#: clocksetup:256
+#, sh-format
+msgid "Please select your time zone..."
+msgstr "タイムゾーンを設定して下さい..."
+
+#: clocksetup:286
 #, sh-format
 msgid "Warning"
 msgstr "注意"
 
-#: clocksetup:246
+#: clocksetup:288
 #, sh-format
 msgid "You are already using the ntpd service and clock should be correct."
 msgstr ""
 "すでに ntpd サービスが使用されています。時計は正しく動作しているはずです。"
 
-#: clocksetup:264
+#: clocksetup:304 clocksetup:318 clocksetup:321
+#, sh-format
+msgid "Yes"
+msgstr "はい"
+
+#: clocksetup:306 clocksetup:317 clocksetup:323
+#, sh-format
+msgid "No"
+msgstr "いいえ"
+
+#: clocksetup:314
 #, sh-format
 msgid "Hardware clock set to UTC?"
-msgstr "ハードウェアクロックを UTC に設定する"
+msgstr "ハードウェアクロックは UTC ですか？"
 
-#: clocksetup:266
+#: clocksetup:316
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -185,28 +195,18 @@ msgid ""
 "(this is how most PCs are set up), then say NO here.  If you are not sure "
 "what this is, you should answer NO here."
 msgstr ""
-"ハードウェアクロックは Coordinated Universal Time (UTC/GMT) に設定しています"
-"か？ そうである場合は、はい を選択してください。もしも時計が、ローカルタイム"
-"に設定している場合は いいえ を選択してください。ほとんどのコンピュータは、"
-"ローカルタイムに設定されています。よくわからない場合は いいえ を選択してくだ"
-"さい。"
+"ハードウェアクロックは Coordinated Universal Time (UTC/GMT) に設定されていま"
+"すか？ そうである場合は、はい を選択してください。もしも時計が、ローカルタイ"
+"ムに設定されている場合は いいえ を選択してください。ほとんどのコンピュータ"
+"は、ローカルタイムに設定されています。よくわからない場合は いいえ を選択して"
+"ください。"
 
-#: clocksetup:267
-#, sh-format
-msgid "No"
-msgstr "いいえ"
-
-#: clocksetup:267
+#: clocksetup:317
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr "ハードウェアクロックは ローカルタイム に設定されています"
 
-#: clocksetup:268
-#, sh-format
-msgid "Yes"
-msgstr "はい"
-
-#: clocksetup:268
+#: clocksetup:318
 #, sh-format
 msgid "Hardware clock is set to UTC"
-msgstr "ハードウェアクリックは UTC に設定されています"
+msgstr "ハードウェアクロックは UTC に設定されています"
