@@ -261,10 +261,10 @@ fi
 # the reason it is not valid
 checkusername() {
   message="ok"
-  if [ "$( echo "$user" | grep " " )" ]; then
+  if [ "${user:0:1}" = "-" ]; then
+    message="`eval_gettext 'An account name cannot begin with a dash, please correct it...'`  "
+  elif [ "$( echo "$user" | grep " " )" ]; then
     message="`eval_gettext 'An account name cannot contain a space, please correct it...'`  "
-  elif [ "$(grep -e "^$user:.*$" $pwfile )" ]; then
-    message="`eval_gettext 'The account name $user already exists, please choose another name...'`  "
   elif [ ! "$user" ]; then
     message="`eval_gettext 'The account name is empty, please correct it...'`  "
   elif [ "$( echo "$user" | grep "^[0-9]" )" ]; then
@@ -273,6 +273,11 @@ checkusername() {
     message="`eval_gettext 'An account name cannot contain uppercase characters, please correct it...'`"
   elif [ ! -z "$( echo "$user" | grep '\.' )" ]; then
     message="`eval_gettext 'An account name cannot contain punctuation marks, please correct it...'`"
+  # the letters are listed one by one, because what a-z matches depends on the locale
+  elif [[ "$user" == *[!abcdefghijklmnopqrstuvwxyz0123456789_-]* ]]; then
+    message="`eval_gettext 'An account name can only contain lowercase latin letters, numbers, dashes and underscores, please correct it...'`  "
+  elif [ "$(grep -e "^$user:.*$" $pwfile )" ]; then
+    message="`eval_gettext 'The account name $user already exists, please choose another name...'`  "
   fi
 }
 
