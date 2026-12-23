@@ -321,6 +321,33 @@ setgroup() {
 }
 
 ###############################################
+# Show an error message, along with the output of the command that failed
+showerror() {
+  $dialog --title "`eval_gettext 'Warning'`" --msgbox "\n $1\n\n$2" 0 0
+}
+
+###############################################
+# Check if it's safe to move a directory or to change its ownership, when it is
+# used as the home directory of $user. It isn't, if it's a system directory or
+# if it is, or includes, the home directory of another account.
+issafehomedir() {
+  local dir
+  dir="$(realpath -m -- "$1")" || return 1
+  case "$dir" in
+    /|/home|/media|/mnt|/opt|/srv|/tmp) return 1 ;;
+    /bin|/boot|/dev|/etc|/lib|/lib64|/proc|/root|/run|/sbin|/sys|/usr|/var) return 1 ;;
+    /bin/*|/boot/*|/dev/*|/etc/*|/lib/*|/lib64/*|/proc/*|/root/*|/run/*|/sbin/*|/sys/*|/usr/*|/var/*) return 1 ;;
+  esac
+  while IFS=: read -r name _ _ _ _ home _ ; do
+    [ "$name" = "$user" ] && continue
+    case "$home/" in
+      "$dir"/*) return 1 ;;
+    esac
+  done < $pwfile
+  return 0
+}
+
+###############################################
 # Set the home dir
 sethomedir() {
   current="$homedir"
@@ -330,18 +357,29 @@ sethomedir() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the home directory for account'` $user...  " \
-  0 0 $homedir)
-  if [ "$homedir" ]; then
-    usermod -d $homedir $user 2>/dev/null
-    if [ -e $homedir ]; then
-      chown -R $user:$group $homedir 2>/dev/null
-    elif [ -e $current ]; then
-      mv $current $homedir 2>/dev/null
-      chown -R $user:$group $homedir 2>/dev/null
+  0 0 "$homedir")
+  if [ -z "$homedir" ] || [ "$homedir" = "$current" ]; then
+    homedir="$current"
+  elif ! RES="$(usermod -d "$homedir" "$user" 2>&1)"; then
+    showerror "`eval_gettext 'Failed to modify account'` \"$user\"" "$RES"
+    homedir="$current"
+  elif [ "$uid" -lt 1000 ] || ! issafehomedir "$homedir"; then
+    # never touch any files for system accounts or in system directories
+    $dialog --msgbox "\n `eval_gettext 'The home directory was changed, but no files were moved and file ownership was not modified.'`" 0 0
+  else
+    RES=""
+    if [ -e "$homedir" ]; then
+      RES="$(chown -R "$user:" "$homedir" 2>&1)"
+    elif [ -d "$current" ] && issafehomedir "$current"; then
+      if ! RES="$(mv -- "$current" "$homedir" 2>&1)"; then
+        # the files are still in the old directory, so keep using that
+        usermod -d "$current" "$user" 2>/dev/null
+        homedir="$current"
+      fi
     else
-      cp -rf $skeleton $homedir 2>/dev/null
-      chown -R $user:$group $homedir 2>/dev/null
+      RES="$(cp -r $skeleton "$homedir" 2>&1 && chown -R "$user:" "$homedir" 2>&1)"
     fi
+    [ "$RES" ] && showerror "`eval_gettext 'Failed to modify account'` \"$user\"" "$RES"
   fi
   current=""
 }
