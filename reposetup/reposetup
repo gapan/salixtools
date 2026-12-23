@@ -118,7 +118,10 @@ checkdefaults(){
 
 	# slapt-srcrc
 	if [ -f $SLAPTSRCRC ]; then
-		CURRENTREPO=$( cat $SLAPTSRCRC | grep "^SOURCE=" | grep "slkbuild" | sed "s/^SOURCE=\(.*\)\/slkbuild\/\(.*\)/\1/" )
+		# only used if there was no mirror found in slapt-getrc
+		if [ -z "$CURRENTREPO" ]; then
+			CURRENTREPO=$( sed -n "s|^SOURCE=\(.*\)/slkbuild/.*|\1|p" $SLAPTSRCRC | head -n 1 )
+		fi
 		SLAPTSRCBUILDDIR=$( cat $SLAPTSRCRC | grep "^BUILDDIR=" | head -n 1 | sed "s/^BUILDDIR=\(.*\)/\1/" )
 		SLAPTSRCPKGEXT=$( cat $SLAPTSRCRC | grep "^PKGEXT=" | head -n 1 | sed "s/^PKGEXT=\(.*\)/\1/" )
 	else
