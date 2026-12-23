@@ -528,12 +528,15 @@ while [ "${pw}" != "${password}" ]; do
 	pw="$(passbox "${message}")" || return 1
 	
 	if [ "${pw}" == "${password}" ]; then
+		count=1
 		[ "$user" ] && RES=`echo "${user}:${pw}" | chpasswd 2>&1`
 		if [ ${#RES} -gt 0 ]; then  # check the lenght of $RES
 			# failed for some reason, message should be in $RES, so display that
 			${dialog} --msgbox "`eval_gettext 'Failed to set password for account'` \"${user}\"\n\n$RES" 0 0
 			pw='_'  # and reset the pw variable so the loop starts again
 		fi
+	else
+		count=$((count + 1))
 	fi
 done
 }
