@@ -295,9 +295,12 @@ setusername() {
         GROUPS="${useraddmembership}"
       fi
       if [ -n "$GROUPS" ]; then
-        useradd -s $defaultshell -g $defaultgroup -m -k $skeleton -G "$GROUPS" "$user" 2>/dev/null
+        RES="$(useradd -s $defaultshell -g $defaultgroup -m -k $skeleton -G "$GROUPS" "$user" 2>&1)"
       else
-        useradd -s $defaultshell -g $defaultgroup -m -k $skeleton "$user" 2>/dev/null
+        RES="$(useradd -s $defaultshell -g $defaultgroup -m -k $skeleton "$user" 2>&1)"
+      fi
+      if [ $? -ne 0 ]; then
+        message="`eval_gettext 'Failed to create account'` \"$user\"\n\n$RES"
       fi
     fi
   fi
@@ -477,12 +480,12 @@ setexpiry() {
 # Password dialog
 passbox(){
 	DIALOG='dialog --stdout --insecure --fixed-font --no-cancel --smooth --passwordbox'
-	pw="$(${DIALOG} "${1}" 0 0)"
+	pw="$(${DIALOG} "${1}" 0 0)" || return 1
 	echo -n "$pw"
 }
 
 
-# Change password
+# Change password. Pressing Esc leaves the password as it is
 setpw() {
 
 minlength=6
@@ -494,12 +497,12 @@ while [ "${pw}" != "${password}" ]; do
 	message="`eval_gettext 'Enter password for account'` ${1}...  "
 	[ $count -ge 2 ] && message="`eval_gettext 'Passwords do not match, please try again...'`"
 	while [ "$(echo -n "${pw}" | wc --chars)" -lt ${minlength} ]; do
-		pw="$(passbox "${message}")"
+		pw="$(passbox "${message}")" || return 1
 		message="`eval_gettext 'Password is too short (${minlength} chars minimum), please try another one...'`  "		
 	done
 	password="$pw" ; pw='_'
 	message="`eval_gettext 'Enter password again for account'` ${1}...  "
-	pw="$(passbox "${message}")"
+	pw="$(passbox "${message}")" || return 1
 	
 	if [ "${pw}" == "${password}" ]; then
 		[ "$user" ] && RES=`echo "${user}:${pw}" | chpasswd 2>&1`
