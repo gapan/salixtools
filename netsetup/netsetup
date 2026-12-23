@@ -1027,7 +1027,8 @@ You'll have to try to configure the card later by editing \
   fi
 fi
 
-if [ "$LOOPBACK" = "yes" -a ! "$NETWORKMANAGER" = "yes" ]; then
+if [ "$LOOPBACK" = "yes" -a ! "$NETWORKMANAGER" = "yes" \
+     -a ! "$USE_DHCP" = "yes" -a ! "$USE_DHCP6" = "yes" ]; then
   dialog --title "`gettext "NETWORK SETUP COMPLETE"`" --yesno "`gettext "Your networking \
 system is now configured to use loopback:"`
 
