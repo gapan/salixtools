@@ -299,8 +299,16 @@ writeconf(){
 }
 
 hwclockmenu(){
+	# Preselect the current setting
+	if [ "$(hwclockmode)" = "UTC" ]; then
+		current="`eval_gettext 'Yes'`"
+	else
+		current="`eval_gettext 'No'`"
+	fi
+
 	answer=$(${dialog} \
 	--stdout \
+	--default-item "$current" \
 	--ok-label "`eval_gettext 'OK'`" \
 	--cancel-label "`eval_gettext 'Cancel'`" \
 	--title "`eval_gettext 'Hardware clock set to UTC?'`" \
