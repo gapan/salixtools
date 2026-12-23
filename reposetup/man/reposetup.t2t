@@ -40,7 +40,7 @@ file.
 
 : **-m** //mirror//
 Specify a repository mirror from the command line and do not display an
-interactive dialog with a list of repository mirrors. ''http://'',
+interactive dialog with a list of repository mirrors. ''http://'', ''https://'',
 ''ftp://'' and ''file://'' locations are allowed. Other than that, no
 validity check is performed on the mirror location that is specified,
 so make sure you are specifying a correct one.

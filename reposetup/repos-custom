@@ -2,6 +2,7 @@
 # is one repository per line. Repository URLs should start with:
 # * "file:///" for repositories stored locally in your HD
 # * "http://" for repositories stored in a web server
+# * "https://" for repositories stored in a web server, using HTTPS
 # * "ftp://" for repositories stored in an ftp server
 # 
 # Lines with any other content will not be taken into account.

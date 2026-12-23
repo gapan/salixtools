@@ -128,7 +128,7 @@ interactive(){
 
 	list="$( cat $salixtoolsdir/reposetup/repomirrors )"
 	if [ -f $REPOSCUSTOM ]; then
-		list_custom="$( grep "^file:///\|^http://\|^ftp://" $REPOSCUSTOM | sed "s/$/ \.\./" )"
+		list_custom="$( grep "^file:///\|^https\?://\|^ftp://" $REPOSCUSTOM | sed "s/$/ \.\./" )"
 	else
 		list_custom=""
 	fi
@@ -240,11 +240,12 @@ checkoptions(){
 			exit 0
 		fi
 		if [ $flag = "m" ]; then
-			# the repo URL has to be an http:// or ftp://
+			# the repo URL has to be an http://, https:// or ftp://
 			# or even a file:// address for local files.
 			# we're only doing very basic address checking
 			# here
 			if [[ "$OPTARG" == http://[[:alnum:]]* ]] \
+				|| [[ "$OPTARG" == https://[[:alnum:]]* ]] \
 				|| [[ "$OPTARG" == ftp://[[:alnum:]]* ]] \
 				|| [[ "$OPTARG" == file:///[[:alnum:]]* ]] ; then
 				INTERACTIVE=0
