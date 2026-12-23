@@ -45,7 +45,7 @@ tx-push-s:
 
 .PHONY: tx-push-t
 tx-push-t:
-	tx push -t
+	tx push -t -a
 
 .PHONY: stat
 stat:
