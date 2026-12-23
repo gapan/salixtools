@@ -1069,7 +1069,7 @@ can do that now using 'Edit' (or reconfigure later using 'netsetup')."`" \
     RETVAL=$?
     if [ "$RETVAL" = "3" ]; then
       FIELD=`cat $TMP/tempmsg | cut -f 1 -d : | cut -f 2- -d ' '`
-      NEWVAL=`cat $TMP/tempmsg | cut -f 2 -d : | cut -f 2- -d ' '`
+      NEWVAL=`cat $TMP/tempmsg | cut -f 2- -d : | cut -f 2- -d ' '`
       if [ "$FIELD" = "`gettext "Hostname"`" ]; then
         HOSTNM=$NEWVAL
       elif [ "$FIELD" = "`gettext "Domain Name"`" ]; then
