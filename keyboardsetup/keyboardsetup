@@ -81,7 +81,7 @@ if [ -x /usr/bin/loadkeys ]; then
 fi
 EORC
 	fi
-	keymap=$(grep "^[[:space:]]*\/usr\/bin\/loadkeys.*" /etc/rc.d/rc.keymap | sed -e 's/^.*loadkeys -u *\(.*\)$/\1/')
+	keymap=$(grep "^[[:space:]]*\/usr\/bin\/loadkeys.*" /etc/rc.d/rc.keymap | sed -e 's/^.*loadkeys\([[:space:]]\+-u\)\?[[:space:]]*\(.*\)$/\2/')
 
 	# Check for the running numlock state
 	if [ -x /etc/rc.d/rc.numlock ]; then
@@ -357,7 +357,7 @@ applykeyboard(){
 		[[ $DISPLAY ]] && [ -x /usr/bin/setxkbmap ] && \
 		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "$xkboptions" 1>&2 2>/dev/null
 	fi
-	sed -i "s/\(^[ \t]*\/usr\/bin\/loadkeys -u\).*$/\1 $keymap/" /etc/rc.d/rc.keymap
+	sed -i "s/\(^[ \t]*\/usr\/bin\/loadkeys\)[[:space:]].*$/\1 -u $keymap/" /etc/rc.d/rc.keymap
 	# rc.keymap only runs at boot if it is executable
 	chmod 755 /etc/rc.d/rc.keymap
 
