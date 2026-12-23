@@ -302,7 +302,11 @@ checkoptions(){
 # the download completed and there are valid "URL COUNTRYCODE" lines in it.
 # Anything else in the downloaded file is discarded.
 fetchmirrors(){
-	wget -q "$1/MIRRORS" -O $TEMPDIR/MIRRORS && \
+	# wget does not support file:// URLs
+	case "$1" in
+		file://*) cp "${1#file://}/MIRRORS" $TEMPDIR/MIRRORS 2>/dev/null ;;
+		*) wget -q "$1/MIRRORS" -O $TEMPDIR/MIRRORS ;;
+	esac && \
 		grep "^\(https\?\|ftp\|file\)://[^[:space:]]\+ [A-Z][A-Z][[:space:]]*$" \
 		$TEMPDIR/MIRRORS > $salixtoolsdir/reposetup/repomirrors.new
 }
