@@ -220,8 +220,10 @@ members="$(grep -e "^$group:.*$" $grpfile | cut -d : -f 4 | tr "," " ")"
 for user in $(grep -e "^.*:x:.*:$gid:.*$" $pwfile \
   | sed -e 's/^\(.*\):x:.*:.*:.*:.*:.*$/\1/' \
   | tr "\n" " ") ; do
-  members="$(echo $members | sed -e "s/^\(.*\)$user\(.*\)$/\1\2/")"
-  members="$members $user"
+  case " $members " in
+    *" $user "*) ;; # already in the list
+    *) members="$members $user" ;;
+  esac
 done
 
 if [ "$members" ]; then
