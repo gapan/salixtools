@@ -105,10 +105,10 @@ EORC
 # Check which options are used from the command line
 checkoptions(){
 	applynow=1
-	while getopts ":hk:n:i:s:z" flag
+	while getopts ":hk:n:i:z" flag
 	do
-		# if switch is unknown or if asking for help
-		if [ $flag = "?" ] || [ $flag = "h" ]; then
+		# if switch is unknown, if its argument is missing or if asking for help
+		if [ "$flag" = "?" ] || [ "$flag" = ":" ] || [ "$flag" = "h" ]; then
 			usage
 		fi
 		if [ $flag = "k" ]; then
@@ -124,7 +124,7 @@ checkoptions(){
 		fi
 		if [ $flag = "n" ]; then
 			setnumlock=1
-			if [ $OPTARG = "on" ] || [ $OPTARG = "off" ]; then
+			if [ "$OPTARG" = "on" ] || [ "$OPTARG" = "off" ]; then
 				numstate="$OPTARG"
 				if [ $numstate = "on" ]; then
 					numlock="checked"
@@ -138,7 +138,7 @@ checkoptions(){
 		fi
 		if [ $flag = "i" ]; then
 			setibus=1
-			if [ $OPTARG = "on" ] || [ $OPTARG = "off" ]; then
+			if [ "$OPTARG" = "on" ] || [ "$OPTARG" = "off" ]; then
 				ibusstate="$OPTARG"
 			else
 				echo "`eval_gettext 'ERROR: $OPTARG is not a valid option.'`"
@@ -378,7 +378,7 @@ if [ $# -eq 0 ]; then
 	check_for_root
 	interactive
 else
-	checkoptions $@
+	checkoptions "$@"
 	check_for_root
 fi
 
