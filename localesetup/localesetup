@@ -19,8 +19,8 @@ unset locale newlocale
 
 # usage screen
 usage(){
-	gettext -s "USAGE: localesetup [locale]"
-	gettext -s "EXAMPLE: localesetup en_US"
+	echo "`eval_gettext 'USAGE: localesetup [locale]'`"
+	echo "`eval_gettext 'EXAMPLE: localesetup en_US'`"
 	exit 1
 }
 
@@ -49,13 +49,13 @@ normalize(){
 }
 
 if [ $# -gt 1 ]; then
-	gettext -s "ERROR: Too many arguments"
+	echo "`eval_gettext 'ERROR: Too many arguments'`"
 	usage
 fi
 
 # check for root privileges
 if [ "$UID" != "0" ]; then
-	gettext -s "You need root privileges to run this"
+	echo "`eval_gettext 'You need root privileges to run this'`"
 	exit 1
 fi
 
