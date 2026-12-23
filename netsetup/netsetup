@@ -549,7 +549,7 @@ else
     else
       VLAN="$(cat $TMP/reply)"
       echo "$VLAN" >$TMP/SeTVLAN
-      if [[ ! "$VLAN" =~ ^[0-9]+$ ]]; then
+      if [[ ! "$VLAN" =~ ^[0-9]{1,4}$ ]] || ((10#$VLAN < 1)) || ((10#$VLAN > 4094)); then
         dialog --title "`gettext "VLAN ID"`" --ok-button "`gettext "Back"`" --msgbox \
             "`gettext "That doesn't appear to be a valid VLAN ID."`" 5 46
         if [ "$?" = "255" ]; then
