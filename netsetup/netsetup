@@ -618,8 +618,8 @@ if [ "$REPLY" = "DHCP" ]; then
     rm -f $TMP/reply $TMP/tempmsg
     exit
   fi
-  rm -f $TMP/reply $TMP/tempmsg
   TYPE=`cat $TMP/reply`
+  rm -f $TMP/reply $TMP/tempmsg
   if [ "$TYPE" = "DHCPv4" ]; then
     USE_DHCP="yes"
   elif [ "$TYPE" = "DHCPv6" ]; then
