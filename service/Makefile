@@ -44,6 +44,14 @@ tx-pull:
 	tx pull -a
 	$(MAKE) remove-empty -C po
 
+.PHONY: tx-push-s
+tx-push-s:
+	tx push -s
+
+.PHONY: tx-push-t
+tx-push-t:
+	tx push -t
+
 .PHONY: stat
 stat:
 	$(MAKE) stat -C po

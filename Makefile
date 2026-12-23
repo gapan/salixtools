@@ -58,6 +58,18 @@ tx-pull:
 		$(MAKE) tx-pull -C $$i; \
 	done
 
+.PHONY: tx-push-s
+tx-push-s:
+	for i in $(TOOLS); do \
+		$(MAKE) tx-push-s -C $$i || exit 1; \
+	done
+
+.PHONY: tx-push-t
+tx-push-t:
+	for i in $(TOOLS); do \
+		$(MAKE) tx-push-t -C $$i || exit 1; \
+	done
+
 .PHONY: stat
 stat:
 	for i in $(TOOLS); do \

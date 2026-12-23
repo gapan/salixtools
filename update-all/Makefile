@@ -35,6 +35,14 @@ update-po:
 tx-pull:
 	@echo "No translations to pull."
 
+.PHONY: tx-push-s
+tx-push-s:
+	@echo "No source file to push."
+
+.PHONY: tx-push-t
+tx-push-t:
+	@echo "No translations to push."
+
 .PHONY: stat
 stat:
 	@echo "No translations to stat."
