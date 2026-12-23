@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-19 19:35+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -25,22 +25,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Вам потрібні права суперкористувача для запуску цього"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Виберіть дзеркало сховища"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "Вибрати"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -51,7 +51,7 @@ msgstr ""
 "сховища міститься праворуч. Ваш вибір буде записано у файли /etc/slapt-get/"
 "slapt-getrc та /etc/slapt-get/slapt-srcrc:"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -60,77 +60,77 @@ msgstr ""
 "ПОПЕРЕДЖЕННЯ: Будь-які зміни, які Ви зробили вручну в рядках SOURCE цих "
 "файлів, будуть втрачені!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "Оновити кеш пакунків?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "Оновити"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "Не оновлювати"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "Ви бажаєте зараз оновити кеш пакунків і SlackBuild'ів?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "ВИКОРИСТАННЯ:"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "дзеркало"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "ПАРАМЕТРИ:"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Ручне вказування дзеркала сховищ"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "Використання локального списку дзеркал без звантажування нового"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Не оновлювати/питати про оновлення кешу пакунків"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Надрукувати вибране дзеркало сховища"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "Це повідомлення довідки"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ПОМИЛКА: Забагато параметрів"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Оновлення списку дзеркал з"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Отримання списку дзеркал не вдалося"

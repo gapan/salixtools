@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2026-12-23 14:31+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -22,22 +22,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Tämän suorittamiseen tarvitaan pääkäyttäjän oikeudet"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Valitse peilipalvelin"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "Valitse"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "Peruuta"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -48,7 +48,7 @@ msgstr ""
 "oikealla. Valintaa käytetään tiedostoissa /etc/slapt-get/slapt-getrc ja /etc/"
 "slapt-get/slapt-srcrc:"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -57,77 +57,77 @@ msgstr ""
 "VAROITUS: Näiden tiedostojen SOURCE-riveille käsin tekemäsi muutokset "
 "menetetään!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "Päivitetäänkö pakettivälimuistit?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "Päivitä"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "Älä päivitä"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "Haluatko päivittää pakettien ja SlackBuild-skriptien välimuistit nyt?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "KÄYTTÖ:"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "peilipalvelin"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "VAIHTOEHDOT:"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Määritä peilipalvelin käsin"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "Käytä paikallista peililuetteloa äläkä lataa uutta"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Älä päivitä pakettivälimuisteja äläkä kysy niiden päivittämisestä"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Näytä valittuna oleva peilipalvelin"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "Tämä ohje"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "VIRHE: Liian monta argumenttia"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Päivitetään peililuetteloa osoitteesta"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Peililuettelon haku epäonnistui"

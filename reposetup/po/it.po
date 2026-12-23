@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-19 19:35+0000\n"
 "Last-Translator: Antonio Sardei <laplume@libero.it>\n"
 "Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,22 +24,22 @@ msgid "You need root privileges to run this"
 msgstr ""
 "Devi avere i privilegi di amministratore per avviare questa applicazione"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Seleziona il mirror dei repository"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "Seleziona"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "Annulla"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -51,7 +51,7 @@ msgstr ""
 "selezione verrà scritta nei file /etc/slapt-get/slapt-getrc e /etc/slapt-get/"
 "slapt-srcrc:"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -60,77 +60,77 @@ msgstr ""
 "ATTENZIONE: Qualunque modifica eseguita manualmente sulle righe SOURCE di "
 "tali file verrà perduta!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "Aggiornare la cache dei pacchetti?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "Aggiorna"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "Non Aggiornare"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "Desideri aggiornare ora la cache dei pacchetti e degli SlackBuild?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "UTILIZZO:"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "mirror"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPZIONI:"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Imposta manualmente un mirror per i repository"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "Utilizza una lista di mirror locale e non scaricarne un'altra"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Non aggiornare né chiedere di aggiornare la cache dei pacchetti"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Stampa il mirror selezionato"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "Messaggio di Aiuto"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ERRORE: Troppi argomenti"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Aggiornamento della lista dei mirror da"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Recupero della lista dei mirror fallito"

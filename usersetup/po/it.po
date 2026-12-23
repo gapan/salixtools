@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: Antonio Sardei <laplume@libero.it>\n"
 "Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/"
@@ -119,7 +119,7 @@ msgstr "Seleziona un account per vederne le proprietà..."
 msgid "Account deletion"
 msgstr "Cancellazione account"
 
-#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
+#: usersetup:91 usersetup:160 usersetup:773 usersetup:841
 #, sh-format
 msgid "Delete"
 msgstr "Elimina"
@@ -159,7 +159,7 @@ msgstr "Appartenenze"
 msgid "Select a group to view memberships for..."
 msgstr "Seleziona un gruppo per vederne gli appartenenti"
 
-#: usersetup:141 usersetup:631
+#: usersetup:141 usersetup:636
 #, sh-format
 msgid "Group name"
 msgstr "Nome gruppo"
@@ -189,52 +189,52 @@ msgstr "Seleziona un gruppo da cancellare..."
 msgid "Detailed information for account"
 msgstr "Informazioni dettagliate dell'account"
 
-#: usersetup:202 usersetup:553 usersetup:686
+#: usersetup:202 usersetup:558 usersetup:691
 #, sh-format
 msgid "Full name"
 msgstr "Nome completo"
 
-#: usersetup:203 usersetup:286 usersetup:662
+#: usersetup:203 usersetup:291 usersetup:667
 #, sh-format
 msgid "Account name"
 msgstr "Nome dell'account"
 
-#: usersetup:204 usersetup:666
+#: usersetup:204 usersetup:671
 #, sh-format
 msgid "Main Group"
 msgstr "Gruppo Principale"
 
-#: usersetup:205 usersetup:392 usersetup:670
+#: usersetup:205 usersetup:397 usersetup:675
 #, sh-format
 msgid "Home directory"
 msgstr "Cartella Home"
 
-#: usersetup:206 usersetup:429 usersetup:678
+#: usersetup:206 usersetup:434 usersetup:683
 #, sh-format
 msgid "Shell"
 msgstr "Shell"
 
-#: usersetup:207 usersetup:674
+#: usersetup:207 usersetup:679
 #, sh-format
 msgid "Other groups"
 msgstr "Altri gruppi"
 
-#: usersetup:208 usersetup:682
+#: usersetup:208 usersetup:687
 #, sh-format
 msgid "Expiry"
 msgstr "Scadenza"
 
-#: usersetup:209 usersetup:690
+#: usersetup:209 usersetup:695
 #, sh-format
 msgid "Office"
 msgstr "Ufficio"
 
-#: usersetup:210 usersetup:591 usersetup:694
+#: usersetup:210 usersetup:596 usersetup:699
 #, sh-format
 msgid "Work phone"
 msgstr "Telefono lavoro"
 
-#: usersetup:211 usersetup:610 usersetup:698
+#: usersetup:211 usersetup:615 usersetup:703
 #, sh-format
 msgid "Home phone"
 msgstr "Telefono Abitazione"
@@ -256,14 +256,15 @@ msgstr "Non ci sono account nel gruppo"
 
 #: usersetup:265
 #, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr "Un nome account non può contenere uno spazio, per favore correggi..."
+msgid "An account name cannot begin with a dash, please correct it..."
+msgstr ""
+"Il nome di un account non può iniziare con un trattino, per favore "
+"correggi..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr ""
-"Il nome dell'account $user esiste già, per favore scegli un altro nome..."
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "Un nome account non può contenere uno spazio, per favore correggi..."
 
 #: usersetup:269
 #, sh-format
@@ -291,49 +292,64 @@ msgstr ""
 "Il nome di un account non può contenere segni di punteggiatura, per favore "
 "correggi..."
 
-#: usersetup:288
+#: usersetup:278
+#, sh-format
+msgid ""
+"An account name can only contain lowercase latin letters, numbers, dashes "
+"and underscores, please correct it..."
+msgstr ""
+"Il nome di un account può contenere solo lettere latine minuscole, numeri, "
+"trattini e trattini bassi, per favore correggi..."
+
+#: usersetup:280
+#, sh-format
+msgid "The account name $user already exists, please choose another name..."
+msgstr ""
+"Il nome dell'account $user esiste già, per favore scegli un altro nome..."
+
+#: usersetup:293
 #, sh-format
 msgid "Enter the new account name..."
 msgstr "Inserisci il nome del nuovo account..."
 
-#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#: usersetup:304 usersetup:339 usersetup:405 usersetup:423
 #, sh-format
 msgid "Failed to modify account"
 msgstr "Impossibile modificare l'account"
 
-#: usersetup:323
+#: usersetup:328
 #, sh-format
 msgid "Failed to create account"
 msgstr "Impossibile creare l'account"
 
-#: usersetup:344
+#: usersetup:349
 #, sh-format
 msgid "Group membership"
 msgstr "Appartenenza ai gruppi"
 
-#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
-#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
+#: usersetup:350 usersetup:398 usersetup:435 usersetup:460 usersetup:490
+#: usersetup:559 usersetup:578 usersetup:597 usersetup:616 usersetup:637
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: usersetup:348
+#: usersetup:353
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "Inserisci il gruppo principale dell'account"
 
-#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
-#: usersetup:833 usersetup:843
+#: usersetup:367 usersetup:740 usersetup:761 usersetup:770 usersetup:780
+#: usersetup:838 usersetup:848
 #, sh-format
 msgid "Warning"
 msgstr "Attenzione"
 
-#: usersetup:395
+#: usersetup:400
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "Inserisci la directory home dell'account"
 
-#: usersetup:404
+#: usersetup:409
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
@@ -342,47 +358,47 @@ msgstr ""
 "La directory home è stata modificata, ma nessun file è stato spostato e la "
 "proprietà dei file è rimasta invariata."
 
-#: usersetup:433
+#: usersetup:438
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "Inserisci l'interprete della shell per l'account"
 
-#: usersetup:454
+#: usersetup:459
 #, sh-format
 msgid "Additional group membership"
 msgstr "Gruppi addizionali di appartenenza"
 
-#: usersetup:457
+#: usersetup:462
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "Inserisci gruppi aggiuntivi alla lista..."
 
-#: usersetup:484
+#: usersetup:489
 #, sh-format
 msgid "Expiry date"
 msgstr "Data di scadenza"
 
-#: usersetup:486
+#: usersetup:491
 #, sh-format
 msgid "Never"
 msgstr "Mai"
 
-#: usersetup:489
+#: usersetup:494
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "Imposta la data di scadenza dell'account..."
 
-#: usersetup:522
+#: usersetup:527
 #, sh-format
 msgid "Enter password for account"
 msgstr "Inserisci la password dell'account"
 
-#: usersetup:523
+#: usersetup:528
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "Le password non combaciano, per favore riprova..."
 
-#: usersetup:526
+#: usersetup:531
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
@@ -390,97 +406,97 @@ msgstr ""
 "La password è troppo corta (minimo ${minlength} caratteri), provane "
 "un'altra..."
 
-#: usersetup:529
+#: usersetup:534
 #, sh-format
 msgid "Enter password again for account"
 msgstr "Ridigita la password dell'account"
 
-#: usersetup:537
+#: usersetup:542
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "Impostazione password dell'account non riuscita"
 
-#: usersetup:556
+#: usersetup:561
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Inserisci il nome completo dell'utente"
 
-#: usersetup:572
+#: usersetup:577
 #, sh-format
 msgid "Office information"
 msgstr "Informazioni sull'ufficio"
 
-#: usersetup:575
+#: usersetup:580
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Inserisci info dell'ufficio per l'utente"
 
-#: usersetup:594
+#: usersetup:599
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Inserisci il numero telefonico del lavoro per l'utente"
 
-#: usersetup:613
+#: usersetup:618
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Inserisci il numero telefonico dell'abitazione dell'utente"
 
-#: usersetup:634
+#: usersetup:639
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Inserisci il nome del nuovo gruppo"
 
-#: usersetup:639
+#: usersetup:644
 #, sh-format
 msgid "Failed to rename group"
 msgstr "Impossibile rinominare il gruppo"
 
-#: usersetup:644
+#: usersetup:649
 #, sh-format
 msgid "Failed to create group"
 msgstr "Impossibile creare il gruppo"
 
-#: usersetup:765
+#: usersetup:770
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "Non è possibile eliminare l'account"
 
-#: usersetup:767
+#: usersetup:772
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Conferma eliminazione utente"
 
-#: usersetup:769 usersetup:837
+#: usersetup:774 usersetup:842
 #, sh-format
 msgid "Cancel"
 msgstr "Annulla"
 
-#: usersetup:771
+#: usersetup:776
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Sei sicuro di voler eliminare l'utente $user?"
 
-#: usersetup:775
+#: usersetup:780
 #, sh-format
 msgid "Failed to delete account"
 msgstr "Impossibile eliminare l'account"
 
-#: usersetup:833
+#: usersetup:838
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Non è possibile eliminare il gruppo"
 
-#: usersetup:835
+#: usersetup:840
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Conferma eliminazione gruppo"
 
-#: usersetup:839
+#: usersetup:844
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Sei sicuro di voler eliminare il gruppo $group?"
 
-#: usersetup:843
+#: usersetup:848
 #, sh-format
 msgid "Failed to delete group"
 msgstr "Impossibile eliminare il gruppo"

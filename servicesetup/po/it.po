@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Antonio Sardei <laplume@libero.it>\n"
 "Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/"
@@ -28,27 +28,27 @@ msgid "You need root privileges to run this"
 msgstr ""
 "Devi avere i privilegi di amministratore per avviare questa applicazione"
 
-#: servicesetup:59
+#: servicesetup:60
 #, sh-format
 msgid "Startup services"
 msgstr "Servizi all'Avvio"
 
-#: servicesetup:60
+#: servicesetup:61
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: servicesetup:61
+#: servicesetup:62
 #, sh-format
 msgid "Exit"
 msgstr "Esci"
 
-#: servicesetup:64
+#: servicesetup:65
 #, sh-format
 msgid "The selected services will be started at boot time:"
 msgstr "I servizi selezionati si attiveranno all'avvio del sistema:"
 
-#: servicesetup:73
+#: servicesetup:74
 #, sh-format
 msgid "The $service service"
 msgstr "Servizio $service"

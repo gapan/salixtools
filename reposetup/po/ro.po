@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-22 15:56+0000\n"
 "Last-Translator: GabiT. <splanckx@gmail.com>\n"
 "Language-Team: Romanian (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,22 +24,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Aveți nevoie de privilegii root pentru a rula aceasta"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Selectează serverul"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "Selectează"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "Renunță"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -50,7 +50,7 @@ msgstr ""
 "în partea dreaptă. Selecția va fi aplicată fișierelor /etc/slapt-get/slapt-"
 "getrc și /etc/slapt-get/slapt-srcrc:"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -59,77 +59,77 @@ msgstr ""
 "ATENȚIE: Orice modificări manuale pe care le-ați făcut la liniile SOURCE în "
 "aceste fișiere vor fi pierdute!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "Actualizați cache-ul de pachete?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "Actualizare"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "Nu actualiza"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "Vreți să actualizați acum cache-ul de pachete și SlackBuild-uri?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "FOLOSIRE:"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "server"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPȚIUNI:"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Specifică manual serverul"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "Folosește lista locală de servere și nu descărca alta"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Nu actualiza și nu întreba despre cache-ul de pachete"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Afișează serverul selectat în prezent"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "Acesta este mesajul de ajutor"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "EROARE: Prea multe argumente"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Împrospătare listă servere din"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Eșuare în descărcarea listei de servere"

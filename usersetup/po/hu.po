@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Hungarian (http://www.transifex.com/gapan/salixtools/language/"
@@ -115,7 +115,7 @@ msgstr "Válasszon fiókot a tulajdonságainak megtekintéséhez..."
 msgid "Account deletion"
 msgstr "Fiók törlése"
 
-#: usersetup:91 usersetup:160 usersetup:768 usersetup:836
+#: usersetup:91 usersetup:160 usersetup:773 usersetup:841
 #, sh-format
 msgid "Delete"
 msgstr "Törlés"
@@ -155,7 +155,7 @@ msgstr "Tagok"
 msgid "Select a group to view memberships for..."
 msgstr "Válassza ki a csoportot, amelynek meg kívánja tekinteni a tagjait..."
 
-#: usersetup:141 usersetup:631
+#: usersetup:141 usersetup:636
 #, sh-format
 msgid "Group name"
 msgstr "Csoportnév"
@@ -185,52 +185,52 @@ msgstr "Válassza ki a törlendő csoportot..."
 msgid "Detailed information for account"
 msgstr "Részletes információk a fiókról"
 
-#: usersetup:202 usersetup:553 usersetup:686
+#: usersetup:202 usersetup:558 usersetup:691
 #, sh-format
 msgid "Full name"
 msgstr "Teljes név"
 
-#: usersetup:203 usersetup:286 usersetup:662
+#: usersetup:203 usersetup:291 usersetup:667
 #, sh-format
 msgid "Account name"
 msgstr "Fióknév"
 
-#: usersetup:204 usersetup:666
+#: usersetup:204 usersetup:671
 #, sh-format
 msgid "Main Group"
 msgstr "Elsődleges csoport"
 
-#: usersetup:205 usersetup:392 usersetup:670
+#: usersetup:205 usersetup:397 usersetup:675
 #, sh-format
 msgid "Home directory"
 msgstr "Felhasználói könyvtár"
 
-#: usersetup:206 usersetup:429 usersetup:678
+#: usersetup:206 usersetup:434 usersetup:683
 #, sh-format
 msgid "Shell"
 msgstr "Bejelentkezési parancsértelmező"
 
-#: usersetup:207 usersetup:674
+#: usersetup:207 usersetup:679
 #, sh-format
 msgid "Other groups"
 msgstr "Egyéb csoportok"
 
-#: usersetup:208 usersetup:682
+#: usersetup:208 usersetup:687
 #, sh-format
 msgid "Expiry"
 msgstr "Lejárat"
 
-#: usersetup:209 usersetup:690
+#: usersetup:209 usersetup:695
 #, sh-format
 msgid "Office"
 msgstr "Munkahely"
 
-#: usersetup:210 usersetup:591 usersetup:694
+#: usersetup:210 usersetup:596 usersetup:699
 #, sh-format
 msgid "Work phone"
 msgstr "Munkahelyi telefon"
 
-#: usersetup:211 usersetup:610 usersetup:698
+#: usersetup:211 usersetup:615 usersetup:703
 #, sh-format
 msgid "Home phone"
 msgstr "Otthoni telefon"
@@ -252,13 +252,13 @@ msgstr "Nincs fiók a csoportban"
 
 #: usersetup:265
 #, sh-format
-msgid "An account name cannot contain a space, please correct it..."
-msgstr "A fióknév nem tartalmazhat szóközt, javítsa ki..."
+msgid "An account name cannot begin with a dash, please correct it..."
+msgstr "A fióknév nem kezdődhet kötőjellel, javítsa ki..."
 
 #: usersetup:267
 #, sh-format
-msgid "The account name $user already exists, please choose another name..."
-msgstr "A(z) $user fióknév már létezik, válasszon másik nevet..."
+msgid "An account name cannot contain a space, please correct it..."
+msgstr "A fióknév nem tartalmazhat szóközt, javítsa ki..."
 
 #: usersetup:269
 #, sh-format
@@ -281,49 +281,63 @@ msgstr "A fióknévben nem lehet nagybetű, javítsa ki..."
 msgid "An account name cannot contain punctuation marks, please correct it..."
 msgstr "A fióknév nem tartalmazhat írásjeleket, javítsa ki..."
 
-#: usersetup:288
+#: usersetup:278
+#, sh-format
+msgid ""
+"An account name can only contain lowercase latin letters, numbers, dashes "
+"and underscores, please correct it..."
+msgstr ""
+"A fióknév csak latin kisbetűket, számokat, kötőjeleket és aláhúzásjeleket "
+"tartalmazhat, javítsa ki..."
+
+#: usersetup:280
+#, sh-format
+msgid "The account name $user already exists, please choose another name..."
+msgstr "A(z) $user fióknév már létezik, válasszon másik nevet..."
+
+#: usersetup:293
 #, sh-format
 msgid "Enter the new account name..."
 msgstr "Adja meg az új fióknevet..."
 
-#: usersetup:299 usersetup:334 usersetup:400 usersetup:418
+#: usersetup:304 usersetup:339 usersetup:405 usersetup:423
 #, sh-format
 msgid "Failed to modify account"
 msgstr "A fiók módosítása meghiúsult"
 
-#: usersetup:323
+#: usersetup:328
 #, sh-format
 msgid "Failed to create account"
 msgstr "A fiók létrehozása meghiúsult"
 
-#: usersetup:344
+#: usersetup:349
 #, sh-format
 msgid "Group membership"
 msgstr "Csoporttagság"
 
-#: usersetup:345 usersetup:393 usersetup:430 usersetup:455 usersetup:485
-#: usersetup:554 usersetup:573 usersetup:592 usersetup:611 usersetup:632
+#: usersetup:350 usersetup:398 usersetup:435 usersetup:460 usersetup:490
+#: usersetup:559 usersetup:578 usersetup:597 usersetup:616 usersetup:637
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: usersetup:348
+#: usersetup:353
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "Adja meg a fiók elsődleges csoportját"
 
-#: usersetup:362 usersetup:735 usersetup:756 usersetup:765 usersetup:775
-#: usersetup:833 usersetup:843
+#: usersetup:367 usersetup:740 usersetup:761 usersetup:770 usersetup:780
+#: usersetup:838 usersetup:848
 #, sh-format
 msgid "Warning"
 msgstr "Figyelmeztetés"
 
-#: usersetup:395
+#: usersetup:400
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "Adja meg a fiók felhasználói könyvtárát"
 
-#: usersetup:404
+#: usersetup:409
 #, sh-format
 msgid ""
 "The home directory was changed, but no files were moved and file ownership "
@@ -332,47 +346,47 @@ msgstr ""
 "A felhasználói könyvtár megváltozott, de a fájlok nem lettek átmozgatva, és "
 "a tulajdonosuk sem módosult."
 
-#: usersetup:433
+#: usersetup:438
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "Adja meg a fiók bejelentkezési parancsértelmezőjét"
 
-#: usersetup:454
+#: usersetup:459
 #, sh-format
 msgid "Additional group membership"
 msgstr "További csoporttagság"
 
-#: usersetup:457
+#: usersetup:462
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "Adjon további csoportokat a listához..."
 
-#: usersetup:484
+#: usersetup:489
 #, sh-format
 msgid "Expiry date"
 msgstr "Lejárati idő"
 
-#: usersetup:486
+#: usersetup:491
 #, sh-format
 msgid "Never"
 msgstr "Soha"
 
-#: usersetup:489
+#: usersetup:494
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "Adja meg a fiók lejárati idejét..."
 
-#: usersetup:522
+#: usersetup:527
 #, sh-format
 msgid "Enter password for account"
 msgstr "Adja meg a fiók jelszavát"
 
-#: usersetup:523
+#: usersetup:528
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "A jelszavak nem egyeznek, próbálja újra..."
 
-#: usersetup:526
+#: usersetup:531
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
@@ -380,97 +394,97 @@ msgstr ""
 "A jelszó túl rövid (minimum ${minlength} karakter szükséges), válasszon "
 "másikat..."
 
-#: usersetup:529
+#: usersetup:534
 #, sh-format
 msgid "Enter password again for account"
 msgstr "Adja meg ismét a fiók jelszavát"
 
-#: usersetup:537
+#: usersetup:542
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "A fiók jelszavának beállítása meghiúsult"
 
-#: usersetup:556
+#: usersetup:561
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Adja meg a felhasználó teljes nevét"
 
-#: usersetup:572
+#: usersetup:577
 #, sh-format
 msgid "Office information"
 msgstr "Munkahelyi információ"
 
-#: usersetup:575
+#: usersetup:580
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Adja meg a felhasználó munkahelyi információit"
 
-#: usersetup:594
+#: usersetup:599
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Adja meg a felhasználó munkahelyi telefonszámát"
 
-#: usersetup:613
+#: usersetup:618
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Adja meg a felhasználó otthoni telefonszámát"
 
-#: usersetup:634
+#: usersetup:639
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Adja meg az új csoport nevét"
 
-#: usersetup:639
+#: usersetup:644
 #, sh-format
 msgid "Failed to rename group"
 msgstr "A csoport átnevezése meghiúsult"
 
-#: usersetup:644
+#: usersetup:649
 #, sh-format
 msgid "Failed to create group"
 msgstr "A csoport létrehozása meghiúsult"
 
-#: usersetup:765
+#: usersetup:770
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "Nem lehet törölni a fiókot"
 
-#: usersetup:767
+#: usersetup:772
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Felhasználó törlésének megerősítése"
 
-#: usersetup:769 usersetup:837
+#: usersetup:774 usersetup:842
 #, sh-format
 msgid "Cancel"
 msgstr "Mégsem"
 
-#: usersetup:771
+#: usersetup:776
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Valóban törölni szeretné ezt a felhasználót: $user?"
 
-#: usersetup:775
+#: usersetup:780
 #, sh-format
 msgid "Failed to delete account"
 msgstr "A fiók törlése meghiúsult"
 
-#: usersetup:833
+#: usersetup:838
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Nem lehet törölni a csoportot"
 
-#: usersetup:835
+#: usersetup:840
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Csoport törlésének megerősítése"
 
-#: usersetup:839
+#: usersetup:844
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Valóban törölni szeretné ezt a csoportot: $group?"
 
-#: usersetup:843
+#: usersetup:848
 #, sh-format
 msgid "Failed to delete group"
 msgstr "A csoport törlése meghiúsult"

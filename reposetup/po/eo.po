@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2026-12-23 14:31+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -22,22 +22,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Vi bezonas ĉefuzantajn rajtojn por ruli ĉi tion"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "Elektu deponejan spegulon"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "Elekti"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "Nuligi"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -48,7 +48,7 @@ msgstr ""
 "de la spegulo estas montrata dekstre. Via elekto estos aplikita al la "
 "dosieroj /etc/slapt-get/slapt-getrc kaj /etc/slapt-get/slapt-srcrc:"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -57,77 +57,77 @@ msgstr ""
 "AVERTO: Ĉiuj ŝanĝoj, kiujn vi permane faris en la SOURCE-linioj de tiuj "
 "dosieroj, perdiĝos!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "Ĉu ĝisdatigi la pakaĵajn kaŝmemorojn?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "Ĝisdatigi"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "Ne ĝisdatigi"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "Ĉu vi volas nun ĝisdatigi la kaŝmemorojn de pakaĵoj kaj SlackBuild-oj?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "UZADO:"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "spegulo"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPCIOJ:"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "Permane indiki deponejan spegulon"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "Uzi la lokan liston de speguloj kaj ne elŝuti novan"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "Ne ĝisdatigi la pakaĵajn kaŝmemorojn kaj ne demandi pri tio"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "Montri la nun elektitan spegulon"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "Ĉi tiu helpmesaĝo"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ERARO: Tro da argumentoj"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "Aktualigas la liston de speguloj el"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "Ne eblis akiri la liston de speguloj"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2020-06-16 15:58+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -24,27 +24,27 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
-#: servicesetup:59
+#: servicesetup:60
 #, sh-format
 msgid "Startup services"
 msgstr "आरंभीकरण सेवाएँ"
 
-#: servicesetup:60
+#: servicesetup:61
 #, sh-format
 msgid "OK"
 msgstr "ठीक है"
 
-#: servicesetup:61
+#: servicesetup:62
 #, sh-format
 msgid "Exit"
 msgstr "बंद करें"
 
-#: servicesetup:64
+#: servicesetup:65
 #, sh-format
 msgid "The selected services will be started at boot time:"
 msgstr "चयनित सेवाएँ सिस्टम आरंभ पर चालू की जाएँगी :"
 
-#: servicesetup:73
+#: servicesetup:74
 #, sh-format
 msgid "The $service service"
 msgstr "$service सेवा"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:18+0200\n"
 "PO-Revision-Date: 2020-06-26 13:47+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -24,22 +24,22 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "इस हेतु रूट उपयोक्ता विशेषाधिकार होना आवश्यक है"
 
-#: reposetup:147
+#: reposetup:150
 #, sh-format
 msgid "Select repository mirror"
 msgstr "पैकेज-संग्रह हेतु सर्वर-मिरर चुनें"
 
-#: reposetup:149
+#: reposetup:152
 #, sh-format
 msgid "Select"
 msgstr "चुनें"
 
-#: reposetup:150
+#: reposetup:153
 #, sh-format
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "Please select your preferred repository mirror. The country code of where "
@@ -50,7 +50,7 @@ msgstr ""
 "दायीं ओर है। चयन /etc/slapt-get/slapt-getrc व /etc/slapt-get/slapt-srcrc फ़ाइलों "
 "पर लागू होगा :"
 
-#: reposetup:152
+#: reposetup:155
 #, sh-format
 msgid ""
 "WARNING: Any changes you have manually made in the SOURCE lines of those "
@@ -58,77 +58,77 @@ msgid ""
 msgstr ""
 "चेतावनी : इन फ़ाइलों की SOURCE पंक्तियों में मैनुअल रूप से किए गए बदलाव नष्ट हो जाएँगे!"
 
-#: reposetup:166
+#: reposetup:169
 #, sh-format
 msgid "Update package caches?"
 msgstr "पैकेज कैश अपडेट करें?"
 
-#: reposetup:167
+#: reposetup:170
 #, sh-format
 msgid "Update"
 msgstr "अपडेट करें"
 
-#: reposetup:168
+#: reposetup:171
 #, sh-format
 msgid "Do not update"
 msgstr "अपडेट न करें"
 
-#: reposetup:169
+#: reposetup:172
 #, sh-format
 msgid "Would you like to update the package and SlackBuild caches now?"
 msgstr "क्या आप पैकेज व स्लैकबिल्ड कैश अभी अपडेट करना चाहते हैं?"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "USAGE:"
 msgstr "उपयोग :"
 
-#: reposetup:231
+#: reposetup:234
 #, sh-format
 msgid "mirror"
 msgstr "सर्वर-मिरर"
 
-#: reposetup:233
+#: reposetup:236
 #, sh-format
 msgid "OPTIONS:"
 msgstr "विकल्प :"
 
-#: reposetup:234
+#: reposetup:237
 #, sh-format
 msgid "Specify a repository mirror manually"
 msgstr "पैकेज-संग्रह हेतु सर्वर-मिरर मैनुअल रूप से निर्दिष्ट करें"
 
-#: reposetup:235
+#: reposetup:238
 #, sh-format
 msgid "Use local mirror list and do not download a new one"
 msgstr "लोकल सर्वर-मिरर सूची उपयोग करें व नई डाउनलोड न करें"
 
-#: reposetup:236
+#: reposetup:239
 #, sh-format
 msgid "Do not update/ask for updating the package caches"
 msgstr "पैकेज कैश अपडेट न करें/ न ही अपडेट करने हेतु पूछें"
 
-#: reposetup:237
+#: reposetup:240
 #, sh-format
 msgid "Print currently selected mirror"
 msgstr "वर्तमान चयनित सर्वर-मिरर दिखाएँ"
 
-#: reposetup:238
+#: reposetup:241
 #, sh-format
 msgid "This help message"
 msgstr "यह सहायता संदेश"
 
-#: reposetup:292
+#: reposetup:295
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "त्रूटि : अनावश्यक मानदंड"
 
-#: reposetup:315 reposetup:336
+#: reposetup:322 reposetup:343
 #, sh-format
 msgid "Refreshing mirror list from"
 msgstr "यहाँ से सर्वर-मिरर सूची रिफ्रेश हो रही है"
 
-#: reposetup:322 reposetup:344
+#: reposetup:329 reposetup:351
 #, sh-format
 msgid "Getting mirror list failed"
 msgstr "सर्वर-मिरर सूची प्राप्त करना विफल रहा"
