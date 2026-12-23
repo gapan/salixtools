@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:07+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,31 +17,41 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
 msgid "-s"
 msgstr ""
 
-#: localesetup:88
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr ""
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr ""
+
+#: localesetup:118
 #, sh-format
 msgid "System language configuration"
 msgstr ""
 
-#: localesetup:90
+#: localesetup:120
 #, sh-format
 msgid "OK"
 msgstr ""
 
-#: localesetup:91
+#: localesetup:121
 #, sh-format
 msgid "Exit"
 msgstr ""
 
-#: localesetup:93
+#: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr ""
 
-#: localesetup:94
+#: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr ""
