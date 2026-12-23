@@ -788,12 +788,13 @@ while [ "1" = "1" ] ; do
               group=""
               showgroups
                 if [ "$group" ]; then
+                  selectedgroup="$group"
                   while [ "1" = "1" ] ; do
                     user=""
+                    group="$selectedgroup" # modifyuser changes $group
                     showgroupmembers
                     if [ "$user" ]; then
-                      getsysteminfo
-                      showuserinfo
+                      modifyuser
                     else
                       break
                     fi
