@@ -42,6 +42,10 @@ fi
 
 if [ ! -z $1 ]; then
 	newlocale="$1"
+	# use the utf8 equivalent of locales with other encodings
+	if ! is_utf8 "$newlocale" && is_utf8 "${newlocale%%[.@]*}.utf8"; then
+		newlocale="${newlocale%%[.@]*}.utf8"
+	fi
 	if is_utf8 "$newlocale"; then
 		locale="$newlocale"
 		eval_gettext "Setting locale to $locale"
