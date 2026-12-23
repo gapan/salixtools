@@ -14,7 +14,7 @@ export TEXTDOMAINDIR="/usr/share/locale"
 . gettext.sh
 
 # check for root privileges
-if [ "$UID" != "0" ]; then
+if [ "$(id -u)" != "0" ]; then
 	echo "`eval_gettext 'You need root privileges to run this'`"
 	exit 1
 fi

@@ -21,7 +21,7 @@ actionname=$1
 servicename=$2
 
 check_for_root(){
-if [ "$UID" != "0" ]; then
+if [ "$(id -u)" != "0" ]; then
 	echo "`eval_gettext 'This action requires root privileges.'`"
 	exit 1
 fi
