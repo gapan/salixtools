@@ -73,12 +73,14 @@ fi
 
 # probe for available locales
 # modified to includes all UTF-8 encoded locales - Didier
+# long locale names are truncated, so use the name of the directory instead
 list=$(locale -avc|LC_CTYPE=C sed -n '
 /^locale:/H
 /title |/H
 /^  codeset | /{
 	/UTF-8/{
 		g
+		s/^\nlocale: [^\n]*directory: [^\n]*\/\([^\n]*\)/\nlocale: \1 /
 		s/\nlocale: \([^ ]*\)[^|]\{1,\}| \([^\n]\{1,\}\).*/"\1" "\2" \\/
 		s/[lL]anguage //
 		s/[lL]ocale //
