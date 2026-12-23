@@ -267,9 +267,10 @@ hwclockmenu(){
 	"`eval_gettext 'No'`" "`eval_gettext 'Hardware clock is set to local time'`" \
 	"`eval_gettext 'Yes'`" "`eval_gettext 'Hardware clock is set to UTC'`" )
    
-	if [[ $answer = "Yes" ]]; then
+	# dialog returns the translated labels
+	if [[ $answer = "`eval_gettext 'Yes'`" ]]; then
 			writeconf "UTC"
-	elif [[ $answer = "No" ]]; then
+	elif [[ $answer = "`eval_gettext 'No'`" ]]; then
 			writeconf "localtime"
 	fi
 }
