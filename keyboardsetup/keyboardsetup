@@ -345,9 +345,9 @@ applykeyboard(){
 	fi
 
 	if [ $applynow -eq 1 ]; then
-		/usr/bin/loadkeys -u $keymap 1>&2 2>/dev/null
+		/usr/bin/loadkeys -u $keymap >/dev/null 2>&1
 		[[ $DISPLAY ]] && [ -x /usr/bin/setxkbmap ] && \
-		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "" -option "$xkboptions" 1>&2 2>/dev/null
+		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "" -option "$xkboptions" >/dev/null 2>&1
 	fi
 	# Create rc.keymap if it does not exist
 	if [ ! -e /etc/rc.d/rc.keymap ] ; then
