@@ -56,6 +56,7 @@ blacklist(){
 
 dialogscript="${dialog} \
 --stdout \
+--separate-output \
 --title \"`eval_gettext 'Startup services'`\" \
 --ok-label \"`eval_gettext 'OK'`\" \
 --cancel-label \"`eval_gettext 'Exit'`\" \
@@ -76,20 +77,29 @@ done
 
 # Execute the dialog script
 reply=$(eval "$dialogscript")
+status=$?
 
-if [ "$reply" ]; then
+# Only apply changes if OK was pressed. The reply can't be used to tell, because
+# it's also empty when everything is deselected.
+if [ $status -eq 0 ]; then
   for service in $servicelist ; do
-    if [ "$(echo $reply | grep -w $service)" ] ; then
-      chmod 755 $rcdir/rc.$service 1>&2 2>/dev/null
+    wasenabled="$(checkstatus $service)"
+    # the reply has one service per line, match the whole line
+    if echo "$reply" | grep -Fxq -e "$service" ; then
+      chmod 755 $rcdir/rc.$service >/dev/null 2>&1
       if [ "$1" != "passive" ]; then
-        if [ ! "$(getdaemon $service)" ]; then
-			/bin/sh $rcdir/rc.$service start 1>&2 2>/dev/null &
-		fi
+        # only start services that were previously off and are not running
+        if [ "$wasenabled" = "off" ] && [ ! "$(getdaemon $service)" ]; then
+          /bin/sh $rcdir/rc.$service start >/dev/null 2>&1 &
+        fi
       fi
     else
-      chmod 644 $rcdir/rc.$service 1>&2 2>/dev/null
+      chmod 644 $rcdir/rc.$service >/dev/null 2>&1
       if [ "$1" != "passive" ]; then
-		/bin/sh $rcdir/rc.$service stop 1>&2 2>/dev/null &
+        # leave services that were already off and are not running alone
+        if [ "$wasenabled" = "on" ] || [ "$(getdaemon $service)" ]; then
+          /bin/sh $rcdir/rc.$service stop >/dev/null 2>&1 &
+        fi
       fi
     fi
   done
