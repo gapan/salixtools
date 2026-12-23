@@ -18,14 +18,16 @@ update-all - a script that updates several parts of a linux system
 
 = DESCRIPTION =
 
-**update-all** is a scripts that runs the following maintenance tasks:
+**update-all** is a script that runs the following maintenance tasks:
 - updates shared library links
-- updates X font indeces
+- updates X font indexes
 - updates existing icon cache files
 - updates desktop database
 - updates mime-database
 - updates GTK+/GDK/pango files
+- updates GIO modules cache
 - compiles glib schemas
+- updates CA certificates
 
 
 **update-all** is part of the **salixtools** package.
@@ -41,4 +43,5 @@ update-all - a script that updates several parts of a linux system
 
 
 **ldconfig**(8), **fc-cache**(1), **update-desktop-database**(1),
-**update-mime-database**(1), **glib-compile-schemas**(1)
+**update-mime-database**(1), **gio-querymodules**(1),
+**glib-compile-schemas**(1), **update-ca-certificates**(8)

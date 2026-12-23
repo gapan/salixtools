@@ -6,9 +6,10 @@ if [ "$UID" != "0" ]; then
   exit 1
 fi
 
-# Update all the shared library links:
+# Update all the shared library links. This has to finish before anything
+# else runs, as some of the following tools load modules:
 if [ -x /sbin/ldconfig ]; then
-  /sbin/ldconfig &
+  /sbin/ldconfig
 fi
 
 # Update the X font indexes:
@@ -17,10 +18,10 @@ if [ -x /usr/bin/fc-cache ]; then
 fi
 
 # Update any existing icon cache files:
-if find /usr/share/icons -maxdepth 2 2> /dev/null | grep -q icon-theme.cache ; then
+if [ -x /usr/bin/gtk-update-icon-cache ] && find /usr/share/icons -maxdepth 2 2> /dev/null | grep -q icon-theme.cache ; then
   for theme_dir in /usr/share/icons/* ; do
-    if [ -r ${theme_dir}/icon-theme.cache ]; then
-      /usr/bin/gtk-update-icon-cache -t -f ${theme_dir} 1> /dev/null 2> /dev/null &
+    if [ -r "${theme_dir}/icon-theme.cache" ]; then
+      /usr/bin/gtk-update-icon-cache -t -f "${theme_dir}" 1> /dev/null 2> /dev/null &
     fi
   done
   # This would be a large file and probably shouldn't be there.
@@ -51,6 +52,16 @@ if [ -x /usr/bin/update-pango-querymodules ]; then
   /usr/bin/update-pango-querymodules
 fi
 
+# GIO modules. Only the native directory is updated, because on multilib
+# systems the 64-bit tool can't load the 32-bit modules:
+if [ -x /usr/bin/gio-querymodules ]; then
+  if [ -d /usr/lib64/gio/modules ]; then
+    /usr/bin/gio-querymodules /usr/lib64/gio/modules
+  elif [ -d /usr/lib/gio/modules ]; then
+    /usr/bin/gio-querymodules /usr/lib/gio/modules
+  fi
+fi
+
 # glib schemas
 if [ -x /usr/bin/glib-compile-schemas ]; then
   /usr/bin/glib-compile-schemas /usr/share/glib-2.0/schemas > /dev/null 2>&1
@@ -60,3 +71,6 @@ fi
 if [ -x /usr/sbin/update-ca-certificates ]; then
   /usr/sbin/update-ca-certificates --fresh 1> /dev/null 2> /dev/null
 fi
+
+# Wait for all background jobs to finish:
+wait
