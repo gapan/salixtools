@@ -396,26 +396,28 @@ cidr2mask() {
 # This checks IPv4 address syntax.
 # usage: syntax_check_v4 ADDRESS #-OF-EXPECTED-SEGMENTS (up to 4)
 # example: syntax_check_v4 123.22.43.1 4
-# returns: 0=found correct  1=too many fields  2=non numeric field found
+# returns: 0=found correct  1=too many fields  2=invalid field found
 syntax_check_v4() {
   RET_CODE=0
   SCRATCH=$1
-  SCRATCH=`echo $SCRATCH | tr "." "/"`
+  SCRATCH=`echo "$SCRATCH" | tr "." "/"`
   INDEX=$2
   while [ ! "$INDEX" = "0" ]; do
     # OK, so I'm a LISP-head :^)
-    FIELD=`basename $SCRATCH`
-    SCRATCH=`dirname $SCRATCH`
-    if expr $FIELD + 1 1> /dev/null 2> /dev/null; then
-      true
-    else
-      RET_CODE=2; # non-numeric field
+    FIELD=`basename -- "$SCRATCH"`
+    SCRATCH=`dirname -- "$SCRATCH"`
+    if [[ ! "$FIELD" =~ ^[0-9]{1,3}$ ]] || ((10#$FIELD > 255)); then
+      RET_CODE=2; # non-numeric or out of range field
     fi
     INDEX=`expr $INDEX - 1`
   done
   if [ ! "$SCRATCH" = "." ]; then
     RET_CODE=1; # too many arguments
   fi
+  # basename and dirname ignore empty fields, so look for them here
+  case "$1" in
+    *..*|*.|*/*) RET_CODE=2 ;;
+  esac
   if [ "$3" = "WARN" -a ! "$RET_CODE" = "0" ]; then
     ArG1=$1
     ArG2=$2
