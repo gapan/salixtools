@@ -933,7 +933,10 @@ nameserver?"`" 5 80
 elif [ "$LOOPBACK" = "yes" ]; then
   IPADDRS=(127.0.0.1/8)
   IP6ADDRS=(::1/128)
-  VLAN=""
+  # DHCP also sets LOOPBACK, but it can be used over a VLAN.
+  if [ ! "$USE_DHCP" = "yes" -a ! "$USE_DHCP6" = "yes" ]; then
+    VLAN=""
+  fi
 fi
 
 # Check for existing network driver:
