@@ -454,6 +454,94 @@ syntax_check_v6() {
   return 1
 }
 
+# This checks (and normalizes) all the entries in IPADDRS.
+check_ipaddrs() {
+  for ((I=0; I < ${#IPADDRS[@]}; I++)); do
+    IP="${IPADDRS[$I]%/*}"
+    MASK="${IPADDRS[$I]#*/}"
+    if [ "$IP" = "" ]; then
+      dialog --title "`gettext "NO IPv4 ADDRESSES"`" --ok-button "`gettext "Back"`" --msgbox \
+          "`gettext "No IP specified in entry:"` ${IPADDRS[$I]}." 5 55
+      if [ "$?" = "255" ]; then
+        exit
+      fi
+      return 1
+    fi
+    syntax_check_v4 "$IP" 4 WARN || return 1
+    if [ "$MASK" = "" ] || [ "$IP" = "$MASK" ]; then
+      IPADDRS[$I]="$IP/24"
+      MASK="24"
+    fi
+    if [[ ! "$MASK" =~ ^[0-9]{1,3}$ ]] || ((10#$MASK <= 0)) || ((10#$MASK > 32)); then
+      dialog --title "`gettext "INVALID NETMASK"`" --msgbox \
+"`gettext "Invalid netmask specified for entry:"` ${IPADDRS[$I]}.
+`gettext "Valid netmasks will be in the range 1-32."`" 6 65
+      if [ "$?" = "255" ]; then
+        exit
+      fi
+      return 1
+    fi
+    # Drop any leading zeros
+    IPADDRS[$I]="$IP/$((10#$MASK))"
+  done
+  return 0
+}
+
+# This checks (and normalizes) all the entries in IP6ADDRS.
+check_ip6addrs() {
+  for ((I=0; I < ${#IP6ADDRS[@]}; I++)); do
+    IP="${IP6ADDRS[$I]%/*}"
+    PREFIX="${IP6ADDRS[$I]#*/}"
+    if [ "$IP" = "" ]; then
+      dialog --title "`gettext "NO IPv6 ADDRESSES"`" --ok-button "`gettext "Back"`" --msgbox \
+          "`gettext "No IP specified in entry:"` ${IP6ADDRS[$I]}." 5 60
+      if [ "$?" = "255" ]; then
+        exit
+      fi
+      return 1
+    fi
+    syntax_check_v6 "$IP" || return 1
+    if [ "$PREFIX" = "" ] || [ "$IP" == "$PREFIX" ]; then
+      IP6ADDRS[$I]="$IP/64"
+      PREFIX="64"
+    fi
+    if [[ ! "$PREFIX" =~ ^[0-9]{1,3}$ ]] || ((10#$PREFIX <= 0)) || ((10#$PREFIX > 128)); then
+      dialog --title "`gettext "INVALID PREFIX"`" --msgbox \
+"`gettext "Invalid prefix specified for entry:"` ${IP6ADDRS[$I]}.
+`gettext "Valid prefixes will be in the range 1-128."`" 6 70
+      if [ "$?" = "255" ]; then
+        exit
+      fi
+      return 1
+    fi
+    # Drop any leading zeros
+    IP6ADDRS[$I]="$IP/$((10#$PREFIX))"
+  done
+  return 0
+}
+
+# This checks that VLAN is a valid VLAN ID.
+check_vlan() {
+  if [[ ! "$VLAN" =~ ^[0-9]{1,4}$ ]] || ((10#$VLAN < 1)) || ((10#$VLAN > 4094)); then
+    dialog --title "`gettext "VLAN ID"`" --ok-button "`gettext "Back"`" --msgbox \
+        "`gettext "That doesn't appear to be a valid VLAN ID."`" 5 46
+    if [ "$?" = "255" ]; then
+      exit
+    fi
+    return 1
+  fi
+  return 0
+}
+
+# This checks the syntax of an IPv4 or IPv6 nameserver address.
+check_nameserver() {
+  if [[ "$1" =~ : ]]; then
+    syntax_check_v6 "$1"
+  else
+    syntax_check_v4 "$1" 4 WARN
+  fi
+}
+
 TMP=/var/log/setup/tmp
 if [ ! -d $TMP ]; then
  mkdir -p $TMP
@@ -549,17 +637,9 @@ else
     else
       VLAN="$(cat $TMP/reply)"
       echo "$VLAN" >$TMP/SeTVLAN
-      if [[ ! "$VLAN" =~ ^[0-9]{1,4}$ ]] || ((10#$VLAN < 1)) || ((10#$VLAN > 4094)); then
-        dialog --title "`gettext "VLAN ID"`" --ok-button "`gettext "Back"`" --msgbox \
-            "`gettext "That doesn't appear to be a valid VLAN ID."`" 5 46
-        if [ "$?" = "255" ]; then
-          exit
-        fi
-        continue
-      else
-        rm -f $TMP/SeTVLAN
-        break
-      fi
+      check_vlan || continue
+      rm -f $TMP/SeTVLAN
+      break
     fi
   done
 fi
@@ -693,37 +773,7 @@ if [ "$LOOPBACK" = "no" -a ! "$USE_DHCP" = "yes" -a ! "$USE_SLAAC" = "yes" ]; th
       if [ "${IPADDRS[*]}" = "" ]; then
         break
       fi
-      for ((I=0; I < ${#IPADDRS[@]}; I++)); do
-        IP="${IPADDRS[$I]%/*}"
-        MASK="${IPADDRS[$I]#*/}"
-        if [ "$IP" = "" ]; then
-          dialog --title "`gettext "NO IPv4 ADDRESSES"`" --ok-button "`gettext "Back"`" --msgbox \
-              "`gettext "No IP specified in entry:"` ${IPADDRS[$I]}." 5 55
-          if [ "$?" = "255" ]; then
-            rm -f $TMP/SeTIPSv4
-            exit
-          fi
-          continue 2
-        fi
-        syntax_check_v4 "$IP" 4 WARN || continue 2
-        if [ "$MASK" = "" ] || [ "$IP" = "$MASK" ]; then
-          IPADDRS[$I]="$IP/24"
-          MASK="24"
-        fi
-        if [[ ! "$MASK" =~ ^[0-9]{1,3}$ ]] || ((10#$MASK <= 0)) || ((10#$MASK > 32)); then
-          dialog --title "`gettext "INVALID NETMASK"`" --msgbox \
-"`gettext "Invalid netmask specified for entry:"` ${IPADDRS[$I]}.
-`gettext "Valid netmasks will be in the range 1-32."`" 6 65
-          if [ "$?" = "255" ]; then
-            rm -f $TMP/SeTIPSv4
-            exit
-          fi
-          echo "${IPADDRS[@]}" >$TMP/SeTIPSv4
-          continue 2
-        fi
-        # Drop any leading zeros
-        IPADDRS[$I]="$IP/$((10#$MASK))"
-      done
+      check_ipaddrs || continue
       rm -f $TMP/SeTIPSv4
       break
     done
@@ -791,37 +841,7 @@ if [ "$LOOPBACK" = "no" -a ! "$USE_DHCP" = "yes" -a ! "$USE_SLAAC" = "yes" ]; th
       if [ "${IP6ADDRS[*]}" = "" ]; then
         break
       fi
-      for ((I=0; I < ${#IP6ADDRS[@]}; I++)); do
-        IP="${IP6ADDRS[$I]%/*}"
-        PREFIX="${IP6ADDRS[$I]#*/}"
-        if [ "$IP" = "" ]; then
-          dialog --title "`gettext "NO IPv6 ADDRESSES"`" --ok-button "`gettext "Back"`" --msgbox \
-              "`gettext "No IP specified in entry:"` ${IP6ADDRS[$I]}." 5 60
-          if [ "$?" = "255" ]; then
-            rm -f $TMP/SeTIPSv6
-            exit
-          fi
-          continue 2
-        fi
-        syntax_check_v6 "$IP" || continue 2
-        if [ "$PREFIX" = "" ] || [ "$IP" == "$PREFIX" ]; then
-          IP6ADDRS[$I]="$IP/64"
-          PREFIX="64"
-        fi
-        if [[ ! "$PREFIX" =~ ^[0-9]{1,3}$ ]] || ((10#$PREFIX <= 0)) || ((10#$PREFIX > 128)); then
-          dialog --title "`gettext "INVALID PREFIX"`" --msgbox \
-"`gettext "Invalid prefix specified for entry:"` ${IP6ADDRS[$I]}.
-`gettext "Valid prefixes will be in the range 1-128."`" 6 70
-          if [ "$?" = "255" ]; then
-            rm -f $TMP/SeTIPSv6
-            exit
-          fi
-          echo "${IP6ADDRS[@]}" >$TMP/SeTIPSv6
-          continue 2
-        fi
-        # Drop any leading zeros
-        IP6ADDRS[$I]="$IP/$((10#$PREFIX))"
-      done
+      check_ip6addrs || continue
       rm -f $TMP/SeTIPSv6
       break
     done
@@ -917,20 +937,10 @@ nameserver?"`" 5 80
    else
      NAMESERVER="`cat $TMP/SeTns`"
      rm -f $TMP/SeTns
-     if [[ "$NAMESERVER" =~ ^.*:.*$ ]]; then
-       syntax_check_v6 "$NAMESERVER"
-       if [ ! $? = 0 ]; then
-         DNSDEFAULT="$NAMESERVER"
-         NAMESERVER=""
-         continue
-       fi
-     else
-       syntax_check_v4 "$NAMESERVER" 4 WARN
-       if [ ! $? = 0 ]; then
-         DNSDEFAULT="$NAMESERVER"
-         NAMESERVER=""
-         continue
-       fi
+     if ! check_nameserver "$NAMESERVER"; then
+       DNSDEFAULT="$NAMESERVER"
+       NAMESERVER=""
+       continue
      fi
      break
    fi
@@ -1077,21 +1087,33 @@ can do that now using 'Edit' (or reconfigure later using 'netsetup')."`" \
       FIELD=`cat $TMP/tempmsg | cut -f 1 -d : | cut -f 2- -d ' '`
       NEWVAL=`cat $TMP/tempmsg | cut -f 2- -d : | cut -f 2- -d ' '`
       if [ "$FIELD" = "`gettext "Hostname"`" ]; then
-        HOSTNM=$NEWVAL
+        HOSTNM=${NEWVAL:-$HOSTNM}
       elif [ "$FIELD" = "`gettext "Domain Name"`" ]; then
-        DOMAIN=$NEWVAL
+        DOMAIN=${NEWVAL:-$DOMAIN}
       elif [ "$FIELD" = "`gettext "VLAN ID"`" ]; then
+        OLDVAL=$VLAN
         VLAN=$NEWVAL
+        [ "$VLAN" = "" ] || check_vlan || VLAN=$OLDVAL
       elif [ "$FIELD" = "`gettext "IPv4 Addresses"`" ]; then
+        OLDVAL="${IPADDRS[*]}"
         IPADDRS=( $NEWVAL )
+        check_ipaddrs || IPADDRS=( $OLDVAL )
       elif [ "$FIELD" = "`gettext "IPv4 Gateway"`" ]; then
-        GATEWAY=$NEWVAL
+        if [ "$NEWVAL" = "" ] || syntax_check_v4 "$NEWVAL" 4 WARN; then
+          GATEWAY=$NEWVAL
+        fi
       elif [ "$FIELD" = "`gettext "IPv6 Addresses"`" ]; then
+        OLDVAL="${IP6ADDRS[*]}"
         IP6ADDRS=( $NEWVAL )
+        check_ip6addrs || IP6ADDRS=( $OLDVAL )
       elif [ "$FIELD" = "`gettext "IPv6 Gateway"`" ]; then
-        GATEWAY6=$NEWVAL
+        if [ "$NEWVAL" = "" ] || syntax_check_v6 "$NEWVAL"; then
+          GATEWAY6=$NEWVAL
+        fi
       elif [ "$FIELD" = "`gettext "Nameserver"`" ]; then
-        NAMESERVER=$NEWVAL
+        if [ "$NEWVAL" = "" ] || check_nameserver "$NEWVAL"; then
+          NAMESERVER=$NEWVAL
+        fi
       fi
     elif [ "$RETVAL" = "255" ]; then
       exit
