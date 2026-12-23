@@ -253,6 +253,26 @@ fi
 
 
 ###############################################
+# Check if $user is a valid name for a new account. Sets $message to "ok" or to
+# the reason it is not valid
+checkusername() {
+  message="ok"
+  if [ "$( echo "$user" | grep " " )" ]; then
+    message="`eval_gettext 'An account name cannot contain a space, please correct it...'`  "
+  elif [ "$(grep -e "^$user:.*$" $pwfile )" ]; then
+    message="`eval_gettext 'The account name $user already exists, please choose another name...'`  "
+  elif [ ! "$user" ]; then
+    message="`eval_gettext 'The account name is empty, please correct it...'`  "
+  elif [ "$( echo $user | grep "^[0-9]" )" ]; then
+    message="`eval_gettext 'An account name cannot begin with a number, please correct it...'`  "
+  elif [ ! "$user" = "$(echo $user | tr A-Z a-z)" ]; then
+    message="`eval_gettext 'An account name cannot contain uppercase characters, please correct it...'`"
+  elif [ ! -z "$( echo $user | grep '\.' )" ]; then
+    message="`eval_gettext 'An account name cannot contain punctuation marks, please correct it...'`"
+  fi
+}
+
+###############################################
 # Set the account name or create the account if new name
 setusername() {
   unset GROUPS
@@ -266,22 +286,18 @@ setusername() {
   $user)
   [ ! "$user" ] && user="$current"
   if [ "$current" ]; then
-    usermod -l $user $current 2>/dev/null
-  else
-    message="ok"
-    if [ "$( echo "$user" | grep " " )" ]; then
-      message="`eval_gettext 'An account name cannot contain a space, please correct it...'`  "
-    elif [ "$(grep -e "^$user:.*$" $pwfile )" ]; then
-      message="`eval_gettext 'The account name $user already exists, please choose another name...'`  "
-    elif [ ! "$user" ]; then
-      message="`eval_gettext 'The account name is empty, please correct it...'`  "
-    elif [ "$( echo $user | grep "^[0-9]" )" ]; then
-      message="`eval_gettext 'An account name cannot begin with a number, please correct it...'`  "
-    elif [ ! "$user" = "$(echo $user | tr A-Z a-z)" ]; then
-      message="`eval_gettext 'An account name cannot contain uppercase characters, please correct it...'`"
-    elif [ ! -z "$( echo $user | grep '\.' )" ]; then
-      message="`eval_gettext 'An account name cannot contain punctuation marks, please correct it...'`"
+    if [ "$user" != "$current" ]; then
+      checkusername
+      if [ "$message" != "ok" ]; then
+        showerror "$message"
+        user="$current"
+      elif ! RES="$(usermod -l "$user" "$current" 2>&1)"; then
+        showerror "`eval_gettext 'Failed to modify account'` \"$current\"" "$RES"
+        user="$current"
+      fi
     fi
+  else
+    checkusername
     if [ "$message" = "ok" ]; then
       for membershipgroup in $(echo $useraddmembership | tr "," " ") ; do
         groupadd $membershipgroup 2>/dev/null
