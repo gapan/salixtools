@@ -43,6 +43,11 @@ set_line(){
 	fi
 }
 
+# write the encoding of a locale the same way as locale -a
+normalize(){
+	echo "$1" | sed "s/\.[uU][tT][fF]-\?8/.utf8/"
+}
+
 if [ $# -gt 1 ]; then
 	gettext -s "ERROR: Too many arguments"
 	usage
@@ -61,7 +66,7 @@ if [ -n "$1" ]; then
 		newlocale="${newlocale%%[.@]*}.utf8"
 	fi
 	if is_utf8 "$newlocale"; then
-		locale="$newlocale"
+		locale="$(normalize "$newlocale")"
 		eval_gettext "Setting locale to $locale"
 		echo
 	else
@@ -82,7 +87,7 @@ currentlocale=$(sed -n '
 if [ "$currentlocale" = "en_US" ]; then
 	defaultlocale="en_US.utf8"
 else
-	defaultlocale="$currentlocale"
+	defaultlocale="$(normalize "$currentlocale")"
 fi
 
 # probe for available locales
@@ -131,7 +136,7 @@ if [ "$locale" ]; then
 		set_line /etc/profile.d/lang.csh "^ *setenv LANG[[:space:]]" \
 			"setenv LANG $locale"
 	fi
-	locale_noutf8=`echo $locale | sed "s/.utf8//"`
+	locale_noutf8=`echo $locale | sed "s/\.utf8//"`
 	if [ -f /etc/kde/kdm/kdmrc ]; then
 		sed -i "s/\(^\|^#\)Language=.*/Language=$locale_noutf8/" /etc/kde/kdm/kdmrc
 	fi
