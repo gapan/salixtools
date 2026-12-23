@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # diantre, 2013,2016
 # Diantre, 2013
@@ -13,14 +13,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: diantre, 2013,2016\n"
-"Language-Team: Spanish (Costa Rica) (http://www.transifex.com/gapan/salixtools/language/es_CR/)\n"
+"Language-Team: Spanish (Costa Rica) (http://www.transifex.com/gapan/"
+"salixtools/language/es_CR/)\n"
+"Language: es_CR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es_CR\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: netsetup:423 netsetup:448
@@ -29,8 +30,7 @@ msgstr ""
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr ""
 
 #: netsetup:428
@@ -440,10 +440,17 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "Si lo desea, podemos ver que clase de tarjeta de red tiene en su máquina, y si encontramos una podemos crear un script /etc/rc.d/rc.netdevice para cargar el módulo adecuado a la hora del arranque. Existe un pequeño riesgo de que la búsqueda cause problemas, pero casi siempre funciona. Si prefiere configurar su sistema manualmente, puede saltarse el proceso de búsqueda y editar /etc/rc.d/rc.modules o /etc/modules.conf más adelante para cargar el módulo correcto."
+msgstr ""
+"Si lo desea, podemos ver que clase de tarjeta de red tiene en su máquina, y "
+"si encontramos una podemos crear un script /etc/rc.d/rc.netdevice para "
+"cargar el módulo adecuado a la hora del arranque. Existe un pequeño riesgo "
+"de que la búsqueda cause problemas, pero casi siempre funciona. Si prefiere "
+"configurar su sistema manualmente, puede saltarse el proceso de búsqueda y "
+"editar /etc/rc.d/rc.modules o /etc/modules.conf más adelante para cargar el "
+"módulo correcto."
 
 #: netsetup:963
 msgid "probe"
@@ -480,7 +487,12 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "Lo siento, pero ninguna tarjeta de red fue encontrada en su sistema. Algunas tarjetas (como las NE2000 no PCI) necesitan la dirección I/O para utilizarlas y no pueden ser detectadas de forma segura. Es necesario configurar la tarjeta más adelante editando /etc/rc.d/rc.modules o recompilando su kernel."
+msgstr ""
+"Lo siento, pero ninguna tarjeta de red fue encontrada en su sistema. Algunas "
+"tarjetas (como las NE2000 no PCI) necesitan la dirección I/O para "
+"utilizarlas y no pueden ser detectadas de forma segura. Es necesario "
+"configurar la tarjeta más adelante editando /etc/rc.d/rc.modules o "
+"recompilando su kernel."
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -500,8 +512,8 @@ msgstr ""
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
 msgstr ""
 
 #: netsetup:1025
@@ -623,13 +635,16 @@ msgstr ""
 
 #: netsetup:1128
 msgid "Settings accepted.  Basic network configuration is complete."
-msgstr "Configuración aceptada. Configuración básica de red ha sido completada."
+msgstr ""
+"Configuración aceptada. Configuración básica de red ha sido completada."
 
 #: netsetup:1130
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "Configuración descartada. Ejecute el comando 'netsetup' de nuevo si necesita configurar de nuevo sus datos de red."
+msgstr ""
+"Configuración descartada. Ejecute el comando 'netsetup' de nuevo si necesita "
+"configurar de nuevo sus datos de red."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

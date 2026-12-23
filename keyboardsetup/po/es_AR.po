@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Alejandro Simón <alejandrosimon@gmx.com>, 2014
 # Alejandro Simón <alejandrosimon@gmx.com>, 2014
@@ -10,14 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Alejandro Simón <alejandrosimon@gmx.com>\n"
-"Language-Team: Spanish (Argentina) (http://www.transifex.com/gapan/salixtools/language/es_AR/)\n"
+"Language-Team: Spanish (Argentina) (http://www.transifex.com/gapan/"
+"salixtools/language/es_AR/)\n"
+"Language: es_AR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es_AR\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: keyboardsetup:16
@@ -25,122 +26,132 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "Necesita privilegios de administrador para ejecutarlo"
 
-#: keyboardsetup:65
+#: keyboardsetup:62
 #, sh-format
 msgid "USAGE:"
 msgstr "USO:"
 
-#: keyboardsetup:67
+#: keyboardsetup:64
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPCIONES:"
 
-#: keyboardsetup:69
+#: keyboardsetup:66
 #, sh-format
 msgid "a valid keyboard map"
 msgstr "un mapa de teclado válido"
 
-#: keyboardsetup:70
+#: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
 msgstr "el estado de BloqNum, encendido o apagado"
 
-#: keyboardsetup:71
+#: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
 msgstr "estado de IBus, on u off"
 
-#: keyboardsetup:72
-#, sh-format
-msgid "the SCIM state, on or off"
-msgstr "el estado de SCIM, conextado o no"
-
-#: keyboardsetup:73
+#: keyboardsetup:69
 #, sh-format
 msgid "do not apply changes on the fly, only edit settings files"
-msgstr "no aplica los cambios sobre la marcha, solo edita los archivos de configuración"
+msgstr ""
+"no aplica los cambios sobre la marcha, solo edita los archivos de "
+"configuración"
 
-#: keyboardsetup:134
+#: keyboardsetup:119
 #, sh-format
 msgid ""
-"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps"
-" for a list of valid keymaps"
-msgstr "ERROR: $OPTARG no es un mapa de teclado válido. Puede buscar en $salixtoolsdir/keymaps la lista de mapas de teclado válidos"
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"ERROR: $OPTARG no es un mapa de teclado válido. Puede buscar en "
+"$salixtoolsdir/keymaps la lista de mapas de teclado válidos"
 
-#: keyboardsetup:148 keyboardsetup:157 keyboardsetup:166
+#: keyboardsetup:133 keyboardsetup:142
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "ERROR: $OPTARG no es una opción válida."
 
-#: keyboardsetup:183
+#: keyboardsetup:159
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "ERROR: Demasiados argumentos"
 
-#: keyboardsetup:234
+#: keyboardsetup:211
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Configuración del teclado"
 
-#: keyboardsetup:236
+#: keyboardsetup:213
 #, sh-format
 msgid "OK"
 msgstr "Aceptar"
 
-#: keyboardsetup:237
+#: keyboardsetup:214
 #, sh-format
 msgid "Exit"
 msgstr "Salir"
 
-#: keyboardsetup:239
+#: keyboardsetup:216
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "Por favor, seleccione su mapa de teclado preferido:"
 
-#: keyboardsetup:262
+#: keyboardsetup:239
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Configuración de BloqNum"
 
-#: keyboardsetup:263 keyboardsetup:288 keyboardsetup:314
+#: keyboardsetup:240 keyboardsetup:265
 #, sh-format
 msgid "Enabled"
 msgstr "Habilitado"
 
-#: keyboardsetup:264 keyboardsetup:289 keyboardsetup:315
+#: keyboardsetup:241 keyboardsetup:266
 #, sh-format
 msgid "Disabled"
 msgstr "Deshabilitado"
 
-#: keyboardsetup:267
+#: keyboardsetup:244
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "¿Quiere tener BloqNum habilitado o deshabilitado por defecto?"
 
-#: keyboardsetup:287
+#: keyboardsetup:264
 #, sh-format
 msgid "IBus configuration"
 msgstr "Configuración de IBus"
 
-#: keyboardsetup:292
+#: keyboardsetup:269
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
-"languages when using a graphical environment. Do you want to have it enabled"
-" or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
-msgstr "IBus es una plataforma de entrada para chino, japonés, coreno y muchos otros idiomas cuando se usa un entorno gráfico. ¿Desea tenerlo habilitado o deshabilitado al arranque?\n\nPara que el cambio surta efecto, tendrá que reiniciar su sistema."
+msgstr ""
+"IBus es una plataforma de entrada para chino, japonés, coreno y muchos otros "
+"idiomas cuando se usa un entorno gráfico. ¿Desea tenerlo habilitado o "
+"deshabilitado al arranque?\n"
+"\n"
+"Para que el cambio surta efecto, tendrá que reiniciar su sistema."
 
-#: keyboardsetup:313
 #, sh-format
-msgid "SCIM configuration"
-msgstr "Configuración de SCIM"
+#~ msgid "the SCIM state, on or off"
+#~ msgstr "el estado de SCIM, conextado o no"
 
-#: keyboardsetup:318
 #, sh-format
-msgid ""
-"SCIM is an input platform for Chinese, Japanese, Korean and many other "
-"languages when using a graphical environment. Do you want to have it enabled"
-" or disabled on boot?\\n\\nYou will have to restart your system for this to "
-"take effect."
-msgstr "SCIM es una plataforma de entrada para chino, japonés, coreano y otros idiomas al usar u entorno gráfico. ¿Quiere tenerlo habilitado o deshabilitado en el arranque del sistema?\\n\\nPara que esta configuración se haga efectiva, tendrá que reiniciar su sistema."
+#~ msgid "SCIM configuration"
+#~ msgstr "Configuración de SCIM"
+
+#, sh-format
+#~ msgid ""
+#~ "SCIM is an input platform for Chinese, Japanese, Korean and many other "
+#~ "languages when using a graphical environment. Do you want to have it "
+#~ "enabled or disabled on boot?\\n\\nYou will have to restart your system "
+#~ "for this to take effect."
+#~ msgstr ""
+#~ "SCIM es una plataforma de entrada para chino, japonés, coreano y otros "
+#~ "idiomas al usar u entorno gráfico. ¿Quiere tenerlo habilitado o "
+#~ "deshabilitado en el arranque del sistema?\\n\\nPara que esta "
+#~ "configuración se haga efectiva, tendrá que reiniciar su sistema."

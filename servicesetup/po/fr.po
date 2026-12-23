@@ -1,21 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Didier Spaier <didier@slint.fr>, 2016
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:13+0000\n"
 "Last-Translator: Didier Spaier <didier@slint.fr>\n"
-"Language-Team: French (http://www.transifex.com/gapan/salixtools/language/fr/)\n"
+"Language-Team: French (http://www.transifex.com/gapan/salixtools/language/"
+"fr/)\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: servicesetup:23

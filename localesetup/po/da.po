@@ -1,73 +1,68 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
-"Language-Team: Danish (http://www.transifex.com/gapan/salixtools/language/da/)\n"
+"Language-Team: Danish (http://www.transifex.com/gapan/salixtools/language/"
+"da/)\n"
+"Language: da\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: da\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: localesetup:22
-#, sh-format
-msgid "USAGE: localesetup [locale]"
-msgstr "BRUG: localesetup [lokalitet]"
-
-#: localesetup:23
-#, sh-format
-msgid "EXAMPLE: localesetup en_US"
-msgstr "EKSEMPEL: localesetup da"
-
-#: localesetup:28
-#, sh-format
-msgid "ERROR: Too many arguments"
-msgstr "FEJL: For mange argumenter"
-
-#: localesetup:34
-#, sh-format
-msgid "You need root privileges to run this"
+#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+msgid "-s"
 msgstr ""
 
-#: localesetup:42
-#, sh-format
-msgid "Setting locale to $locale"
-msgstr "Indstiller lokalitet til $locale"
-
-#: localesetup:44
-#, sh-format
-msgid "ERROR: $newlocale is not a valid locale"
-msgstr "FEJL: $newlocale er ikke en gyldig lokalitet"
-
-#: localesetup:69
+#: localesetup:88
 #, sh-format
 msgid "System language configuration"
 msgstr "Konfiguration af systemsprog"
 
-#: localesetup:71
+#: localesetup:90
 #, sh-format
 msgid "OK"
 msgstr "O.k."
 
-#: localesetup:72
+#: localesetup:91
 #, sh-format
 msgid "Exit"
 msgstr "Afslut"
 
-#: localesetup:74
+#: localesetup:93
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "Den nuværende lokalitet er $currentlocale."
 
-#: localesetup:75
+#: localesetup:94
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Vælg venligst dit foretrukne systemsprog:"
+
+#, sh-format
+#~ msgid "USAGE: localesetup [locale]"
+#~ msgstr "BRUG: localesetup [lokalitet]"
+
+#, sh-format
+#~ msgid "EXAMPLE: localesetup en_US"
+#~ msgstr "EKSEMPEL: localesetup da"
+
+#, sh-format
+#~ msgid "ERROR: Too many arguments"
+#~ msgstr "FEJL: For mange argumenter"
+
+#, sh-format
+#~ msgid "Setting locale to $locale"
+#~ msgstr "Indstiller lokalitet til $locale"
+
+#, sh-format
+#~ msgid "ERROR: $newlocale is not a valid locale"
+#~ msgstr "FEJL: $newlocale er ikke en gyldig lokalitet"

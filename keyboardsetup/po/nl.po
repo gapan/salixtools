@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Gambit <gambit73@gmail.com>, 2011
 # Gambit <gambit73@gmail.com>, 2011,2022
@@ -9,14 +9,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2010-11-30 12:19+0000\n"
 "Last-Translator: Gambit <gambit73@gmail.com>, 2011,2022\n"
-"Language-Team: Dutch (http://www.transifex.com/gapan/salixtools/language/nl/)\n"
+"Language-Team: Dutch (http://www.transifex.com/gapan/salixtools/language/"
+"nl/)\n"
+"Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: nl\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: keyboardsetup:16
@@ -24,122 +25,132 @@ msgstr ""
 msgid "You need root privileges to run this"
 msgstr "U heeft root privileges nodig om dit te draaien"
 
-#: keyboardsetup:65
+#: keyboardsetup:62
 #, sh-format
 msgid "USAGE:"
 msgstr "GEBRUIK:"
 
-#: keyboardsetup:67
+#: keyboardsetup:64
 #, sh-format
 msgid "OPTIONS:"
 msgstr "OPTIES:"
 
-#: keyboardsetup:69
+#: keyboardsetup:66
 #, sh-format
 msgid "a valid keyboard map"
 msgstr "een geldig toetsenbord indeling"
 
-#: keyboardsetup:70
+#: keyboardsetup:67
 #, sh-format
 msgid "the numlock state, on or off"
 msgstr "de numlock status aan/uit"
 
-#: keyboardsetup:71
+#: keyboardsetup:68
 #, sh-format
 msgid "the IBus state, on or off"
 msgstr "de IBus status, in- of uitschakelen"
 
-#: keyboardsetup:72
-#, sh-format
-msgid "the SCIM state, on or off"
-msgstr "de SCIM status aan/uit"
-
-#: keyboardsetup:73
+#: keyboardsetup:69
 #, sh-format
 msgid "do not apply changes on the fly, only edit settings files"
-msgstr "zal niet direct van toepassing zijn op veranderingen, alleen instellingen in bestanden wijzigen."
+msgstr ""
+"zal niet direct van toepassing zijn op veranderingen, alleen instellingen in "
+"bestanden wijzigen."
 
-#: keyboardsetup:134
+#: keyboardsetup:119
 #, sh-format
 msgid ""
-"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps"
-" for a list of valid keymaps"
-msgstr "FOUT: $OPTARG is geen geldige toetsenbordindeling. U kunt in $salixtoolsdir/keymaps kijken voor een lijst van geldige toetsenbordindelingen"
+"ERROR: $OPTARG is not a valid keymap. You can look in $salixtoolsdir/keymaps "
+"for a list of valid keymaps"
+msgstr ""
+"FOUT: $OPTARG is geen geldige toetsenbordindeling. U kunt in $salixtoolsdir/"
+"keymaps kijken voor een lijst van geldige toetsenbordindelingen"
 
-#: keyboardsetup:148 keyboardsetup:157 keyboardsetup:166
+#: keyboardsetup:133 keyboardsetup:142
 #, sh-format
 msgid "ERROR: $OPTARG is not a valid option."
 msgstr "FOUT: $OPTARG is geen geldige optie."
 
-#: keyboardsetup:183
+#: keyboardsetup:159
 #, sh-format
 msgid "ERROR: Too many arguments"
 msgstr "FOUT: Te veel argumenten"
 
-#: keyboardsetup:234
+#: keyboardsetup:211
 #, sh-format
 msgid "Keyboard configuration"
 msgstr "Toetsenbord configuratie"
 
-#: keyboardsetup:236
+#: keyboardsetup:213
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: keyboardsetup:237
+#: keyboardsetup:214
 #, sh-format
 msgid "Exit"
 msgstr "Afsluiten"
 
-#: keyboardsetup:239
+#: keyboardsetup:216
 #, sh-format
 msgid "Please select your preferred keyboard map:"
 msgstr "Selecteer de gewenste toetsenbord indeling:"
 
-#: keyboardsetup:262
+#: keyboardsetup:239
 #, sh-format
 msgid "Numlock configuration"
 msgstr "Numlock configuratie"
 
-#: keyboardsetup:263 keyboardsetup:288 keyboardsetup:314
+#: keyboardsetup:240 keyboardsetup:265
 #, sh-format
 msgid "Enabled"
 msgstr "Ingeschakeld"
 
-#: keyboardsetup:264 keyboardsetup:289 keyboardsetup:315
+#: keyboardsetup:241 keyboardsetup:266
 #, sh-format
 msgid "Disabled"
 msgstr "Uitgeschakeld"
 
-#: keyboardsetup:267
+#: keyboardsetup:244
 #, sh-format
 msgid "Do you want to have numlock enabled or disabled by default?"
 msgstr "Wilt u de numlock standaard in- of uitgeschakeld hebben?"
 
-#: keyboardsetup:287
+#: keyboardsetup:264
 #, sh-format
 msgid "IBus configuration"
 msgstr "IBus configuratie"
 
-#: keyboardsetup:292
+#: keyboardsetup:269
 #, sh-format
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
-"languages when using a graphical environment. Do you want to have it enabled"
-" or disabled on boot?\\n\\nYou will have to restart your system for this to "
+"languages when using a graphical environment. Do you want to have it enabled "
+"or disabled on boot?\\n\\nYou will have to restart your system for this to "
 "take effect."
-msgstr "IBus is een input platform voor Chinees, Japans, Koreaans en vele andere talen in een grafische omgeving. Wilt u dit in- of uitgeschakeld hebben bij het opstarten? \n\nU moet uw systeem opnieuw op te starten voordat het werkt."
+msgstr ""
+"IBus is een input platform voor Chinees, Japans, Koreaans en vele andere "
+"talen in een grafische omgeving. Wilt u dit in- of uitgeschakeld hebben bij "
+"het opstarten? \n"
+"\n"
+"U moet uw systeem opnieuw op te starten voordat het werkt."
 
-#: keyboardsetup:313
 #, sh-format
-msgid "SCIM configuration"
-msgstr "SCIM configuratie"
+#~ msgid "the SCIM state, on or off"
+#~ msgstr "de SCIM status aan/uit"
 
-#: keyboardsetup:318
 #, sh-format
-msgid ""
-"SCIM is an input platform for Chinese, Japanese, Korean and many other "
-"languages when using a graphical environment. Do you want to have it enabled"
-" or disabled on boot?\\n\\nYou will have to restart your system for this to "
-"take effect."
-msgstr "SCIM is een platform voor invoer van Chinees, Japans, Koreaans en vele andere talen bij gebruik van een grafische omgeving. Wilt u deze in- of uitgeschakeld hebben bij het opstarten?\\n\\nU moet uw systeem opnieuw starten om de aanpassing te ervaren."
+#~ msgid "SCIM configuration"
+#~ msgstr "SCIM configuratie"
+
+#, sh-format
+#~ msgid ""
+#~ "SCIM is an input platform for Chinese, Japanese, Korean and many other "
+#~ "languages when using a graphical environment. Do you want to have it "
+#~ "enabled or disabled on boot?\\n\\nYou will have to restart your system "
+#~ "for this to take effect."
+#~ msgstr ""
+#~ "SCIM is een platform voor invoer van Chinees, Japans, Koreaans en vele "
+#~ "andere talen bij gebruik van een grafische omgeving. Wilt u deze in- of "
+#~ "uitgeschakeld hebben bij het opstarten?\\n\\nU moet uw systeem opnieuw "
+#~ "starten om de aanpassing te ervaren."

@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # ふうせん Fu-sen. | BALLOON a.k.a. Fu-sen., 2016
 # tsuren <hydrangea_and_snail@hotmail.com>, 2015
@@ -9,67 +9,66 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: ふうせん Fu-sen. | BALLOON a.k.a. Fu-sen.\n"
-"Language-Team: Japanese (http://www.transifex.com/gapan/salixtools/language/ja/)\n"
+"Language-Team: Japanese (http://www.transifex.com/gapan/salixtools/language/"
+"ja/)\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: localesetup:22
-#, sh-format
-msgid "USAGE: localesetup [locale]"
-msgstr "使用方法: localesetup [ロケール]"
+#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+msgid "-s"
+msgstr ""
 
-#: localesetup:23
-#, sh-format
-msgid "EXAMPLE: localesetup en_US"
-msgstr "使用例: localesetup en_US"
-
-#: localesetup:28
-#, sh-format
-msgid "ERROR: Too many arguments"
-msgstr "エラー: 引数が多すぎます"
-
-#: localesetup:34
-#, sh-format
-msgid "You need root privileges to run this"
-msgstr "実行するには root 権限が必要です"
-
-#: localesetup:42
-#, sh-format
-msgid "Setting locale to $locale"
-msgstr "ロケールを $locale に設定"
-
-#: localesetup:44
-#, sh-format
-msgid "ERROR: $newlocale is not a valid locale"
-msgstr "エラー: $newlocale は正しいロケールではありません"
-
-#: localesetup:69
+#: localesetup:88
 #, sh-format
 msgid "System language configuration"
 msgstr "システム言語設定"
 
-#: localesetup:71
+#: localesetup:90
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: localesetup:72
+#: localesetup:91
 #, sh-format
 msgid "Exit"
 msgstr "終了"
 
-#: localesetup:74
+#: localesetup:93
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "現在ロケールは $currentlocale です"
 
-#: localesetup:75
+#: localesetup:94
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "システム言語を選択して下さい:"
+
+#, sh-format
+#~ msgid "USAGE: localesetup [locale]"
+#~ msgstr "使用方法: localesetup [ロケール]"
+
+#, sh-format
+#~ msgid "EXAMPLE: localesetup en_US"
+#~ msgstr "使用例: localesetup en_US"
+
+#, sh-format
+#~ msgid "ERROR: Too many arguments"
+#~ msgstr "エラー: 引数が多すぎます"
+
+#, sh-format
+#~ msgid "You need root privileges to run this"
+#~ msgstr "実行するには root 権限が必要です"
+
+#, sh-format
+#~ msgid "Setting locale to $locale"
+#~ msgstr "ロケールを $locale に設定"
+
+#, sh-format
+#~ msgid "ERROR: $newlocale is not a valid locale"
+#~ msgstr "エラー: $newlocale は正しいロケールではありません"

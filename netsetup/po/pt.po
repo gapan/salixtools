@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Didier Spaier <didier (at) slint (dot) fr>, 2014
 # Didier Spaier <didier@slint.fr>, 2014
@@ -16,14 +16,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: Thaigo Rocco <thiagomt.rocco@gmail.com>, 2013,2016\n"
-"Language-Team: Portuguese (http://www.transifex.com/gapan/salixtools/language/pt/)\n"
+"Language-Team: Portuguese (http://www.transifex.com/gapan/salixtools/"
+"language/pt/)\n"
+"Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: pt\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: netsetup:423 netsetup:448
@@ -32,9 +33,9 @@ msgstr "O endereço IP que inseriu não é válido."
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
-msgstr "Devem existir $ArG2 grupos de números separados por pontos, por exemplo:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr ""
+"Devem existir $ArG2 grupos de números separados por pontos, por exemplo:"
 
 #: netsetup:428
 msgid "Please correct any mistakes in the IP."
@@ -92,7 +93,9 @@ msgstr "INTRODUZIR NOME DE DOMÍNIO"
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
-msgstr "Algumas configurações avançadas de rede requerem um ID VLAN para se ligarem à rede."
+msgstr ""
+"Algumas configurações avançadas de rede requerem um ID VLAN para se ligarem "
+"à rede."
 
 #: netsetup:523
 msgid "Do you wish to configure a VLAN ID now?"
@@ -100,7 +103,8 @@ msgstr "Deseja configurar um ID VLAN agora?"
 
 #: netsetup:525
 msgid "Unless you are sure you require a VLAN ID, select 'No'."
-msgstr "A menos que tenha a certeza de que precisa de um ID VLAN, selecione 'Não'."
+msgstr ""
+"A menos que tenha a certeza de que precisa de um ID VLAN, selecione 'Não'."
 
 #: netsetup:526
 msgid "CONNECT VIA VLAN"
@@ -136,26 +140,35 @@ msgstr "Agora precisamos de saber como o computador se liga à rede."
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
-msgstr "Se tem uma placa de rede interna e um endereço IP atribuído, gateway e DNS, use a opção 'IP estático' para introduzir esses valores."
+msgstr ""
+"Se tem uma placa de rede interna e um endereço IP atribuído, gateway e DNS, "
+"use a opção 'IP estático' para introduzir esses valores."
 
 #: netsetup:572
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
-msgstr "Se o seu endereço IP é atribuído por um servidor DHCP (geralmente usado pelos serviços de modem de cabo e DSL), selecione 'DHCP'."
+msgstr ""
+"Se o seu endereço IP é atribuído por um servidor DHCP (geralmente usado "
+"pelos serviços de modem de cabo e DSL), selecione 'DHCP'."
 
 #: netsetup:574
 msgid ""
 "Select 'NetworkManager' if you would like to have the NetworkManager daemon "
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
-msgstr "Selecionar 'NetworkManager' se desejar que o daemon NetworkManager trate automaticamente das suas interfaces de rede com e sem fios (isto é simples e normalmente funciona)"
+msgstr ""
+"Selecionar 'NetworkManager' se desejar que o daemon NetworkManager trate "
+"automaticamente das suas interfaces de rede com e sem fios (isto é simples e "
+"normalmente funciona)"
 
 #: netsetup:575
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
-msgstr "As redes IPv6 também podem usar o SLAAC (Configuração automática de endereço sem estado) para atribuir um endereço baseado em Router Advertisments."
+msgstr ""
+"As redes IPv6 também podem usar o SLAAC (Configuração automática de endereço "
+"sem estado) para atribuir um endereço baseado em Router Advertisments."
 
 #: netsetup:576
 msgid "If you do not have a network card, select the 'loopback' choice."
@@ -193,13 +206,17 @@ msgstr "Selecionar o tipo de DHCP a usar para configurar a sua rede."
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
-msgstr "Selecionar 'DHCPv4' para configurar para uma rede IPv4 (este é o tipo de rede mais comum e a escolha segura)."
+msgstr ""
+"Selecionar 'DHCPv4' para configurar para uma rede IPv4 (este é o tipo de "
+"rede mais comum e a escolha segura)."
 
 #: netsetup:607
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
-msgstr "Selecionar 'DHCPv6' para uma rede IPv6 genuína, ou 'Ambas' para tentar configurar ambos os tipos de rede."
+msgstr ""
+"Selecionar 'DHCPv6' para uma rede IPv6 genuína, ou 'Ambas' para tentar "
+"configurar ambos os tipos de rede."
 
 #: netsetup:612
 msgid "SELECT DHCP TYPE"
@@ -225,13 +242,17 @@ msgstr "Uma combinação de redes IPv4 e IPv6"
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
-msgstr "Alguns fornecedores de rede requerem que o hostname do DHCP seja definido a fim de estabelecer ligação."
+msgstr ""
+"Alguns fornecedores de rede requerem que o hostname do DHCP seja definido a "
+"fim de estabelecer ligação."
 
 #: netsetup:632
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
-msgstr "Se for o caso, os mesmos atribuíram um hostname para a sua máquina, que deve ser algo como CC-NÚMERO-A (isto depende do seu ISP)."
+msgstr ""
+"Se for o caso, os mesmos atribuíram um hostname para a sua máquina, que deve "
+"ser algo como CC-NÚMERO-A (isto depende do seu ISP)."
 
 #: netsetup:633
 msgid "If you were assigned a DHCP hostname, please enter it below."
@@ -240,7 +261,8 @@ msgstr "Se lhe foi atribuído um hostname DHCP, introduza-o abaixo."
 #: netsetup:634
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
-msgstr "Se não tiver um hostname DHCP, deixe-o em branco ou selecione 'Ignorar'."
+msgstr ""
+"Se não tiver um hostname DHCP, deixe-o em branco ou selecione 'Ignorar'."
 
 #: netsetup:635
 msgid "SET DHCP HOSTNAME"
@@ -254,7 +276,9 @@ msgstr "Introduza os endereços IPv4 para este host."
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
-msgstr "Pode listar um ou mais endereços IPv4, com espaço delimitado, com máscaras de rede no formato:"
+msgstr ""
+"Pode listar um ou mais endereços IPv4, com espaço delimitado, com máscaras "
+"de rede no formato:"
 
 #: netsetup:668 netsetup:769
 msgid "IP address"
@@ -274,22 +298,29 @@ msgstr "ou"
 
 #: netsetup:672
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
-msgstr "A máscara de rede de estilo antigo 255.255.255.0 é equivalente a 24 no estilo CIDR."
+msgstr ""
+"A máscara de rede de estilo antigo 255.255.255.0 é equivalente a 24 no "
+"estilo CIDR."
 
 #: netsetup:673
 msgid "If a netmask is not specified a default of 24 will be used."
-msgstr "Se não for especificada uma máscara de rede, será utilizado um padrão de 24."
+msgstr ""
+"Se não for especificada uma máscara de rede, será utilizado um padrão de 24."
 
 #: netsetup:675
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
-msgstr "O primeiro endereço introduzido tornar-se-á o endereço IPv4 principal deste host."
+msgstr ""
+"O primeiro endereço introduzido tornar-se-á o endereço IPv4 principal deste "
+"host."
 
 #: netsetup:676
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
-msgstr "Se não quiser configurar um endereço IPv4 estático, basta deixá-lo em branco ou selecionar 'Ignorar'."
+msgstr ""
+"Se não quiser configurar um endereço IPv4 estático, basta deixá-lo em branco "
+"ou selecionar 'Ignorar'."
 
 #: netsetup:677
 msgid "ENTER IPv4 ADDRESSES"
@@ -327,7 +358,9 @@ msgstr "Introduzir o endereço do gateway IPv4 na sua rede, como por exemplo:"
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr "Se não tiver um gateway IPv4 na sua rede, deixe-o em branco ou selecione 'Ignorar'."
+msgstr ""
+"Se não tiver um gateway IPv4 na sua rede, deixe-o em branco ou selecione "
+"'Ignorar'."
 
 #: netsetup:738
 msgid "Enter IPv4 gateway address:"
@@ -345,7 +378,9 @@ msgstr "Introduzir os endereços IPv6 para esta máquina."
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
-msgstr "Pode listar um ou mais endereços IPv6, com espaço delimitado, com os seus prefixos no formato:"
+msgstr ""
+"Pode listar um ou mais endereços IPv6, com espaço delimitado, com os seus "
+"prefixos no formato:"
 
 #: netsetup:769
 msgid "prefix"
@@ -363,7 +398,9 @@ msgstr "Se um prefixo não for especificado, será utilizado um padrão de 64."
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
-msgstr "Se não quiser configurar um endereço estático IPv6 ou não souber o que colocar, basta deixá-lo em branco ou selecionar 'Ignorar'."
+msgstr ""
+"Se não quiser configurar um endereço estático IPv6 ou não souber o que "
+"colocar, basta deixá-lo em branco ou selecionar 'Ignorar'."
 
 #: netsetup:794
 msgid "NO IPv6 ADDRESSES"
@@ -387,13 +424,16 @@ msgstr "INTRODUZIR ENDEREÇO DE GATEWAY IPV6"
 
 #: netsetup:829
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
-msgstr "Introduza o endereço para o gateway IPv6 na sua rede, como por exemplo:"
+msgstr ""
+"Introduza o endereço para o gateway IPv6 na sua rede, como por exemplo:"
 
 #: netsetup:832
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr "Se não tiver um gateway IPv6 na sua rede, deixe-o em branco ou selecione 'Ignorar'."
+msgstr ""
+"Se não tiver um gateway IPv6 na sua rede, deixe-o em branco ou selecione "
+"'Ignorar'."
 
 #: netsetup:834
 msgid "Enter IPv6 gateway address:"
@@ -407,7 +447,9 @@ msgstr "SEM ENDEREÇOS IP"
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
-msgstr "Não configurou nenhum endereço IP para este host. Tem a certeza de que pretende prosseguir sem IPs?"
+msgstr ""
+"Não configurou nenhum endereço IP para este host. Tem a certeza de que "
+"pretende prosseguir sem IPs?"
 
 #: netsetup:872
 msgid "USE A NAMESERVER?"
@@ -427,7 +469,8 @@ msgstr "Indique o endereço IP do servidor de nomes a usar, como por exemplo"
 
 #: netsetup:899
 msgid "You can add more Domain Name Servers later by editing"
-msgstr "Pode adicionar mais servidores de nome de domínio (DNS) depois ao editar"
+msgstr ""
+"Pode adicionar mais servidores de nome de domínio (DNS) depois ao editar"
 
 #: netsetup:902
 msgid "Primary name server to use:"
@@ -443,10 +486,17 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "Se quiser, podemos olhar para ver qual o tipo de placa de rede que tem na sua máquina, e se acharmos uma, criar um script /etc/rc.d/rc.netdevice para carregar o módulo na hora do arranque. Há um leve grau de perigo em que a sondagem poderá causar problemas, mas quase sempre funciona. Se preferir configurar o sistema manualmente, pode ignorar o processo de sondagem e editar o /etc/rc.d/rc.modules ou o /etc/modules.conf depois para carregar o módulo correto."
+msgstr ""
+"Se quiser, podemos olhar para ver qual o tipo de placa de rede que tem na "
+"sua máquina, e se acharmos uma, criar um script /etc/rc.d/rc.netdevice para "
+"carregar o módulo na hora do arranque. Há um leve grau de perigo em que a "
+"sondagem poderá causar problemas, mas quase sempre funciona. Se preferir "
+"configurar o sistema manualmente, pode ignorar o processo de sondagem e "
+"editar o /etc/rc.d/rc.modules ou o /etc/modules.conf depois para carregar o "
+"módulo correto."
 
 #: netsetup:963
 msgid "probe"
@@ -483,7 +533,12 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "Lamentamos, mas nenhuma placa de rede pôde ser examinada no seu sistema. Algumas placas (como as NE2000 não-PCI) devem ser informadas com o endereço de I/O a ser utilizado e não podem ser sondadas com segurança. Terá que tentar configurar a placa depois ao editar o /etc/rc.d/rc.modules ou recompilando o kernel."
+msgstr ""
+"Lamentamos, mas nenhuma placa de rede pôde ser examinada no seu sistema. "
+"Algumas placas (como as NE2000 não-PCI) devem ser informadas com o endereço "
+"de I/O a ser utilizado e não podem ser sondadas com segurança. Terá que "
+"tentar configurar a placa depois ao editar o /etc/rc.d/rc.modules ou "
+"recompilando o kernel."
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -499,27 +554,35 @@ msgstr "Endereços IP"
 
 #: netsetup:1017
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
-msgstr "Isto está correto? Prima 'Sim' para continuar, ou 'Não' para abandonar."
+msgstr ""
+"Isto está correto? Prima 'Sim' para continuar, ou 'Não' para abandonar."
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
-msgstr "O seu sistema de rede está agora configurado para utilizar o NetworkManager para a gestão de redes por cabo de rede e sem fios."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"O seu sistema de rede está agora configurado para utilizar o NetworkManager "
+"para a gestão de redes por cabo de rede e sem fios."
 
 #: netsetup:1025
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
-msgstr "Para configurar redes sem fios e visualizar o estado, adicione o widget do painel de controlo de Gestão de Redes ao seu ambiente de trabalho."
+msgstr ""
+"Para configurar redes sem fios e visualizar o estado, adicione o widget do "
+"painel de controlo de Gestão de Redes ao seu ambiente de trabalho."
 
 #: netsetup:1027
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
-msgstr "Isto está correto? Prima 'Sim' para confirmar, ou 'Não' para abandonar."
+msgstr ""
+"Isto está correto? Prima 'Sim' para confirmar, ou 'Não' para abandonar."
 
 #: netsetup:1034
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr "O sistema está agora definido para configurar automaticamente um endereço IP IPv6:"
+msgstr ""
+"O sistema está agora definido para configurar automaticamente um endereço IP "
+"IPv6:"
 
 #: netsetup:1035 netsetup:1058 netsetup:1070 netsetup:1102
 msgid "Hostname"
@@ -543,7 +606,8 @@ msgstr "Servidor de nomes"
 
 #: netsetup:1041
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
-msgstr "Se isto estiver correto, prima 'Sim' para confirmar, ou 'Não' para abandonar."
+msgstr ""
+"Se isto estiver correto, prima 'Sim' para confirmar, ou 'Não' para abandonar."
 
 #: netsetup:1048
 msgid "CONFIRM NETWORK SETUP"
@@ -573,7 +637,9 @@ msgstr "Para aceitá-las e concluir a configuração da rede, prima Enter."
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
-msgstr "Se precisar de fazer quaisquer alterações, pode fazê-lo agora usando 'Editar' (ou reconfigurar mais tarde usando 'netsetup')."
+msgstr ""
+"Se precisar de fazer quaisquer alterações, pode fazê-lo agora usando "
+"'Editar' (ou reconfigurar mais tarde usando 'netsetup')."
 
 #: netsetup:1059 netsetup:1072 netsetup:1103
 msgid "Domain Name"
@@ -622,7 +688,8 @@ msgstr "Entradas"
 
 #: netsetup:1111
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
-msgstr "Isto está correto? Prima 'Sim' para continuar, ou 'Não' para reconfigurar."
+msgstr ""
+"Isto está correto? Prima 'Sim' para continuar, ou 'Não' para reconfigurar."
 
 #: netsetup:1128
 msgid "Settings accepted.  Basic network configuration is complete."
@@ -632,7 +699,9 @@ msgstr "Configurações aceites. A configuração básica de rede está concluí
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "Configurações descartadas. Execute o comando 'netsetup' novamente caso precise de reconfigurar as definições de rede."
+msgstr ""
+"Configurações descartadas. Execute o comando 'netsetup' novamente caso "
+"precise de reconfigurar as definições de rede."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

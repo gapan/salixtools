@@ -1,21 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Arif Budiman <arifpedia@gmail.com>, 2026
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
-"Language-Team: Indonesian (http://app.transifex.com/gapan/salixtools/language/id/)\n"
+"Language-Team: Indonesian (http://app.transifex.com/gapan/salixtools/"
+"language/id/)\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: id\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: netsetup:423 netsetup:448
@@ -24,9 +25,9 @@ msgstr "Alamat IP yang Anda masukkan tidak valid."
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
-msgstr "Seharusnya ada $ArG2 kelompok angka yang dipisahkan oleh titik, misalnya:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgstr ""
+"Seharusnya ada $ArG2 kelompok angka yang dipisahkan oleh titik, misalnya:"
 
 #: netsetup:428
 msgid "Please correct any mistakes in the IP."
@@ -84,7 +85,9 @@ msgstr "MASUKKAN NAMA DOMAIN"
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
-msgstr "Beberapa pengaturan jaringan tingkat lanjut memerlukan ID VLAN agar dapat terhubung ke jaringan."
+msgstr ""
+"Beberapa pengaturan jaringan tingkat lanjut memerlukan ID VLAN agar dapat "
+"terhubung ke jaringan."
 
 #: netsetup:523
 msgid "Do you wish to configure a VLAN ID now?"
@@ -122,32 +125,43 @@ msgstr "JENIS KONFIGURASI UNTUK"
 
 #: netsetup:569
 msgid "Now we need to know how your machine connects to the network."
-msgstr "Sekarang kami perlu mengetahui bagaimana mesin Anda terhubung ke jaringan."
+msgstr ""
+"Sekarang kami perlu mengetahui bagaimana mesin Anda terhubung ke jaringan."
 
 #: netsetup:571
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
-msgstr "Jika Anda memiliki kartu jaringan internal dan alamat IP, gateway, serta DNS yang ditetapkan, gunakan pilihan 'IP statis' untuk memasukkan nilai-nilai tersebut."
+msgstr ""
+"Jika Anda memiliki kartu jaringan internal dan alamat IP, gateway, serta DNS "
+"yang ditetapkan, gunakan pilihan 'IP statis' untuk memasukkan nilai-nilai "
+"tersebut."
 
 #: netsetup:572
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
-msgstr "Jika alamat IP Anda ditetapkan oleh server DHCP (umumnya digunakan oleh modem kabel dan layanan DSL), pilih 'DHCP'."
+msgstr ""
+"Jika alamat IP Anda ditetapkan oleh server DHCP (umumnya digunakan oleh "
+"modem kabel dan layanan DSL), pilih 'DHCP'."
 
 #: netsetup:574
 msgid ""
 "Select 'NetworkManager' if you would like to have the NetworkManager daemon "
 "automatically handle your wired and wireless network interfaces (this is "
 "simple and usually works)."
-msgstr "Pilih 'NetworkManager' jika Anda ingin daemon NetworkManager secara otomatis menangani antarmuka jaringan kabel dan nirkabel Anda (ini sederhana dan biasanya berfungsi)."
+msgstr ""
+"Pilih 'NetworkManager' jika Anda ingin daemon NetworkManager secara otomatis "
+"menangani antarmuka jaringan kabel dan nirkabel Anda (ini sederhana dan "
+"biasanya berfungsi)."
 
 #: netsetup:575
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
-msgstr "Jaringan IPv6 juga dapat menggunakan SLAAC (Stateless Address Autoconfiguration) untuk menetapkan alamat berdasarkan Router Advertisments."
+msgstr ""
+"Jaringan IPv6 juga dapat menggunakan SLAAC (Stateless Address "
+"Autoconfiguration) untuk menetapkan alamat berdasarkan Router Advertisments."
 
 #: netsetup:576
 msgid "If you do not have a network card, select the 'loopback' choice."
@@ -179,19 +193,25 @@ msgstr "Siapkan koneksi loopback (modem atau tanpa jaringan)"
 
 #: netsetup:603
 msgid "Please select the type of DHCP to use to configure your networking."
-msgstr "Silakan pilih jenis DHCP yang akan digunakan untuk mengonfigurasi jaringan Anda."
+msgstr ""
+"Silakan pilih jenis DHCP yang akan digunakan untuk mengonfigurasi jaringan "
+"Anda."
 
 #: netsetup:605
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
-msgstr "Pilih 'DHCPv4' untuk mengonfigurasi jaringan IPv4 (ini adalah jenis jaringan yang paling umum, dan pilihan yang aman)."
+msgstr ""
+"Pilih 'DHCPv4' untuk mengonfigurasi jaringan IPv4 (ini adalah jenis jaringan "
+"yang paling umum, dan pilihan yang aman)."
 
 #: netsetup:607
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
-msgstr "Pilih 'DHCPv6' untuk jaringan IPv6 murni, atau 'Keduanya' untuk mencoba menyiapkan kedua jenis jaringan."
+msgstr ""
+"Pilih 'DHCPv6' untuk jaringan IPv6 murni, atau 'Keduanya' untuk mencoba "
+"menyiapkan kedua jenis jaringan."
 
 #: netsetup:612
 msgid "SELECT DHCP TYPE"
@@ -217,13 +237,17 @@ msgstr "Kombinasi jaringan IPv4 dan IPv6"
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
-msgstr "Beberapa penyedia jaringan mengharuskan hostname DHCP diatur agar dapat terhubung."
+msgstr ""
+"Beberapa penyedia jaringan mengharuskan hostname DHCP diatur agar dapat "
+"terhubung."
 
 #: netsetup:632
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
-msgstr "Jika demikian, mereka akan menetapkan sebuah hostname untuk mesin Anda, yang mungkin terlihat seperti CC-NUMBER-A (ini bergantung pada ISP Anda)."
+msgstr ""
+"Jika demikian, mereka akan menetapkan sebuah hostname untuk mesin Anda, yang "
+"mungkin terlihat seperti CC-NUMBER-A (ini bergantung pada ISP Anda)."
 
 #: netsetup:633
 msgid "If you were assigned a DHCP hostname, please enter it below."
@@ -232,7 +256,8 @@ msgstr "Jika Anda diberi hostname DHCP, silakan masukkan di bawah ini."
 #: netsetup:634
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
-msgstr "Jika Anda tidak memiliki hostname DHCP, biarkan kosong atau pilih 'Lewati'."
+msgstr ""
+"Jika Anda tidak memiliki hostname DHCP, biarkan kosong atau pilih 'Lewati'."
 
 #: netsetup:635
 msgid "SET DHCP HOSTNAME"
@@ -246,7 +271,9 @@ msgstr "Masukkan alamat IPv4 untuk host ini."
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
-msgstr "Anda dapat mencantumkan satu atau lebih alamat IPv4 yang dipisahkan spasi dengan netmask dalam format:"
+msgstr ""
+"Anda dapat mencantumkan satu atau lebih alamat IPv4 yang dipisahkan spasi "
+"dengan netmask dalam format:"
 
 #: netsetup:668 netsetup:769
 msgid "IP address"
@@ -275,13 +302,16 @@ msgstr "Jika netmask tidak ditentukan, nilai default 24 akan digunakan."
 #: netsetup:675
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
-msgstr "Alamat pertama yang dimasukkan akan menjadi alamat IPv4 utama host ini."
+msgstr ""
+"Alamat pertama yang dimasukkan akan menjadi alamat IPv4 utama host ini."
 
 #: netsetup:676
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
-msgstr "Jika Anda tidak ingin mengonfigurasi alamat IPv4 statis, biarkan kosong atau pilih 'Lewati'."
+msgstr ""
+"Jika Anda tidak ingin mengonfigurasi alamat IPv4 statis, biarkan kosong atau "
+"pilih 'Lewati'."
 
 #: netsetup:677
 msgid "ENTER IPv4 ADDRESSES"
@@ -319,7 +349,9 @@ msgstr "Masukkan alamat gateway IPv4 pada jaringan Anda, seperti:"
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr "Jika Anda tidak memiliki gateway IPv4 pada jaringan Anda, biarkan kosong atau pilih 'Lewati'."
+msgstr ""
+"Jika Anda tidak memiliki gateway IPv4 pada jaringan Anda, biarkan kosong "
+"atau pilih 'Lewati'."
 
 #: netsetup:738
 msgid "Enter IPv4 gateway address:"
@@ -337,7 +369,9 @@ msgstr "Masukkan alamat IPv6 untuk host ini."
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
-msgstr "Anda dapat mencantumkan satu atau lebih alamat IPv6 yang dipisahkan spasi beserta prefiksnya dalam format:"
+msgstr ""
+"Anda dapat mencantumkan satu atau lebih alamat IPv6 yang dipisahkan spasi "
+"beserta prefiksnya dalam format:"
 
 #: netsetup:769
 msgid "prefix"
@@ -355,7 +389,9 @@ msgstr "Jika prefiks tidak ditentukan, nilai default 64 akan digunakan."
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
-msgstr "Jika Anda tidak ingin mengonfigurasi alamat IPv6 statis atau tidak tahu harus mengisi apa, biarkan kosong atau pilih 'Lewati'."
+msgstr ""
+"Jika Anda tidak ingin mengonfigurasi alamat IPv6 statis atau tidak tahu "
+"harus mengisi apa, biarkan kosong atau pilih 'Lewati'."
 
 #: netsetup:794
 msgid "NO IPv6 ADDRESSES"
@@ -385,7 +421,9 @@ msgstr "Masukkan alamat gateway IPv6 pada jaringan Anda, seperti:"
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
-msgstr "Jika Anda tidak memiliki gateway IPv6 pada jaringan Anda, biarkan kosong atau pilih 'Lewati'."
+msgstr ""
+"Jika Anda tidak memiliki gateway IPv6 pada jaringan Anda, biarkan kosong "
+"atau pilih 'Lewati'."
 
 #: netsetup:834
 msgid "Enter IPv6 gateway address:"
@@ -399,7 +437,9 @@ msgstr "TIDAK ADA ALAMAT IP"
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
-msgstr "Anda belum mengonfigurasi alamat IP apa pun untuk host ini. Apakah Anda yakin ingin melanjutkan tanpa IP?"
+msgstr ""
+"Anda belum mengonfigurasi alamat IP apa pun untuk host ini. Apakah Anda "
+"yakin ingin melanjutkan tanpa IP?"
 
 #: netsetup:872
 msgid "USE A NAMESERVER?"
@@ -419,7 +459,8 @@ msgstr "Silakan berikan alamat IP name server yang akan digunakan, seperti"
 
 #: netsetup:899
 msgid "You can add more Domain Name Servers later by editing"
-msgstr "Anda dapat menambahkan lebih banyak Domain Name Server nanti dengan mengedit"
+msgstr ""
+"Anda dapat menambahkan lebih banyak Domain Name Server nanti dengan mengedit"
 
 #: netsetup:902
 msgid "Primary name server to use:"
@@ -435,10 +476,17 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "Jika Anda mau, kami dapat memeriksa jenis kartu jaringan yang ada di mesin Anda, dan jika kami menemukan satu, membuat skrip /etc/rc.d/rc.netdevice untuk memuat modulnya saat boot. Ada sedikit risiko bahwa proses probing dapat menimbulkan masalah, tetapi hampir selalu berhasil. Jika Anda lebih suka mengonfigurasi sistem Anda secara manual, Anda dapat melewati proses probing dan mengedit /etc/rc.d/rc.modules atau /etc/modules.conf nanti agar memuat modul yang tepat."
+msgstr ""
+"Jika Anda mau, kami dapat memeriksa jenis kartu jaringan yang ada di mesin "
+"Anda, dan jika kami menemukan satu, membuat skrip /etc/rc.d/rc.netdevice "
+"untuk memuat modulnya saat boot. Ada sedikit risiko bahwa proses probing "
+"dapat menimbulkan masalah, tetapi hampir selalu berhasil. Jika Anda lebih "
+"suka mengonfigurasi sistem Anda secara manual, Anda dapat melewati proses "
+"probing dan mengedit /etc/rc.d/rc.modules atau /etc/modules.conf nanti agar "
+"memuat modul yang tepat."
 
 #: netsetup:963
 msgid "probe"
@@ -475,7 +523,12 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "Maaf, tetapi tidak ada kartu jaringan yang dapat diprobe pada sistem Anda. Beberapa kartu (seperti NE2000 non-PCI) harus diberi alamat I/O yang akan digunakan dan tidak dapat diprobe dengan aman. Anda harus mencoba mengonfigurasi kartu tersebut nanti dengan mengedit /etc/rc.d/rc.modules atau mengompilasi ulang kernel Anda."
+msgstr ""
+"Maaf, tetapi tidak ada kartu jaringan yang dapat diprobe pada sistem Anda. "
+"Beberapa kartu (seperti NE2000 non-PCI) harus diberi alamat I/O yang akan "
+"digunakan dan tidak dapat diprobe dengan aman. Anda harus mencoba "
+"mengonfigurasi kartu tersebut nanti dengan mengedit /etc/rc.d/rc.modules "
+"atau mengompilasi ulang kernel Anda."
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -483,7 +536,8 @@ msgstr "PENGATURAN JARINGAN SELESAI"
 
 #: netsetup:1012
 msgid "Your networking system is now configured to use loopback:"
-msgstr "Sistem jaringan Anda sekarang dikonfigurasi untuk menggunakan loopback:"
+msgstr ""
+"Sistem jaringan Anda sekarang dikonfigurasi untuk menggunakan loopback:"
 
 #: netsetup:1015 netsetup:1038 netsetup:1106
 msgid "IP addresses"
@@ -491,27 +545,36 @@ msgstr "Alamat IP"
 
 #: netsetup:1017
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
-msgstr "Apakah ini benar? Tekan 'Ya' untuk melanjutkan, atau 'Tidak' untuk membatalkan."
+msgstr ""
+"Apakah ini benar? Tekan 'Ya' untuk melanjutkan, atau 'Tidak' untuk "
+"membatalkan."
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
-msgstr "Sistem jaringan Anda sekarang dikonfigurasi untuk menggunakan NetworkManager untuk pengelolaan jaringan kabel dan nirkabel."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
+msgstr ""
+"Sistem jaringan Anda sekarang dikonfigurasi untuk menggunakan NetworkManager "
+"untuk pengelolaan jaringan kabel dan nirkabel."
 
 #: netsetup:1025
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
-msgstr "Untuk menyiapkan jaringan nirkabel dan melihat status, tambahkan widget panel kontrol Manajemen Jaringan ke desktop Anda."
+msgstr ""
+"Untuk menyiapkan jaringan nirkabel dan melihat status, tambahkan widget "
+"panel kontrol Manajemen Jaringan ke desktop Anda."
 
 #: netsetup:1027
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
-msgstr "Apakah ini benar? Tekan 'Ya' untuk mengonfirmasi, atau 'Tidak' untuk membatalkan."
+msgstr ""
+"Apakah ini benar? Tekan 'Ya' untuk mengonfirmasi, atau 'Tidak' untuk "
+"membatalkan."
 
 #: netsetup:1034
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
-msgstr "Sistem Anda sekarang disiapkan untuk mengonfigurasi otomatis alamat IP IPv6:"
+msgstr ""
+"Sistem Anda sekarang disiapkan untuk mengonfigurasi otomatis alamat IP IPv6:"
 
 #: netsetup:1035 netsetup:1058 netsetup:1070 netsetup:1102
 msgid "Hostname"
@@ -535,7 +598,9 @@ msgstr "Nameserver"
 
 #: netsetup:1041
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
-msgstr "Jika ini benar, tekan 'Ya' untuk mengonfirmasi, atau 'Tidak' untuk membatalkan."
+msgstr ""
+"Jika ini benar, tekan 'Ya' untuk mengonfirmasi, atau 'Tidak' untuk "
+"membatalkan."
 
 #: netsetup:1048
 msgid "CONFIRM NETWORK SETUP"
@@ -565,7 +630,9 @@ msgstr "Untuk menerimanya dan menyelesaikan pengaturan jaringan, tekan ENTER."
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
-msgstr "Jika Anda perlu melakukan perubahan, Anda dapat melakukannya sekarang menggunakan 'Edit' (atau mengonfigurasi ulang nanti menggunakan 'netsetup')."
+msgstr ""
+"Jika Anda perlu melakukan perubahan, Anda dapat melakukannya sekarang "
+"menggunakan 'Edit' (atau mengonfigurasi ulang nanti menggunakan 'netsetup')."
 
 #: netsetup:1059 netsetup:1072 netsetup:1103
 msgid "Domain Name"
@@ -614,7 +681,9 @@ msgstr "Gateway"
 
 #: netsetup:1111
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
-msgstr "Apakah ini benar? Tekan 'Ya' untuk melanjutkan, atau 'Tidak' untuk mengonfigurasi ulang."
+msgstr ""
+"Apakah ini benar? Tekan 'Ya' untuk melanjutkan, atau 'Tidak' untuk "
+"mengonfigurasi ulang."
 
 #: netsetup:1128
 msgid "Settings accepted.  Basic network configuration is complete."
@@ -624,7 +693,9 @@ msgstr "Pengaturan diterima. Konfigurasi jaringan dasar selesai."
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "Pengaturan dibuang. Jalankan perintah 'netsetup' lagi jika Anda perlu mengonfigurasi ulang pengaturan jaringan Anda."
+msgstr ""
+"Pengaturan dibuang. Jalankan perintah 'netsetup' lagi jika Anda perlu "
+"mengonfigurasi ulang pengaturan jaringan Anda."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

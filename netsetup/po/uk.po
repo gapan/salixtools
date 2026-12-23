@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Didier Spaier <didier@slint.fr>, 2014
 # Dima <whoknows2012@myopera.com>, 2013
@@ -13,15 +13,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: Oleh, 2014,2016\n"
-"Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/uk/)\n"
+"Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
+"uk/)\n"
+"Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: uk\n"
-"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
+"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
+"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
+"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 
 #: netsetup:423 netsetup:448
 msgid "The IP address you have entered is not valid."
@@ -29,8 +33,7 @@ msgstr ""
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr ""
 
 #: netsetup:428
@@ -440,10 +443,16 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "Можливо виявити мережеву картку що використовується у машині автоматично й, у випадку успіху, створити сценарій /etc/rc.d/rc.netdevice для підвантаження потрібного модулю при завантаженні машини. Виявлення у більшості випадків спрацьовує, але є й незначний ризик виникнення проблем. Якщо полюбляєте налаштовувати систему вручну, можете пропустити цей крок й пізніше додати завантаження правильного модулю у /etc/rc.d/rc.modules або /etc/modules.conf."
+msgstr ""
+"Можливо виявити мережеву картку що використовується у машині автоматично й, "
+"у випадку успіху, створити сценарій /etc/rc.d/rc.netdevice для підвантаження "
+"потрібного модулю при завантаженні машини. Виявлення у більшості випадків "
+"спрацьовує, але є й незначний ризик виникнення проблем. Якщо полюбляєте "
+"налаштовувати систему вручну, можете пропустити цей крок й пізніше додати "
+"завантаження правильного модулю у /etc/rc.d/rc.modules або /etc/modules.conf."
 
 #: netsetup:963
 msgid "probe"
@@ -480,7 +489,11 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "Нажаль, у системі немає карток, які могли б бути виявлені. Для деяких карток (наприклад, не-PCI NE2000) має бути явно вказано адресу вводу/виводу, тому їх безпечне виявлення неможливо. Спробуйте налаштувати картку пізніше, відредагувавши /etc/rc.d/rc.modules або перекомпілювавши ядро."
+msgstr ""
+"Нажаль, у системі немає карток, які могли б бути виявлені. Для деяких карток "
+"(наприклад, не-PCI NE2000) має бути явно вказано адресу вводу/виводу, тому "
+"їх безпечне виявлення неможливо. Спробуйте налаштувати картку пізніше, "
+"відредагувавши /etc/rc.d/rc.modules або перекомпілювавши ядро."
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -500,8 +513,8 @@ msgstr ""
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
 msgstr ""
 
 #: netsetup:1025
@@ -629,7 +642,9 @@ msgstr "Налаштування прийнято. Основне налашту
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "Налаштування відкинуто. Для налаштування мережі знову виконайте команду 'netsetup'."
+msgstr ""
+"Налаштування відкинуто. Для налаштування мережі знову виконайте команду "
+"'netsetup'."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

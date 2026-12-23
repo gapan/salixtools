@@ -1,20 +1,21 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Norwegian Bokmål (http://www.transifex.com/gapan/salixtools/language/nb/)\n"
+"Language-Team: Norwegian Bokmål (http://www.transifex.com/gapan/salixtools/"
+"language/nb/)\n"
+"Language: nb\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: nb\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: netsetup:423 netsetup:448
@@ -23,8 +24,7 @@ msgstr ""
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr ""
 
 #: netsetup:428
@@ -434,10 +434,17 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "Hvis du vil kan vi gjøre et søk etter hvilken type nettverkskort din maskin har, og om vi finner en kan vi lage et skript i /etc/rc.d/rc.netdevice som laster inn en kjernemodul for denne når maskinen startes. Det er en liten fare for at et slikt søk kan skape problemer med det pleier nesten uten unntak å fungere. Hvis du vil konfigurere dette manuelt kan du hoppe over dette søket og gjøre endringene i /etc/rc.d/rc.modules eller /etc/modules.conf senere slik at de laster inn den rette kjernemodulen."
+msgstr ""
+"Hvis du vil kan vi gjøre et søk etter hvilken type nettverkskort din maskin "
+"har, og om vi finner en kan vi lage et skript i /etc/rc.d/rc.netdevice som "
+"laster inn en kjernemodul for denne når maskinen startes. Det er en liten "
+"fare for at et slikt søk kan skape problemer med det pleier nesten uten "
+"unntak å fungere. Hvis du vil konfigurere dette manuelt kan du hoppe over "
+"dette søket og gjøre endringene i /etc/rc.d/rc.modules eller /etc/modules."
+"conf senere slik at de laster inn den rette kjernemodulen."
 
 #: netsetup:963
 msgid "probe"
@@ -474,7 +481,11 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "Ingen nettverkskort ble funnet under søket. Noen kort (f.eks ikke-PCI NE2000) krever at man oppgir I/O adressene som skal brukes og kan ikke søkes etter på en trygg måte. Du må nesten konfigurere kortet senere ved å gjøre endringer i /etc/rc.d/rc.modules for hånd eller rekompilere kjernen."
+msgstr ""
+"Ingen nettverkskort ble funnet under søket. Noen kort (f.eks ikke-PCI "
+"NE2000) krever at man oppgir I/O adressene som skal brukes og kan ikke søkes "
+"etter på en trygg måte. Du må nesten konfigurere kortet senere ved å gjøre "
+"endringer i /etc/rc.d/rc.modules for hånd eller rekompilere kjernen."
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -494,8 +505,8 @@ msgstr ""
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
 msgstr ""
 
 #: netsetup:1025
@@ -617,13 +628,17 @@ msgstr ""
 
 #: netsetup:1128
 msgid "Settings accepted.  Basic network configuration is complete."
-msgstr "Innstillingene akseptert. Grunnleggende konfigurasjon av nettverket er ferdigstilt."
+msgstr ""
+"Innstillingene akseptert. Grunnleggende konfigurasjon av nettverket er "
+"ferdigstilt."
 
 #: netsetup:1130
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "Innstillingene forkastet. Kjør 'netsetup' kommandoen igjen hvis du trenger å rekonfigurere nettverket."
+msgstr ""
+"Innstillingene forkastet. Kjør 'netsetup' kommandoen igjen hvis du trenger å "
+"rekonfigurere nettverket."
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

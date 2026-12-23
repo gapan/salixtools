@@ -1,7 +1,7 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Antonio Sardei <laplume@libero.it>, 2011
 # Antonio Sardei <laplume@libero.it>, 2011
@@ -9,14 +9,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:08+0000\n"
 "Last-Translator: Antonio Sardei <laplume@libero.it>\n"
-"Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/it/)\n"
+"Language-Team: Italian (http://www.transifex.com/gapan/salixtools/language/"
+"it/)\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: it\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: service:25
@@ -29,7 +30,9 @@ msgstr "Devi avere i privilegi di amministratore per avviare questa utilità"
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "${BOLDCYAN}Starting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDCYAN}Starting${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
 
 #: service:50 service:62 service:80
 #, sh-format
@@ -41,14 +44,18 @@ msgstr "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "${BOLDYELLOW}Stopping${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDYELLOW}Stopping${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
 
 #: service:69
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
 "${BOLDWHITE}${servicename}${COLOR_RESET} service"
-msgstr "${BOLDCYAN}Restarting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDCYAN}Restarting${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
 
 #: service:89
 #, sh-format

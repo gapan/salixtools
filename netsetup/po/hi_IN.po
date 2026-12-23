@@ -1,21 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Panwar108 <caspian7pena@gmail.com>, 2020,2022
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2022-04-29 11:13+0300\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>, 2020,2022\n"
-"Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/language/hi_IN/)\n"
+"Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
+"language/hi_IN/)\n"
+"Language: hi_IN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: hi_IN\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: netsetup:423 netsetup:448
@@ -24,8 +25,7 @@ msgstr "प्रविष्ट किया गया आईपी पता �
 
 #: netsetup:425
 #, sh-format
-msgid ""
-"There should be $ArG2 groups of numbers seperated by dots, for example:"
+msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr "बिंदु द्वारा पृथक संख्याओं के $ArG2 समूह होना आवश्यक है, उदाहरण :"
 
 #: netsetup:428
@@ -435,10 +435,15 @@ msgid ""
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
 "the module for it at boot time.  There's a slight bit of danger that the "
 "probing can cause problems, but it almost always works.  If you'd rather "
-"configure your system manually, you can skip the probing process and edit "
-"/etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
+"configure your system manually, you can skip the probing process and edit /"
+"etc/rc.d/rc.modules or /etc/modules.conf later to have it load the right "
 "module."
-msgstr "इच्छित हो तो, सिस्टम आपकी मशीन के नेटवर्क कार्ड की पहचान करेगा व सफल रहा तो सिस्टम आरंभ पर मॉड्यूल लोड करने हेतु /etc/rc.d/rc.netdevice स्क्रिप्ट बनाई जाएगी। इस प्रक्रिया में समस्या की संभावना कम होती है। यदि आप सिस्टम को मैनुअल रूप से विन्यस्त करना चाहते हैं तो पहचान प्रक्रिया निरस्त करें व मॉड्यूल लोड करने हेतु /etc/rc.d/rc.modules या /etc/modules.conf बाद में संपादित करें।"
+msgstr ""
+"इच्छित हो तो, सिस्टम आपकी मशीन के नेटवर्क कार्ड की पहचान करेगा व सफल रहा तो सिस्टम "
+"आरंभ पर मॉड्यूल लोड करने हेतु /etc/rc.d/rc.netdevice स्क्रिप्ट बनाई जाएगी। इस प्रक्रिया "
+"में समस्या की संभावना कम होती है। यदि आप सिस्टम को मैनुअल रूप से विन्यस्त करना चाहते हैं तो "
+"पहचान प्रक्रिया निरस्त करें व मॉड्यूल लोड करने हेतु /etc/rc.d/rc.modules या /etc/"
+"modules.conf बाद में संपादित करें।"
 
 #: netsetup:963
 msgid "probe"
@@ -475,7 +480,11 @@ msgid ""
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
 "can't be probed for safely. You'll have to try to configure the card later "
 "by editing /etc/rc.d/rc.modules or recompiling your kernel."
-msgstr "क्षमा करें, सिस्टम हेतु कोई नेटवर्क कार्ड नहीं मिला। कुछ कार्ड (जैसे गैर-पीसीआई NE2000s) उपयोग करने हेतु इनपुट/आउटपुट पता प्रदान करना आवश्यक होता है व सुचारू पहचान नहीं की जा सकती हैं। कार्ड विन्यस्त करने हेतु /etc/rc.d/rc.modules बाद में संपादित करें या कर्नेल पुनः संकलित करें।"
+msgstr ""
+"क्षमा करें, सिस्टम हेतु कोई नेटवर्क कार्ड नहीं मिला। कुछ कार्ड (जैसे गैर-पीसीआई NE2000s) "
+"उपयोग करने हेतु इनपुट/आउटपुट पता प्रदान करना आवश्यक होता है व सुचारू पहचान नहीं की जा "
+"सकती हैं। कार्ड विन्यस्त करने हेतु /etc/rc.d/rc.modules बाद में संपादित करें या कर्नेल पुनः "
+"संकलित करें।"
 
 #: netsetup:1012 netsetup:1023 netsetup:1033
 msgid "NETWORK SETUP COMPLETE"
@@ -495,8 +504,8 @@ msgstr ""
 
 #: netsetup:1024
 msgid ""
-"Your networking system is now configured to use NetworkManager for wired and"
-" wireless network management."
+"Your networking system is now configured to use NetworkManager for wired and "
+"wireless network management."
 msgstr ""
 
 #: netsetup:1025
@@ -624,7 +633,9 @@ msgstr "सेटिंग्स स्वीकृत की गई। सा�
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
-msgstr "सेटिंग्स निरस्त की गई। यदि नेटवर्क सेटिंग्स पुनः विन्यस्त करनी हैं तो 'netsetup' कमांड पुनः निष्पादित करें।"
+msgstr ""
+"सेटिंग्स निरस्त की गई। यदि नेटवर्क सेटिंग्स पुनः विन्यस्त करनी हैं तो 'netsetup' कमांड पुनः "
+"निष्पादित करें।"
 
 #: setup.netsetup:36
 msgid "CONFIGURE NETWORK?"

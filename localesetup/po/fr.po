@@ -1,74 +1,73 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
-# 
+#
 # Translators:
 # Didier Spaier <didier@slint.fr>, 2016
 msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2014-02-05 22:41+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: Didier Spaier <didier@slint.fr>\n"
-"Language-Team: French (http://www.transifex.com/gapan/salixtools/language/fr/)\n"
+"Language-Team: French (http://www.transifex.com/gapan/salixtools/language/"
+"fr/)\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: localesetup:22
-#, sh-format
-msgid "USAGE: localesetup [locale]"
-msgstr "UTILISATION : localesetup [locale]"
+#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+msgid "-s"
+msgstr ""
 
-#: localesetup:23
-#, sh-format
-msgid "EXAMPLE: localesetup en_US"
-msgstr "EXEMPLE : localesetup fr_FR"
-
-#: localesetup:28
-#, sh-format
-msgid "ERROR: Too many arguments"
-msgstr "ERREUR : Trop d'arguments"
-
-#: localesetup:34
-#, sh-format
-msgid "You need root privileges to run this"
-msgstr "Vous avez besoin des droits de 'root' pour exécuter cette commande"
-
-#: localesetup:42
-#, sh-format
-msgid "Setting locale to $locale"
-msgstr "Affecte la locale à $locale"
-
-#: localesetup:44
-#, sh-format
-msgid "ERROR: $newlocale is not a valid locale"
-msgstr "ERREUR : $newlocale n'est pas une locale valide"
-
-#: localesetup:69
+#: localesetup:88
 #, sh-format
 msgid "System language configuration"
 msgstr "Configuration de la langue du système"
 
-#: localesetup:71
+#: localesetup:90
 #, sh-format
 msgid "OK"
 msgstr "Valider"
 
-#: localesetup:72
+#: localesetup:91
 #, sh-format
 msgid "Exit"
 msgstr "Quitter"
 
-#: localesetup:74
+#: localesetup:93
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "La locale actuelle du système est $currentlocale."
 
-#: localesetup:75
+#: localesetup:94
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Veuillez sélectionner votre nouvelle langue :"
+
+#, sh-format
+#~ msgid "USAGE: localesetup [locale]"
+#~ msgstr "UTILISATION : localesetup [locale]"
+
+#, sh-format
+#~ msgid "EXAMPLE: localesetup en_US"
+#~ msgstr "EXEMPLE : localesetup fr_FR"
+
+#, sh-format
+#~ msgid "ERROR: Too many arguments"
+#~ msgstr "ERREUR : Trop d'arguments"
+
+#, sh-format
+#~ msgid "You need root privileges to run this"
+#~ msgstr "Vous avez besoin des droits de 'root' pour exécuter cette commande"
+
+#, sh-format
+#~ msgid "Setting locale to $locale"
+#~ msgstr "Affecte la locale à $locale"
+
+#, sh-format
+#~ msgid "ERROR: $newlocale is not a valid locale"
+#~ msgstr "ERREUR : $newlocale n'est pas une locale valide"
