@@ -35,6 +35,10 @@ set_line(){
 	if grep -q "$2" "$1" 2>/dev/null; then
 		sed -i "s/$2.*/$3/" "$1"
 	else
+		# make sure that the last line is terminated
+		if [ -s "$1" ] && [ -n "$(tail -c 1 "$1")" ]; then
+			echo >> "$1"
+		fi
 		echo "$3" >> "$1"
 	fi
 }
@@ -129,9 +133,7 @@ if [ "$locale" ]; then
 		sed -i "s/\(^\|^#\)Language=.*/Language=$locale_noutf8/" /etc/kde/kdm/kdmrc
 	fi
 	# pam
-	grep -q "^LANG=" /etc/environment && \
-		sed -i "s/^LANG=.*/LANG=$locale/" /etc/environment || \
-		echo "LANG=$locale" >> /etc/environment
+	set_line /etc/environment "^LANG=" "LANG=$locale"
 fi
 
 # end
