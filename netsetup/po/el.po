@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:12+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>, 2016,2022\n"
 "Language-Team: Greek (http://www.transifex.com/gapan/salixtools/language/"
@@ -25,68 +25,117 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: netsetup:423 netsetup:448
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr ""
+
+#: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
 msgstr "Η διεύθυνση IP που εισάγατε δεν είναι έγκυρη"
 
-#: netsetup:425
+#: netsetup:433
 #, sh-format
 msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr "Πρέπει να υπάρχουν $ArG2 ομάδες αριθμών, διαχωρισμένες με τελείες, πχ:"
 
-#: netsetup:428
+#: netsetup:436
 msgid "Please correct any mistakes in the IP."
 msgstr "Παρακαλώ διορθώστε τυχόν λάθη στη διεύθυνση IP."
 
-#: netsetup:430 netsetup:447
+#: netsetup:438 netsetup:455
 msgid "INVALID IP"
 msgstr "ΜΗ ΕΓΚΥΡΗ ΔΙΕΥΘΥΝΣΗ IP"
 
-#: netsetup:430 netsetup:447 netsetup:551 netsetup:698 netsetup:794
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
 msgid "Back"
 msgstr "Πίσω"
 
-#: netsetup:450
+#: netsetup:458
 msgid "Please enter a valid IPv6 address."
 msgstr "Παρακαλώ εισάγετε μια έγκυρη διεύθυνση IPv6."
 
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "ΚΑΜΙΑ ΔΙΕΥΘΥΝΣΗ IPv4"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Δεν έχει οριστεί διεύθυνση IP στο:"
+
 #: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "ΜΗ ΕΓΚΥΡΗ ΜΑΣΚΑ ΔΙΚΤΥΟΥ"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Έχει οριστεί μή έγκυρη μάσκα δικτύου στο:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Έγκυρες μάσκες δικτύου είναι μεταξύ 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "ΚΑΜΙΑ ΔΙΕΥΘΥΝΣΗ IPv6"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "ΜΗ ΕΓΚΥΡΟ ΠΡΟΘΕΜΑ"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Έχει οριστεί μη έγκυρο πρόθεμα στο:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Έγκυρα προθέματα είναι μεταξύ 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "ΤΑΥΤΟΤΗΤΑ VLAN"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Αυτό δεν φαίνεται ως έγκυρη ταυτότητα VLAN."
+
+#: netsetup:578
 msgid "First, we'll need the name you'd like to give your host."
 msgstr "Αρχικά, χρειάζεται ένα όνομα για τον υπολογιστή σας."
 
-#: netsetup:484
+#: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
 msgstr "Μόνο το όνομα του υπολογιστή χρειάζεται τώρα - όχι το όνομα τομέα."
 
-#: netsetup:486
+#: netsetup:582
 msgid "Enter hostname:"
 msgstr "Εισάγετε όνομα υπολογιστή:"
 
-#: netsetup:487
+#: netsetup:583
 msgid "ENTER HOSTNAME"
 msgstr "ΕΙΣΑΓΕΤΕ ΟΝΟΜΑ ΥΠΟΛΟΓΙΣΤΗ"
 
-#: netsetup:487 netsetup:508 netsetup:587 netsetup:613
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
 msgid "Exit"
 msgstr "Έξοδος"
 
-#: netsetup:502
+#: netsetup:598
 msgid "Now, we need the domain name for this machine, such as:"
 msgstr "Τώρα, πρέπει να εισάγετε το όνομα τομέα για τον υπολογιστή, πχ:"
 
-#: netsetup:504
+#: netsetup:600
 msgid "Do not supply a leading '.'"
 msgstr "Μην εισάγετε την αρχική '.'"
 
-#: netsetup:506
+#: netsetup:602
 msgid "Enter domain name for"
 msgstr "Εισάγετε το όνομα υπολογιστή για το"
 
-#: netsetup:508
+#: netsetup:604
 msgid "ENTER DOMAINNAME"
 msgstr "ΕΙΣΑΓΕΤΕ ΟΝΟΜΑ ΥΠΟΛΟΓΙΣΤΗ"
 
-#: netsetup:521
+#: netsetup:617
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
@@ -94,46 +143,37 @@ msgstr ""
 "Κάποια δίκτυα απαιτούν τη ρύθμιση μιας ταυτότητας VLAN ώστε να γίνει σύνδεση "
 "στο δίκτυο."
 
-#: netsetup:523
+#: netsetup:619
 msgid "Do you wish to configure a VLAN ID now?"
 msgstr "Επιθυμείτε να ρυθμίσετε μια ταυτότητα VLAN τώρα;"
 
-#: netsetup:525
+#: netsetup:621
 msgid "Unless you are sure you require a VLAN ID, select 'No'."
 msgstr ""
 "Εκτός αν είστε σίγουροι ότι απαιτείται μια ταυτότητα VLAN, επιλέξτε 'Όχι'."
 
-#: netsetup:526
+#: netsetup:622
 msgid "CONNECT VIA VLAN"
 msgstr "ΣΥΝΔΕΣΗ ΜΕΣΩ VLAN"
 
-#: netsetup:537 netsetup:551 netsetup:1037 netsetup:1060 netsetup:1074
-#: netsetup:1104
-msgid "VLAN ID"
-msgstr "ΤΑΥΤΟΤΗΤΑ VLAN"
-
-#: netsetup:537 netsetup:635 netsetup:677 netsetup:732 netsetup:765
-#: netsetup:828 netsetup:895
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
 msgid "Skip"
 msgstr "Παράλειψη"
 
-#: netsetup:538
+#: netsetup:634
 msgid "Enter the VLAN ID used on this network:"
 msgstr "Εισάγετε την ταυτότητα VLAN γι'αυτό το δίκτυο:"
 
-#: netsetup:552
-msgid "That doesn't appear to be a valid VLAN ID."
-msgstr "Αυτό δεν φαίνεται ως έγκυρη ταυτότητα VLAN."
-
-#: netsetup:566
+#: netsetup:654
 msgid "CONFIGURATION TYPE FOR"
 msgstr "ΕΙΔΟΣ ΡΥΘΜΙΣΗΣ ΓΙΑ"
 
-#: netsetup:569
+#: netsetup:657
 msgid "Now we need to know how your machine connects to the network."
 msgstr "Τώρα πρέπει να δούμε πως συνδέεται ο υπολογιστής σας στο δίκτυο."
 
-#: netsetup:571
+#: netsetup:659
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
@@ -142,7 +182,7 @@ msgstr ""
 "πύλη δικτύου και DNS, χρησιμοποιήστε την επιλογή 'στατική IP', ώστε να "
 "εισάγετε αυτές τις πληροφορίες."
 
-#: netsetup:572
+#: netsetup:660
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
@@ -150,7 +190,7 @@ msgstr ""
 "Αν η διεύθυνση IP σας ανατίθεται από ένα διακομιστή DHCP (συνήθης πρακτική "
 "για ADSL modems), επιλέξτε 'DHCP'."
 
-#: netsetup:574
+#: netsetup:662
 msgid ""
 "Select 'NetworkManager' if you would like to have the NetworkManager daemon "
 "automatically handle your wired and wireless network interfaces (this is "
@@ -160,7 +200,7 @@ msgstr ""
 "αυτόματα τις ενσύρματες και ασύρματες συνδέσεις σας (απλό στη ρύθμιση και "
 "συνήθως λειτουργεί)."
 
-#: netsetup:575
+#: netsetup:663
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
@@ -169,41 +209,41 @@ msgstr ""
 "Autoconfiguration) για την ανάθεση μια διεύθυνσης βασισμένης σε αναγγελίες "
 "router."
 
-#: netsetup:576
+#: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
 msgstr "Αν δεν έχετε κάποια κάρτα δικτύου, επιλέξτε το 'loopback'."
 
-#: netsetup:578
+#: netsetup:666
 msgid "Which type of network setup would you like?"
 msgstr "Τι είδους σύνδεση δικτύου επιθυμείτε;"
 
-#: netsetup:590
+#: netsetup:678
 msgid "Use a static IP address to configure ethernet"
 msgstr "Χρησιμοποιήστε μία στατική διεύθυνση IP"
 
-#: netsetup:591
+#: netsetup:679
 msgid "Use a DHCP server to configure ethernet"
 msgstr "Χρησιμοποιήστε έναν διακομιστή DHCP"
 
-#: netsetup:592
+#: netsetup:680
 msgid "Autoconfigure network using NetworkManager"
 msgstr "Αυτόματη ρύθμιση με το NetworkManager"
 
-#: netsetup:593
+#: netsetup:681
 msgid "Use SLAAC to configure ethernet (IPv6 only)"
 msgstr "Χρήση του SLAAC για το ethernet (μόνο IPv6)"
 
-#: netsetup:594
+#: netsetup:682
 msgid "Set up a loopback connection (modem or no net)"
 msgstr "Δημιουργήστε μία σύνδεση loopback"
 
-#: netsetup:603
+#: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
 msgstr ""
 "Παρακαλώ επιλέξτε το είδος DHCP που χρησιμοποιείτε για τη ρύθμιση του "
 "δικτύου."
 
-#: netsetup:605
+#: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
@@ -211,7 +251,7 @@ msgstr ""
 "Επιλέξτε 'DHCPv4' για ρύθμιση ενός δικτύου IPv4 (το πιο κοινό είδος δικτύο, "
 "και η ασφαλέστερη επιλογή)"
 
-#: netsetup:607
+#: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
@@ -219,27 +259,27 @@ msgstr ""
 "Επιλέξτε 'DHCPv6' για ένα δίκτυο με IPv6 μόνο, ή 'Και τα δύο' για ρύθμιση "
 "και των δύο ειδών δικτύου."
 
-#: netsetup:612
+#: netsetup:700
 msgid "SELECT DHCP TYPE"
 msgstr "ΕΠΙΛΕΞΤΕ ΕΙΔΟΣ DHCP"
 
-#: netsetup:614
+#: netsetup:702
 msgid "An IPv4 based network, with no IPv6 configuration"
 msgstr "Ένα δίκτυο IPv4, χωρίς ρύθμιση IPv6"
 
-#: netsetup:615
+#: netsetup:703
 msgid "An IPv6 based network, with no IPv4 configuration"
 msgstr "Ένα δίκτυο IPv6, χωρίς ρύθμιση IPv4"
 
-#: netsetup:616
+#: netsetup:704
 msgid "Both"
 msgstr "Και τα δύο"
 
-#: netsetup:616
+#: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
 msgstr "Συνδιασμός δικτύων IPv4 και IPv6"
 
-#: netsetup:631
+#: netsetup:719
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
@@ -247,7 +287,7 @@ msgstr ""
 "Κάποιοι πάροχοι δικτύου απαιτούν να οριστεί ένα όνομα DHCP ώστε να "
 "πραγματοποιηθεί σύνδεση."
 
-#: netsetup:632
+#: netsetup:720
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
@@ -255,24 +295,24 @@ msgstr ""
 "Σε αυτή την περίπτωση, θα έχει ανατεθεί ένα όνομα στον υπολογιστή σας, το "
 "οποίο πιθανόν να είναι της μορφής CC-NUMBER-A (εξαρτάται από τον πάροχό σας)."
 
-#: netsetup:633
+#: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
 msgstr "Αν σας έχει ανατεθεί κάποιο όνομα DHCP, παρακαλώ εισάγετέ το παρακάτω."
 
-#: netsetup:634
+#: netsetup:722
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
 msgstr "Αν δεν έχετε κάποιο όνομα DHCP, αφήστε το κενό ή επιλέξτε 'Παράλειψη'."
 
-#: netsetup:635
+#: netsetup:723
 msgid "SET DHCP HOSTNAME"
 msgstr "ΔΩΣΤΕ ΕΝΑ ΟΝΟΜΑ DHCP"
 
-#: netsetup:665
+#: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
 msgstr "Εισάγετε τις διευθύνσεις IPv4 για αυτό τον υπολογιστή."
 
-#: netsetup:666
+#: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
@@ -280,39 +320,39 @@ msgstr ""
 "Μπορείτε να εισάγετε περισσότερες από μία διευθύνσεις IPv4, με μάσκες "
 "δικτύου, χωρισμένες με κενά, σε αυτή τη μορφή:"
 
-#: netsetup:668 netsetup:769
+#: netsetup:756 netsetup:829
 msgid "IP address"
 msgstr "Διεύθυνση IP"
 
-#: netsetup:668
+#: netsetup:756
 msgid "CIDR netmask"
 msgstr "Μάσκα δικτύου CIDR"
 
-#: netsetup:669
+#: netsetup:757
 msgid "For example:"
 msgstr "Για παράδειγμα:"
 
-#: netsetup:671 netsetup:771
+#: netsetup:759 netsetup:831
 msgid "or"
 msgstr "ή"
 
-#: netsetup:672
+#: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
 msgstr "Η παλαιού τύπου μάσκα 255.255.255.0 ισοδυναμεί με 24 σε μορφή CIDR."
 
-#: netsetup:673
+#: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
 msgstr ""
 "Αν δεν εισαχθεί μάσκα δικτύου, θα χρησιμοποιηθεί το 24 ως εξ'ορισμού τιμή."
 
-#: netsetup:675
+#: netsetup:763
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
 msgstr ""
 "Η πρώτη διεύθυνση που θα εισαχθεί θα είναι η κύρια διεύθυνση IPv4 για τον "
 "υπολογιστή αυτό."
 
-#: netsetup:676
+#: netsetup:764
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
@@ -320,39 +360,19 @@ msgstr ""
 "Αν δεν επιθυμείτε να ρυθμίσετε μια στατική διεύθυνση IPv4, απλά αφήστε την "
 "κενή ή επιλέξτε 'Παράλειψη'."
 
-#: netsetup:677
+#: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
 msgstr "ΕΙΣΑΓΕΤΕ ΔΙΕΥΘΥΝΣΕΙΣ IPv4"
 
-#: netsetup:698
-msgid "NO IPv4 ADDRESSES"
-msgstr "ΚΑΜΙΑ ΔΙΕΥΘΥΝΣΗ IPv4"
-
-#: netsetup:699 netsetup:795
-msgid "No IP specified in entry:"
-msgstr "Δεν έχει οριστεί διεύθυνση IP στο:"
-
-#: netsetup:712
-msgid "INVALID NETMASK"
-msgstr "ΜΗ ΕΓΚΥΡΗ ΜΑΣΚΑ ΔΙΚΤΥΟΥ"
-
-#: netsetup:713
-msgid "Invalid netmask specified for entry:"
-msgstr "Έχει οριστεί μή έγκυρη μάσκα δικτύου στο:"
-
-#: netsetup:714
-msgid "Valid netmasks will be in the range 1-32."
-msgstr "Έγκυρες μάσκες δικτύου είναι μεταξύ 1-32."
-
-#: netsetup:732
+#: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
 msgstr "ΕΙΣΑΓΕΤΕ ΔΙΕΥΘΥΝΣΕΙΣ ΠΥΛΗΣ IPv4"
 
-#: netsetup:733
+#: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
 msgstr "Εισάγετε τη διεύθυνση της πύλης IPv4 του δικτύου σας, πχ:"
 
-#: netsetup:736
+#: netsetup:796
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
@@ -360,19 +380,19 @@ msgstr ""
 "Αν δεν υπάρζει κάποια πύλη IPv4 στο δίκτυό σας, αφήστε το κενό ή επιλέξτε "
 "'Παράλειψη'."
 
-#: netsetup:738
+#: netsetup:798
 msgid "Enter IPv4 gateway address:"
 msgstr "Εισάγετε τη διεύθυνση πύλης IPv4:"
 
-#: netsetup:765
+#: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
 msgstr "ΕΙΣΑΓΕΤΕ ΔΙΕΥΘΥΝΣΗ IPv6"
 
-#: netsetup:767
+#: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
 msgstr "Εισάγετε τις διευθύνσεις IPv6 για αυτό τον υπολογιστή."
 
-#: netsetup:768
+#: netsetup:828
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
@@ -380,19 +400,19 @@ msgstr ""
 "Μπορείτε να εισάγετε περισσότερες από μία διευθύνσεις IPv6, με τα προθέματά "
 "τους, χωρισμένες με κενά, σε αυτή τη μορφή:"
 
-#: netsetup:769
+#: netsetup:829
 msgid "prefix"
 msgstr "πρόθεμα"
 
-#: netsetup:770
+#: netsetup:830
 msgid "For example"
 msgstr "Για παράδειγμα"
 
-#: netsetup:772
+#: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
 msgstr "Αν δεν εισαχθεί πρόθεμα, θα χρησιμοποιηθεί το 64 ως εξ'ορισμού τιμή."
 
-#: netsetup:774
+#: netsetup:834
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
@@ -400,31 +420,15 @@ msgstr ""
 "Αν δεν επιθυμείτε να ρυθμίσετε μια στατική διεύθυνση IPv6 ή δεν γνωρίζετε τι "
 "πρέπει να εισάγετε, απλά αφήστε το κενό ή επιλέξτε 'Παράλειψη'."
 
-#: netsetup:794
-msgid "NO IPv6 ADDRESSES"
-msgstr "ΚΑΜΙΑ ΔΙΕΥΘΥΝΣΗ IPv6"
-
-#: netsetup:808
-msgid "INVALID PREFIX"
-msgstr "ΜΗ ΕΓΚΥΡΟ ΠΡΟΘΕΜΑ"
-
-#: netsetup:809
-msgid "Invalid prefix specified for entry:"
-msgstr "Έχει οριστεί μη έγκυρο πρόθεμα στο:"
-
-#: netsetup:810
-msgid "Valid prefixes will be in the range 1-128."
-msgstr "Έγκυρα προθέματα είναι μεταξύ 1-128."
-
-#: netsetup:828
+#: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
 msgstr "ΕΙΣΑΓΕΤΕ ΔΙΕΥΘΥΝΣΕΙΣ ΠΥΛΗΣ IPv6"
 
-#: netsetup:829
+#: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
 msgstr "Εισάγετε τη διεύθυνση της πύλης IPv6 του δικτύου σας, πχ:"
 
-#: netsetup:832
+#: netsetup:864
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
@@ -432,15 +436,15 @@ msgstr ""
 "Αν δεν υπάρζει κάποια πύλη IPv6 στο δίκτυό σας, αφήστε το κενό ή επιλέξτε "
 "'Παράλειψη'."
 
-#: netsetup:834
+#: netsetup:866
 msgid "Enter IPv6 gateway address:"
 msgstr "Εισάγετε τη διεύθυνση πύλης IPv6:"
 
-#: netsetup:858
+#: netsetup:890
 msgid "NO IP ADDRESSES"
 msgstr "ΚΑΜΙΑ ΔΙΕΥΘΥΝΣΗ IP"
 
-#: netsetup:859
+#: netsetup:891
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
@@ -448,39 +452,39 @@ msgstr ""
 "Δεν έχετε ρυθμίσει καμία διεύθυνση IP γι'αυτό τον υπολογιστή. Είστε σίγουροι "
 "ότι επιθυμείτε να συνεχίσετε χωρίς διευθύνσεις IP;"
 
-#: netsetup:872
+#: netsetup:904
 msgid "USE A NAMESERVER?"
 msgstr "ΝΑ ΧΡΗΣΙΜΟΠΟΙΕΙΤΑΙ ΔΙΑΚΟΜΙΣΤΗΣ ΟΝΟΜΑΤΩΝ/ NAMESERVER;"
 
-#: netsetup:872
+#: netsetup:904
 msgid "Will you be accessing a nameserver?"
 msgstr "Θα προσπελάζετε έναν διακομιστή ονομάτων;"
 
-#: netsetup:895
+#: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
 msgstr "ΕΙΣΑΓΕΤΕ ΔΙΕΥΘΥΝΣΗ IP ΔΙΑΚΟΜΙΣΤΗ ΟΝΟΜΑΤΩΝ"
 
-#: netsetup:897
+#: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
 msgstr ""
 "Παρακαλώ δώστε τη διεύθυνση IP του διακομιστή ονομάτων που θα "
 "χρησιμοποιήσετε, όπως"
 
-#: netsetup:899
+#: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
 msgstr ""
 "Είναι δυνατό να προσθέσετε διακομιστές ονομάτων αργότερα κάνοντας "
 "επεξεργασία στο αρχείο"
 
-#: netsetup:902
+#: netsetup:934
 msgid "Primary name server to use:"
 msgstr "Κύριος διακομιστής ονομάτων:"
 
-#: netsetup:955
+#: netsetup:980
 msgid "PROBE FOR NETWORK CARD?"
 msgstr "ΝΑ ΓΙΝΕΙ ΑΝΙΧΝΕΥΣΗ ΚΑΡΤΑΣ ΔΙΚΤΥΟΥ;"
 
-#: netsetup:955
+#: netsetup:980
 msgid ""
 "If you like, we can look to see what kind of network card you have in your "
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
@@ -499,37 +503,37 @@ msgstr ""
 "διαδικασία αναζήτησης και, αργότερα, να κάνετε επεξεργασία του /etc/rc.d/rc."
 "modules ή του /etc/modules.conf για να μπορεί να φορτώνει το σωστό άρθρωμα."
 
-#: netsetup:963
+#: netsetup:988
 msgid "probe"
 msgstr "αναζήτηση"
 
-#: netsetup:963
+#: netsetup:988
 msgid "look for network cards to set up"
 msgstr "αναζήτηση για κάρτες δικτύου προς ρύθμιση"
 
-#: netsetup:964 netsetup:971
+#: netsetup:989 netsetup:996
 msgid "skip"
 msgstr "παράλειψη"
 
-#: netsetup:964
+#: netsetup:989
 msgid "skip probe;  edit /etc/rc.d/rc.modules later"
 msgstr ""
 "Προσπεράστε την αναζήτηση. Επεξεργασθείτε αργότερα το /etc/rc.d/rc.modules"
 
-#: netsetup:977 netsetup:994
+#: netsetup:1002 netsetup:1019
 msgid "CARD DETECTED"
 msgstr "ΑΝΙΧΝΕΥΘΗΚΕ ΚΑΡΤΑ"
 
-#: netsetup:977 netsetup:994
+#: netsetup:1002 netsetup:1019
 #, sh-format
 msgid "A networking card using the $card.o module has been detected."
 msgstr "Ανιχνεύθηκε μια κάρτα δικτύου που χρησιμοποιεί το άρθρωμα $card.o."
 
-#: netsetup:1002
+#: netsetup:1027
 msgid "NO CARD DETECTED"
 msgstr "ΔΕΝ ΑΝΙΧΝΕΥΘΗΚΕ ΚΑΜΙΑ ΚΑΡΤΑ"
 
-#: netsetup:1002
+#: netsetup:1027
 msgid ""
 "Sorry, but no network card could be probed for on your system.  Some cards "
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
@@ -543,24 +547,24 @@ msgstr ""
 "κάνοντας επεξεργασία του /etc/rc.d/rc.modules ή επαναμεταγλωττίζοντας τον "
 "πυρήνα σας."
 
-#: netsetup:1012 netsetup:1023 netsetup:1033
+#: netsetup:1038 netsetup:1049 netsetup:1059
 msgid "NETWORK SETUP COMPLETE"
 msgstr "Η ΡΥΘΜΙΣΗ ΔΙΚΤΥΟΥ ΕΙΝΑΙ ΠΛΗΡΗΣ"
 
-#: netsetup:1012
+#: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
 msgstr "Το σύστημα δικτύου σας έχει ρυθμιστεί για χρήση της σύνδεσης loopback:"
 
-#: netsetup:1015 netsetup:1038 netsetup:1106
+#: netsetup:1041 netsetup:1064 netsetup:1144
 msgid "IP addresses"
 msgstr "Διευθύνσεις IP"
 
-#: netsetup:1017
+#: netsetup:1043
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
 msgstr ""
 "Είναι αυτά σωστά; Επιλέξτε 'Ναι' για να συνεχίσετε, ή 'Όχι' για εγκατάλειψη."
 
-#: netsetup:1024
+#: netsetup:1050
 msgid ""
 "Your networking system is now configured to use NetworkManager for wired and "
 "wireless network management."
@@ -568,7 +572,7 @@ msgstr ""
 "Το σύστημα δικτύου σας είναι τώρα ρυθμισμένο για χρήση του NetworkManager "
 "για ενσύρματες και ασύρματες συνδέσεις."
 
-#: netsetup:1025
+#: netsetup:1051
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
@@ -576,67 +580,67 @@ msgstr ""
 "Για να ρυθμίσετε ασύρματα δίκτυα και να δείτε την κατάστασή τους, προσθέστε "
 "το γραφικό συστατικό του NetworkManager στην επιφάνεια εργασίας σας."
 
-#: netsetup:1027
+#: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
 msgstr ""
 "Είναι αυτά σωστά; Επιλέξτε 'Ναι' για επιβεβαίωση, ή 'Όχι' για εγκατάλειψη."
 
-#: netsetup:1034
+#: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
 msgstr "Το σύστημά σας είναι τώρα ρυθμισμένο για αυτόματη χρήση IP μέσω IPv6:"
 
-#: netsetup:1035 netsetup:1058 netsetup:1070 netsetup:1102
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
 msgstr "Όνομα υπολογιστή"
 
-#: netsetup:1036
+#: netsetup:1062
 msgid "Domain name"
 msgstr "Όνομα τομέα"
 
-#: netsetup:1037 netsetup:1039 netsetup:1104 netsetup:1105
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
 msgid "none"
 msgstr "κανένα"
 
-#: netsetup:1038
+#: netsetup:1064
 msgid "use IPv6 SLAAC"
 msgstr "Χρήση IPv6 SLAAC"
 
-#: netsetup:1039 netsetup:1065 netsetup:1084 netsetup:1109
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
 msgid "Nameserver"
 msgstr "Διακομιστής ονομάτων"
 
-#: netsetup:1041
+#: netsetup:1067
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
 msgstr ""
 "Αν αυτά είναι σωστά, επιλέξτε 'Ναι' για επιβεβαίωση, ή 'Όχι' για εγκατάλειψη."
 
-#: netsetup:1048
+#: netsetup:1074
 msgid "CONFIRM NETWORK SETUP"
 msgstr "ΕΠΙΒΕΒΑΙΩΣΤΕ ΤΙΣ ΡΥΘΜΙΣΕΙΣ ΔΙΚΤΥΟΥ"
 
-#: netsetup:1049
+#: netsetup:1075
 msgid "Accept"
 msgstr "Αποδοχή"
 
-#: netsetup:1050
+#: netsetup:1076
 msgid "Edit"
 msgstr "Επεξεργασία"
 
-#: netsetup:1051
+#: netsetup:1077
 msgid "Abandon"
 msgstr "Εγκατάλειψη"
 
-#: netsetup:1053
+#: netsetup:1079
 msgid "These are the settings you have entered."
 msgstr "Αυτές είναι οι ρυθμίσεις που εισάγατε."
 
-#: netsetup:1054
+#: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
 msgstr ""
 "Για να τις δεχτείτε και για να ολοκληρώσετε τη ρύθμιση δικτύου, πατήστε "
 "ENTER."
 
-#: netsetup:1055
+#: netsetup:1081
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
@@ -644,61 +648,61 @@ msgstr ""
 "Αν χρειάζεται να κάνετε αλλαγές, μπορείτε να επιλέξετε 'Επεξεργασία' (ή να "
 "ρυθμίσετε πάλι το δίκτυο αργότερα χρησιμοποιώντας το 'netsetup')."
 
-#: netsetup:1059 netsetup:1072 netsetup:1103
+#: netsetup:1085 netsetup:1098 netsetup:1141
 msgid "Domain Name"
 msgstr "Όνομα τομέα"
 
-#: netsetup:1061 netsetup:1076
+#: netsetup:1087 netsetup:1104
 msgid "IPv4 Addresses"
 msgstr "Διευθύνσεις IPv4"
 
-#: netsetup:1062 netsetup:1078
+#: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
 msgstr "Πύλη IPv4"
 
-#: netsetup:1063 netsetup:1080
+#: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
 msgstr "Διευθύνσεις IPv6"
 
-#: netsetup:1064 netsetup:1082
+#: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
 msgstr "Πύλη IPv6"
 
-#: netsetup:1099
+#: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
 msgstr "ΕΠΙΒΕΒΑΙΩΣΤΕ ΤΗΝ ΟΛΟΚΛΗΡΩΣΗ ΤΩΝ ΡΥΘΜΙΣΕΩΝ"
 
-#: netsetup:1100
+#: netsetup:1138
 #, sh-format
 msgid "Your networking system is now configured to use DHCP"
 msgstr "Το δίκτυό σας έχει ρυθμιστεί για χρήση DHCP"
 
-#: netsetup:1105
+#: netsetup:1143
 msgid "DHCP hostname"
 msgstr "Όνομα DHCP"
 
-#: netsetup:1106 netsetup:1107 netsetup:1108 netsetup:1109
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
 msgstr "χρήση διακομιστή DHCP"
 
-#: netsetup:1107
+#: netsetup:1145
 msgid "Netmask & Prefix"
 msgstr "Μάσκα δικτύου και πρόθεμα"
 
-#: netsetup:1108
+#: netsetup:1146
 msgid "Gateways"
 msgstr "Πύλες δικτύου"
 
-#: netsetup:1111
+#: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
 msgstr ""
 "Είναι αυτά σωστά; Επιλέξτε 'Ναι' για να συνεχίσετε, ή 'Όχι' για επαναρύθμιση."
 
-#: netsetup:1128
+#: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
 msgstr "Οι ρυθμίσεις έγιναν αποδεκτές. Η βασική ρύθμιση δικτύου ολοκληρώθηκε."
 
-#: netsetup:1130
+#: netsetup:1168
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."

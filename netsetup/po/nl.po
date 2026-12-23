@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:12+0200\n"
 "PO-Revision-Date: 2016-06-09 10:48+0000\n"
 "Last-Translator: Gambit <gambit73@gmail.com>, 2022\n"
 "Language-Team: Dutch (http://www.transifex.com/gapan/salixtools/language/"
@@ -22,69 +22,118 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: netsetup:423 netsetup:448
+#: netsetup:41
+msgid "You need root privileges to run this"
+msgstr ""
+
+#: netsetup:431 netsetup:456
 msgid "The IP address you have entered is not valid."
 msgstr "Het IP adres welke u heeft ingevoerd is fout."
 
-#: netsetup:425
+#: netsetup:433
 #, sh-format
 msgid "There should be $ArG2 groups of numbers seperated by dots, for example:"
 msgstr ""
 "Er behoren $ArG2 nummergroepen te staan gescheiden met punten, bijvoorbeeld:"
 
-#: netsetup:428
+#: netsetup:436
 msgid "Please correct any mistakes in the IP."
 msgstr "Corrigeer alstublieft de fouten in het IP."
 
-#: netsetup:430 netsetup:447
+#: netsetup:438 netsetup:455
 msgid "INVALID IP"
 msgstr "FOUT IP"
 
-#: netsetup:430 netsetup:447 netsetup:551 netsetup:698 netsetup:794
+#: netsetup:438 netsetup:455 netsetup:469 netsetup:502 netsetup:532
 msgid "Back"
 msgstr "Terug"
 
-#: netsetup:450
+#: netsetup:458
 msgid "Please enter a valid IPv6 address."
 msgstr "Voer alstublieft een correct IPv6 adres in."
 
+#: netsetup:469
+msgid "NO IPv4 ADDRESSES"
+msgstr "GEEN IPv4 ADDRESSEN"
+
+#: netsetup:470 netsetup:503
+msgid "No IP specified in entry:"
+msgstr "Geen IP invoer in:"
+
 #: netsetup:482
+msgid "INVALID NETMASK"
+msgstr "ONGELDIGE NETMASK"
+
+#: netsetup:483
+msgid "Invalid netmask specified for entry:"
+msgstr "Ongeldige netmask invoer in:"
+
+#: netsetup:484
+msgid "Valid netmasks will be in the range 1-32."
+msgstr "Geldige netmasks kunnen in de reeks 1-32."
+
+#: netsetup:502
+msgid "NO IPv6 ADDRESSES"
+msgstr "GEEN IPv6 ADDRESSEN"
+
+#: netsetup:515
+msgid "INVALID PREFIX"
+msgstr "ONGELDIGE PREFIX"
+
+#: netsetup:516
+msgid "Invalid prefix specified for entry:"
+msgstr "Ongeldige prefix invoer in:"
+
+#: netsetup:517
+msgid "Valid prefixes will be in the range 1-128."
+msgstr "Geldige prefixes kunnen in de reeks 1-128."
+
+#: netsetup:532 netsetup:633 netsetup:1063 netsetup:1086 netsetup:1100
+#: netsetup:1142
+msgid "VLAN ID"
+msgstr "VLAN ID"
+
+#: netsetup:533
+msgid "That doesn't appear to be a valid VLAN ID."
+msgstr "Dat lijkt geen valide VLAN ID."
+
+#: netsetup:578
 msgid "First, we'll need the name you'd like to give your host."
 msgstr "Eerst hebben we een naam nodig welke u uw host wilt geven."
 
-#: netsetup:484
+#: netsetup:580
 msgid "Only the base hostname is needed right now - not the domain."
 msgstr "Alleen de kale hostnaam is momenteel nodig - niet het domein."
 
-#: netsetup:486
+#: netsetup:582
 msgid "Enter hostname:"
 msgstr "Voer hostnaam in:"
 
-#: netsetup:487
+#: netsetup:583
 msgid "ENTER HOSTNAME"
 msgstr "VOER HOSTNAAM IN:"
 
-#: netsetup:487 netsetup:508 netsetup:587 netsetup:613
+#: netsetup:583 netsetup:604 netsetup:675 netsetup:701
 msgid "Exit"
 msgstr "Afsluiten"
 
-#: netsetup:502
+#: netsetup:598
 msgid "Now, we need the domain name for this machine, such as:"
 msgstr "Nu hebben we de domeinnaam nodig voor deze machine, zoals:"
 
-#: netsetup:504
+#: netsetup:600
 msgid "Do not supply a leading '.'"
 msgstr "Voer geen '.' in als eerste karakter"
 
-#: netsetup:506
+#: netsetup:602
 msgid "Enter domain name for"
 msgstr "Voer de domeinnaam in voor"
 
-#: netsetup:508
+#: netsetup:604
 msgid "ENTER DOMAINNAME"
 msgstr "VOER DOMEINNAAM IN"
 
-#: netsetup:521
+#: netsetup:617
 msgid ""
 "Some advanced networking set ups require a VLAN ID in order to connect to "
 "the network."
@@ -92,45 +141,36 @@ msgstr ""
 "Sommige geavanceerde netwerk instellingen hebben een VLAN ID nodig om het "
 "netwerk te verbinden."
 
-#: netsetup:523
+#: netsetup:619
 msgid "Do you wish to configure a VLAN ID now?"
 msgstr "Wilt u een VLAN ID nu instellen?"
 
-#: netsetup:525
+#: netsetup:621
 msgid "Unless you are sure you require a VLAN ID, select 'No'."
 msgstr "Selecteer 'Nee' als u niet zeker bent dat een VLAN ID nodig is."
 
-#: netsetup:526
+#: netsetup:622
 msgid "CONNECT VIA VLAN"
 msgstr "VERBINDT VIA VLAN"
 
-#: netsetup:537 netsetup:551 netsetup:1037 netsetup:1060 netsetup:1074
-#: netsetup:1104
-msgid "VLAN ID"
-msgstr "VLAN ID"
-
-#: netsetup:537 netsetup:635 netsetup:677 netsetup:732 netsetup:765
-#: netsetup:828 netsetup:895
+#: netsetup:633 netsetup:723 netsetup:765 netsetup:792 netsetup:825
+#: netsetup:860 netsetup:927
 msgid "Skip"
 msgstr "Sla over"
 
-#: netsetup:538
+#: netsetup:634
 msgid "Enter the VLAN ID used on this network:"
 msgstr "Voer het VLAN ID in welke in dit netwerk wordt gebruikt:"
 
-#: netsetup:552
-msgid "That doesn't appear to be a valid VLAN ID."
-msgstr "Dat lijkt geen valide VLAN ID."
-
-#: netsetup:566
+#: netsetup:654
 msgid "CONFIGURATION TYPE FOR"
 msgstr "CONFIGURATIETYPE VOOR"
 
-#: netsetup:569
+#: netsetup:657
 msgid "Now we need to know how your machine connects to the network."
 msgstr "Nu moeten we weten hoe uw computer aan het netwerk verbindt."
 
-#: netsetup:571
+#: netsetup:659
 msgid ""
 "If you have an internal network card and an assigned IP address, gateway, "
 "and DNS, use the 'static IP' choice to enter these values."
@@ -138,7 +178,7 @@ msgstr ""
 "Als u een netwerkkaart en een vast IP adres, gateway en DNS, kies dan 'vast "
 "IP' om deze waarden in te voeren."
 
-#: netsetup:572
+#: netsetup:660
 msgid ""
 "If your IP address is assigned by a DHCP server (commonly used by cable "
 "modem and DSL services), select 'DHCP'."
@@ -146,7 +186,7 @@ msgstr ""
 "Als het IP adres door een DHCP server (gewoonlijk door een modem) wordt "
 "toegewezen, selecteer 'DHCP'."
 
-#: netsetup:574
+#: netsetup:662
 msgid ""
 "Select 'NetworkManager' if you would like to have the NetworkManager daemon "
 "automatically handle your wired and wireless network interfaces (this is "
@@ -156,7 +196,7 @@ msgstr ""
 "draadloze netwerk automatisch wilt beheren (dit is eenvoudig en werkt "
 "meestal goed)."
 
-#: netsetup:575
+#: netsetup:663
 msgid ""
 "IPv6 networks may also use SLAAC (Stateless Address Autoconfiguration) to "
 "assign an address based on Router Advertisments."
@@ -164,39 +204,39 @@ msgstr ""
 "IPv6 netwerken kunnen ook SLAAC (Stateless Address Autoconfiguration) "
 "gebruiken om een adres toe te wijzen op basis van Router Advertenties."
 
-#: netsetup:576
+#: netsetup:664
 msgid "If you do not have a network card, select the 'loopback' choice."
 msgstr "Als u geen netwerkkaart heeft, kies dan 'loopback'"
 
-#: netsetup:578
+#: netsetup:666
 msgid "Which type of network setup would you like?"
 msgstr "Wat voor netwerkinstellingen wilt u hebben?"
 
-#: netsetup:590
+#: netsetup:678
 msgid "Use a static IP address to configure ethernet"
 msgstr "Gebruik een vast IP-adres om ethernet te configureren"
 
-#: netsetup:591
+#: netsetup:679
 msgid "Use a DHCP server to configure ethernet"
 msgstr "Gebruik een DHCP-server om ethernet te configureren"
 
-#: netsetup:592
+#: netsetup:680
 msgid "Autoconfigure network using NetworkManager"
 msgstr "Configureer het netwerk automatisch met NetworkManager"
 
-#: netsetup:593
+#: netsetup:681
 msgid "Use SLAAC to configure ethernet (IPv6 only)"
 msgstr "Gebruik SLAAC om ethernet in te stellen (alleen IPv6)"
 
-#: netsetup:594
+#: netsetup:682
 msgid "Set up a loopback connection (modem or no net)"
 msgstr "Stel een loopback verbinding in (modem of geen netwerk)"
 
-#: netsetup:603
+#: netsetup:691
 msgid "Please select the type of DHCP to use to configure your networking."
 msgstr "Selecteer het soort DHCP om uw netwerk in te stellen."
 
-#: netsetup:605
+#: netsetup:693
 msgid ""
 "Select 'DHCPv4' to configure for an IPv4 network (this is the most common "
 "type of network, and the safe choice)."
@@ -204,7 +244,7 @@ msgstr ""
 "Selecteer 'DHCPv4' om een IPv4 netwerk in te stellen (dit is het meest "
 "gewoonlijke type voor een netwerk en de meest veilige keuze)."
 
-#: netsetup:607
+#: netsetup:695
 msgid ""
 "Select 'DHCPv6' for a pure IPv6 network, or 'Both' to try and set up both "
 "types of network."
@@ -212,27 +252,27 @@ msgstr ""
 "Selecteer 'DHCPv6' voor een puur IPv6 netwerk of 'Beide' om beide typen "
 "netwerk in te stellen."
 
-#: netsetup:612
+#: netsetup:700
 msgid "SELECT DHCP TYPE"
 msgstr "SELECTEER DHCP TYPE"
 
-#: netsetup:614
+#: netsetup:702
 msgid "An IPv4 based network, with no IPv6 configuration"
 msgstr "Een netwerk op basis van IPv4, zonder IPv6 configuratie"
 
-#: netsetup:615
+#: netsetup:703
 msgid "An IPv6 based network, with no IPv4 configuration"
 msgstr "Een netwerk op basis van IPv6, zonder IPv4 configuratie"
 
-#: netsetup:616
+#: netsetup:704
 msgid "Both"
 msgstr "Beide"
 
-#: netsetup:616
+#: netsetup:704
 msgid "A combination of IPv4 and IPv6 networks"
 msgstr "Een combinatie van IPv4 en IPv6 netwerken"
 
-#: netsetup:631
+#: netsetup:719
 msgid ""
 "Some network providers require that the DHCP hostname be set in order to "
 "connect."
@@ -240,7 +280,7 @@ msgstr ""
 "Sommige netwerkproviders vereisen dat de DHCP hostnaam ingesteld moet worden "
 "om verbinding te maken."
 
-#: netsetup:632
+#: netsetup:720
 msgid ""
 "If so, they'll have assigned a hostname to your machine, which may look "
 "something like CC-NUMBER-A (this depends on your ISP)."
@@ -248,25 +288,25 @@ msgstr ""
 "Indien dit het geval is, zullen ze een hostnaam toegewezen hebben aan uw "
 "computer welke eruit kan zien als CC-NUMBER-A (dit hangt van uw provider af)."
 
-#: netsetup:633
+#: netsetup:721
 msgid "If you were assigned a DHCP hostname, please enter it below."
 msgstr "Als u een DHCP hostnaam toegwezen krijgt, voer het dan hieronder in."
 
-#: netsetup:634
+#: netsetup:722
 msgid ""
 "If you do not have a DHCP hostname, just leave it blank or select 'Skip'."
 msgstr ""
 "Als u geen DHCP hostnaam heeft, laat het dan leeg of selecteer 'Sla over'."
 
-#: netsetup:635
+#: netsetup:723
 msgid "SET DHCP HOSTNAME"
 msgstr "STEL DHCP HOSTNAAM IN"
 
-#: netsetup:665
+#: netsetup:753
 msgid "Enter the IPv4 addresses for this host."
 msgstr "Voer de IPv4 adressen in for deze host."
 
-#: netsetup:666
+#: netsetup:754
 msgid ""
 "You may list one or more, space delimited, IPv4 addresses with netmasks in "
 "the format:"
@@ -274,38 +314,38 @@ msgstr ""
 "U kunt één of meerdere, met spaties gescheiden, IPv4 adressen met netmaskers "
 "plaatsen in het formaat:"
 
-#: netsetup:668 netsetup:769
+#: netsetup:756 netsetup:829
 msgid "IP address"
 msgstr "IP adres"
 
-#: netsetup:668
+#: netsetup:756
 msgid "CIDR netmask"
 msgstr "CIDR netmask"
 
-#: netsetup:669
+#: netsetup:757
 msgid "For example:"
 msgstr "Bijvoorbeeld:"
 
-#: netsetup:671 netsetup:771
+#: netsetup:759 netsetup:831
 msgid "or"
 msgstr "of"
 
-#: netsetup:672
+#: netsetup:760
 msgid "Old style netmask 255.255.255.0 is equivalent of 24 in CIDR style."
 msgstr "Oude stijl netmask 255.255.255.0 is gelijk aan 24 in CIDR stijl."
 
-#: netsetup:673
+#: netsetup:761
 msgid "If a netmask is not specified a default of 24 will be used."
 msgstr ""
 "Als een netmask niet gespecificeerd is zal standaard 24 gebruikt worden."
 
-#: netsetup:675
+#: netsetup:763
 msgid ""
 "The first address entered will become the primary IPv4 address of this host."
 msgstr ""
 "Het eerst jingevoerde adres wordt het primaire IPv4 adres van deze host."
 
-#: netsetup:676
+#: netsetup:764
 msgid ""
 "If you do not want to configure a static IPv4 address, just leave it blank "
 "or select 'Skip'."
@@ -313,39 +353,19 @@ msgstr ""
 "Als u geen vast IPv4 adres wilt instellen, laat het leeg of selecteer 'Sla "
 "over'."
 
-#: netsetup:677
+#: netsetup:765
 msgid "ENTER IPv4 ADDRESSES"
 msgstr "VOER IPv4 ADDRESSEN IN"
 
-#: netsetup:698
-msgid "NO IPv4 ADDRESSES"
-msgstr "GEEN IPv4 ADDRESSEN"
-
-#: netsetup:699 netsetup:795
-msgid "No IP specified in entry:"
-msgstr "Geen IP invoer in:"
-
-#: netsetup:712
-msgid "INVALID NETMASK"
-msgstr "ONGELDIGE NETMASK"
-
-#: netsetup:713
-msgid "Invalid netmask specified for entry:"
-msgstr "Ongeldige netmask invoer in:"
-
-#: netsetup:714
-msgid "Valid netmasks will be in the range 1-32."
-msgstr "Geldige netmasks kunnen in de reeks 1-32."
-
-#: netsetup:732
+#: netsetup:792
 msgid "ENTER IPv4 GATEWAY ADDRESS"
 msgstr "VOER IPv4 GATEWAY ADDRES IN"
 
-#: netsetup:733
+#: netsetup:793
 msgid "Enter the address for the IPv4 gateway on your network, such as:"
 msgstr "Voer het adres in van de default IPv4 gateway op je netwerk, zoals:"
 
-#: netsetup:736
+#: netsetup:796
 msgid ""
 "If you don't have an IPv4 gateway on your network, leave it blank or select "
 "'Skip'."
@@ -353,19 +373,19 @@ msgstr ""
 "Als u geen IPv4 gateway heeft binnen uw netwerk, laat het dan leeg of "
 "selecteer 'Sla over'."
 
-#: netsetup:738
+#: netsetup:798
 msgid "Enter IPv4 gateway address:"
 msgstr "Voer IPv4 gateway adres in:"
 
-#: netsetup:765
+#: netsetup:825
 msgid "ENTER IPv6 ADDRESSES"
 msgstr "VOER IPv6 ADDRESSEN IN"
 
-#: netsetup:767
+#: netsetup:827
 msgid "Enter the IPv6 addresses for this host."
 msgstr "Voer de IPv6 adressen in for deze host."
 
-#: netsetup:768
+#: netsetup:828
 msgid ""
 "You may list one or more, space delimited, IPv6 addresses with their "
 "prefixes in the format:"
@@ -373,20 +393,20 @@ msgstr ""
 "U kunt één of meerdere, met spaties gescheiden, IPv6 adressen met hun prefix "
 "plaatsen in het formaat:"
 
-#: netsetup:769
+#: netsetup:829
 msgid "prefix"
 msgstr "prefix"
 
-#: netsetup:770
+#: netsetup:830
 msgid "For example"
 msgstr "Bijvoorbeeld"
 
-#: netsetup:772
+#: netsetup:832
 msgid "If a prefix is not specified a default of 64 will be used."
 msgstr ""
 "Als een prefix niet gespecificeerd is zal standaard 64 gebruikt worden."
 
-#: netsetup:774
+#: netsetup:834
 msgid ""
 "If you do not want to configure a static IPv6 address or don't know what to "
 "put, just leave it blank or select 'Skip'."
@@ -394,31 +414,15 @@ msgstr ""
 "Als u geen vast IPv6 adres wilt instellen, laat het leeg of selecteer 'Sla "
 "over'."
 
-#: netsetup:794
-msgid "NO IPv6 ADDRESSES"
-msgstr "GEEN IPv6 ADDRESSEN"
-
-#: netsetup:808
-msgid "INVALID PREFIX"
-msgstr "ONGELDIGE PREFIX"
-
-#: netsetup:809
-msgid "Invalid prefix specified for entry:"
-msgstr "Ongeldige prefix invoer in:"
-
-#: netsetup:810
-msgid "Valid prefixes will be in the range 1-128."
-msgstr "Geldige prefixes kunnen in de reeks 1-128."
-
-#: netsetup:828
+#: netsetup:860
 msgid "ENTER IPv6 GATEWAY ADDRESS"
 msgstr "VOER IPv6 GATEWAY ADDRES IN"
 
-#: netsetup:829
+#: netsetup:861
 msgid "Enter the address for the IPv6 gateway on your network, such as:"
 msgstr "Voer het adres in van de default IPv6 gateway op je netwerk, zoals:"
 
-#: netsetup:832
+#: netsetup:864
 msgid ""
 "If you don't have an IPv6 gateway on your network, leave it blank or select "
 "'Skip'."
@@ -426,15 +430,15 @@ msgstr ""
 "Als u geen IPv6 gateway heeft binnen uw netwerk, laat het dan leeg of "
 "selecteer 'Sla over'."
 
-#: netsetup:834
+#: netsetup:866
 msgid "Enter IPv6 gateway address:"
 msgstr "Voer IPv6 gateway adres in:"
 
-#: netsetup:858
+#: netsetup:890
 msgid "NO IP ADDRESSES"
 msgstr "GEEN IP ADDRESSEN"
 
-#: netsetup:859
+#: netsetup:891
 msgid ""
 "You have not configured any IP addresses for this host. Are you sure you "
 "want to proceed with no IPs?"
@@ -442,36 +446,36 @@ msgstr ""
 "U heeft geen enkel IP adres ingesteld voor deze host. Weet u zeker dat door "
 "wilt gaan zonder IPs?"
 
-#: netsetup:872
+#: netsetup:904
 msgid "USE A NAMESERVER?"
 msgstr "GEBRUIK JE EEN NAAMSERVER?"
 
-#: netsetup:872
+#: netsetup:904
 msgid "Will you be accessing a nameserver?"
 msgstr "Ga je een naamserver gebruiken?"
 
-#: netsetup:895
+#: netsetup:927
 msgid "ENTER NAMESERVER IP ADDRESS"
 msgstr "VOER NAMESERVER IP ADRESSEN IN"
 
-#: netsetup:897
+#: netsetup:929
 msgid "Please give the IP address of the name server to use, such as"
 msgstr ""
 "Geef alstublieft de IP adressen van de te gebruiken nameserver op, zoals"
 
-#: netsetup:899
+#: netsetup:931
 msgid "You can add more Domain Name Servers later by editing"
 msgstr "U kan later meer Domain Name Servers toevoegen door het wijzigen van"
 
-#: netsetup:902
+#: netsetup:934
 msgid "Primary name server to use:"
 msgstr "Primair te gebruiken nameserver:"
 
-#: netsetup:955
+#: netsetup:980
 msgid "PROBE FOR NETWORK CARD?"
 msgstr "NETWERKKAART DETECTEREN?"
 
-#: netsetup:955
+#: netsetup:980
 msgid ""
 "If you like, we can look to see what kind of network card you have in your "
 "machine, and if we find one create an /etc/rc.d/rc.netdevice script to load "
@@ -488,36 +492,36 @@ msgstr ""
 "handmatig wilt configureren kun je dit detectieproces overslaan en /etc/rc.d/"
 "rc.modules of /etc/modules.conf later bewerken om de juiste module te laden."
 
-#: netsetup:963
+#: netsetup:988
 msgid "probe"
 msgstr "Doorzoek"
 
-#: netsetup:963
+#: netsetup:988
 msgid "look for network cards to set up"
 msgstr "zoeken naar netwerkkaarten om in te stellen"
 
-#: netsetup:964 netsetup:971
+#: netsetup:989 netsetup:996
 msgid "skip"
 msgstr "sla over"
 
-#: netsetup:964
+#: netsetup:989
 msgid "skip probe;  edit /etc/rc.d/rc.modules later"
 msgstr "sla detectie over; bewerk /etc/rc.d/rc.modules later"
 
-#: netsetup:977 netsetup:994
+#: netsetup:1002 netsetup:1019
 msgid "CARD DETECTED"
 msgstr "KAART GEDETECTEERD"
 
-#: netsetup:977 netsetup:994
+#: netsetup:1002 netsetup:1019
 #, sh-format
 msgid "A networking card using the $card.o module has been detected."
 msgstr "Een netwerkkaart die de $card.o module gebruikt werd gevonden."
 
-#: netsetup:1002
+#: netsetup:1027
 msgid "NO CARD DETECTED"
 msgstr "GEEN KAART GEDETECTEERD"
 
-#: netsetup:1002
+#: netsetup:1027
 msgid ""
 "Sorry, but no network card could be probed for on your system.  Some cards "
 "(like non-PCI NE2000s) must be supplied with the I/O address to use and "
@@ -530,23 +534,23 @@ msgstr ""
 "kaart later moeten configureren door bewerking van /etc/rc.d/rc.modules of "
 "het opnieuw compileren van je kernel."
 
-#: netsetup:1012 netsetup:1023 netsetup:1033
+#: netsetup:1038 netsetup:1049 netsetup:1059
 msgid "NETWORK SETUP COMPLETE"
 msgstr "INSTELLEN NETWERK GEREED"
 
-#: netsetup:1012
+#: netsetup:1038
 msgid "Your networking system is now configured to use loopback:"
 msgstr "Uw netwerk is nu ingesteld om loopback te gebruik:en"
 
-#: netsetup:1015 netsetup:1038 netsetup:1106
+#: netsetup:1041 netsetup:1064 netsetup:1144
 msgid "IP addresses"
 msgstr "IP adressen"
 
-#: netsetup:1017
+#: netsetup:1043
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to abandon."
 msgstr "Is dit correct? Druk op 'Ja' om door te gaan of 'Nee' om te annuleren."
 
-#: netsetup:1024
+#: netsetup:1050
 msgid ""
 "Your networking system is now configured to use NetworkManager for wired and "
 "wireless network management."
@@ -554,7 +558,7 @@ msgstr ""
 "Uw netwerk is nu ingesteld om NetworkManager te gebruiken voor bekabeld en "
 "draadloos netwerkbeheer."
 
-#: netsetup:1025
+#: netsetup:1051
 msgid ""
 "To set up wireless networks and view status, add the Network Management "
 "control panel widget to your desktop."
@@ -562,66 +566,66 @@ msgstr ""
 "Om draadloos netwerk in te stellen en de status ervan te zien, voeg de "
 "Network Management control panel widget toe aan uw desktop."
 
-#: netsetup:1027
+#: netsetup:1053
 msgid "Is this correct?  Press 'Yes' to confirm, or 'No' to abandon."
 msgstr ""
 "Is dit correct? Druk op 'Ja' om te bevestigen of 'Nee' om te annuleren."
 
-#: netsetup:1034
+#: netsetup:1060
 msgid "Your system is now set up to autoconfigure an IPv6 IP address:"
 msgstr ""
 "Uw systeem is nu ingesteld om automatisch een IPv6 IP adres in te stellen:"
 
-#: netsetup:1035 netsetup:1058 netsetup:1070 netsetup:1102
+#: netsetup:1061 netsetup:1084 netsetup:1096 netsetup:1140
 msgid "Hostname"
 msgstr "Hostnaam"
 
-#: netsetup:1036
+#: netsetup:1062
 msgid "Domain name"
 msgstr "Domeinnaam"
 
-#: netsetup:1037 netsetup:1039 netsetup:1104 netsetup:1105
+#: netsetup:1063 netsetup:1065 netsetup:1142 netsetup:1143
 msgid "none"
 msgstr "geen"
 
-#: netsetup:1038
+#: netsetup:1064
 msgid "use IPv6 SLAAC"
 msgstr "gebruik IPv6 SLAAC"
 
-#: netsetup:1039 netsetup:1065 netsetup:1084 netsetup:1109
+#: netsetup:1065 netsetup:1091 netsetup:1120 netsetup:1147
 msgid "Nameserver"
 msgstr "Naamserver"
 
-#: netsetup:1041
+#: netsetup:1067
 msgid "If this is correct, hit 'Yes' to confirm, or 'No' to abandon."
 msgstr ""
 "Als dit correct Is, druk op 'Ja' om te bevestigen of 'Nee' om te annuleren."
 
-#: netsetup:1048
+#: netsetup:1074
 msgid "CONFIRM NETWORK SETUP"
 msgstr "BEVESTIG NETWERKINSTELLING"
 
-#: netsetup:1049
+#: netsetup:1075
 msgid "Accept"
 msgstr "Accepteer"
 
-#: netsetup:1050
+#: netsetup:1076
 msgid "Edit"
 msgstr "Wijzig"
 
-#: netsetup:1051
+#: netsetup:1077
 msgid "Abandon"
 msgstr "Annuleer"
 
-#: netsetup:1053
+#: netsetup:1079
 msgid "These are the settings you have entered."
 msgstr "Dit zijn de instellingen welke u heeft ingevoerd."
 
-#: netsetup:1054
+#: netsetup:1080
 msgid "To accept them and complete the networking setup, press ENTER."
 msgstr "Om te accepteren en de netwerk instelling te voltooien, druk op ENTER."
 
-#: netsetup:1055
+#: netsetup:1081
 msgid ""
 "If you need to make any changes, you can do that now using 'Edit' (or "
 "reconfigure later using 'netsetup')."
@@ -629,62 +633,62 @@ msgstr ""
 "Als u wijzigingen moet uitvoeren, kunt u dat nu doen door 'Wijzig' te "
 "gebruiken (of stel later opnieuw in door 'netsetup' te gebruiken)."
 
-#: netsetup:1059 netsetup:1072 netsetup:1103
+#: netsetup:1085 netsetup:1098 netsetup:1141
 msgid "Domain Name"
 msgstr "Domeinnaam"
 
-#: netsetup:1061 netsetup:1076
+#: netsetup:1087 netsetup:1104
 msgid "IPv4 Addresses"
 msgstr "IPv4 adressen"
 
-#: netsetup:1062 netsetup:1078
+#: netsetup:1088 netsetup:1108
 msgid "IPv4 Gateway"
 msgstr "IPv4 Gateway"
 
-#: netsetup:1063 netsetup:1080
+#: netsetup:1089 netsetup:1112
 msgid "IPv6 Addresses"
 msgstr "IPv6 Adressen"
 
-#: netsetup:1064 netsetup:1082
+#: netsetup:1090 netsetup:1116
 msgid "IPv6 Gateway"
 msgstr "IPv6 Gateway"
 
-#: netsetup:1099
+#: netsetup:1137
 msgid "CONFIRM SETUP COMPLETE"
 msgstr "BEVESTIG INSTELLINGEN GEREED"
 
-#: netsetup:1100
+#: netsetup:1138
 #, sh-format
 msgid "Your networking system is now configured to use DHCP"
 msgstr "Uw netwerk is nu ingesteld om DHCP te gebruik:en"
 
-#: netsetup:1105
+#: netsetup:1143
 msgid "DHCP hostname"
 msgstr "DHCP hostnaam"
 
-#: netsetup:1106 netsetup:1107 netsetup:1108 netsetup:1109
+#: netsetup:1144 netsetup:1145 netsetup:1146 netsetup:1147
 msgid "use DHCP server"
 msgstr "gebruik DHCP server"
 
-#: netsetup:1107
+#: netsetup:1145
 msgid "Netmask & Prefix"
 msgstr "Netmask & Prefix"
 
-#: netsetup:1108
+#: netsetup:1146
 msgid "Gateways"
 msgstr "Gateways"
 
-#: netsetup:1111
+#: netsetup:1149
 msgid "Is this correct?  Press 'Yes' to continue, or 'No' to reconfigure."
 msgstr ""
 "Is dit correct? Druk op 'Ja' om door te gaan of 'Nee' om opnieuw in te "
 "stellen."
 
-#: netsetup:1128
+#: netsetup:1166
 msgid "Settings accepted.  Basic network configuration is complete."
 msgstr "Instellingen geaccepteerd. Basisnetwerkinstelling is gereed."
 
-#: netsetup:1130
+#: netsetup:1168
 msgid ""
 "Settings discarded.  Run the 'netsetup' command again if you need to "
 "reconfigure your network settings."
