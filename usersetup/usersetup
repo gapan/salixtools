@@ -324,6 +324,14 @@ setusername() {
 }
 
 ###############################################
+# Run a command that modifies $user and show an error if it fails
+modify() {
+  if ! RES="$("$@" 2>&1)"; then
+    showerror "`eval_gettext 'Failed to modify account'` \"$user\"" "$RES"
+  fi
+}
+
+###############################################
 # Set the main group name
 setgroup() {
   current="$group"
@@ -340,7 +348,7 @@ setgroup() {
     current=""
     return
   fi
-  [ "$group" ] && usermod -g $group $user 2>/dev/null
+  [ "$group" ] && modify usermod -g "$group" "$user"
   current=""
 }
 
@@ -426,8 +434,8 @@ setshell() {
     current=""
     return
   fi
-  if [ "$shell" != "$current" ]; then
-    usermod -s $shell $user 2>/dev/null
+  if [ "$shell" ] && [ "$shell" != "$current" ]; then
+    modify usermod -s "$shell" "$user"
   fi
   current=""
 }
@@ -452,7 +460,7 @@ setmembership() {
   fi
   if [ "$membership" != "$current"  ]; then
     usermodmembership="$(echo $membership | tr " " "," )"
-    usermod -G "$usermodmembership" $user 2>/dev/null
+    modify usermod -G "$usermodmembership" "$user"
   fi
   current=""
 }
@@ -484,10 +492,7 @@ setexpiry() {
 
   # converting dialog outputs DD/MM/YYYY into YYYY-MM-DD for usermod
   expiry="$(echo "$dialogdate" | sed -e "s/^\([0-9]*\)\/\([0-9]*\)\/\([0-9]*\)/\3-\2-\1/")" # usermod date format
-  usermod -e "" $user 2>/dev/null
-  if [ "$expiry" ]; then
-    usermod -e "$expiry" $user 2>/dev/null
-  fi
+  modify usermod -e "$expiry" "$user"
 
 }
 
@@ -548,7 +553,7 @@ setrealname() {
     return
   fi
   if [ "$realname" != "$current" ]; then
-    chfn -f "$realname" $user 2>/dev/null
+    modify chfn -f "$realname" "$user"
   fi
   current=""
 }
@@ -567,7 +572,7 @@ setoffice() {
     return
   fi
   if [ "$office" != "$current" ]; then
-    chfn -r "$office" $user 2>/dev/null
+    modify chfn -r "$office" "$user"
   fi
   current=""
 }
@@ -586,7 +591,7 @@ setworkphone() {
     return
   fi
   if [ "$workphone" != "$current" ]; then
-    chfn -w "$workphone" $user 2>/dev/null
+    modify chfn -w "$workphone" "$user"
   fi
   current=""
 }
@@ -605,7 +610,7 @@ sethomephone() {
     return
   fi
   if [ "$homephone" != "$current" ]; then
-    chfn -h "$homephone" $user 2>/dev/null
+    modify chfn -h "$homephone" "$user"
   fi
   current=""
 }
@@ -622,9 +627,15 @@ setgroupname() {
   --inputbox "`eval_gettext 'Enter the new group name'`   " \
   0 0 $group)
   if [ "$current" ]; then
-    [ "$group" ] && groupmod -n $group $current 2>/dev/null
-  else
-    [ "$group" ] && groupadd $group 2>/dev/null
+    if [ "$group" ] && [ "$group" != "$current" ]; then
+      if ! RES="$(groupmod -n "$group" "$current" 2>&1)"; then
+        showerror "`eval_gettext 'Failed to rename group'` \"$current\"" "$RES"
+      fi
+    fi
+  elif [ "$group" ]; then
+    if ! RES="$(groupadd "$group" 2>&1)"; then
+      showerror "`eval_gettext 'Failed to create group'` \"$group\"" "$RES"
+    fi
   fi
   current=""
 }
