@@ -358,6 +358,8 @@ applykeyboard(){
 		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "$xkboptions" 1>&2 2>/dev/null
 	fi
 	sed -i "s/\(^[ \t]*\/usr\/bin\/loadkeys -u\).*$/\1 $keymap/" /etc/rc.d/rc.keymap
+	# rc.keymap only runs at boot if it is executable
+	chmod 755 /etc/rc.d/rc.keymap
 
 	# set keymap in /etc/X11/xorg.conf.d/50-keymap.conf
 	mkdir -p /etc/X11/xorg.conf.d
