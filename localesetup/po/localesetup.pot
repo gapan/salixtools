@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-02-24 12:54+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,57 +17,31 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: localesetup:22
-#, sh-format
-msgid "USAGE: localesetup [locale]"
+#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+msgid "-s"
 msgstr ""
 
-#: localesetup:23
-#, sh-format
-msgid "EXAMPLE: localesetup en_US"
-msgstr ""
-
-#: localesetup:28
-#, sh-format
-msgid "ERROR: Too many arguments"
-msgstr ""
-
-#: localesetup:34
-#, sh-format
-msgid "You need root privileges to run this"
-msgstr ""
-
-#: localesetup:42
-#, sh-format
-msgid "Setting locale to $locale"
-msgstr ""
-
-#: localesetup:44
-#, sh-format
-msgid "ERROR: $newlocale is not a valid locale"
-msgstr ""
-
-#: localesetup:76
+#: localesetup:88
 #, sh-format
 msgid "System language configuration"
 msgstr ""
 
-#: localesetup:78
+#: localesetup:90
 #, sh-format
 msgid "OK"
 msgstr ""
 
-#: localesetup:79
+#: localesetup:91
 #, sh-format
 msgid "Exit"
 msgstr ""
 
-#: localesetup:81
+#: localesetup:93
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr ""
 
-#: localesetup:82
+#: localesetup:94
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr ""

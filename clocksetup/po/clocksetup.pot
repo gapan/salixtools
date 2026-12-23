@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-02-24 12:54+0200\n"
+"POT-Creation-Date: 2026-12-23 12:33+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,7 +62,7 @@ msgstr ""
 msgid "ERROR: Too many arguments"
 msgstr ""
 
-#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:260
+#: clocksetup:104 clocksetup:168 clocksetup:189 clocksetup:210 clocksetup:262
 #, sh-format
 msgid "OK"
 msgstr ""
@@ -117,7 +117,7 @@ msgstr ""
 msgid "Clock adjustment"
 msgstr ""
 
-#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:261
+#: clocksetup:169 clocksetup:190 clocksetup:211 clocksetup:263
 #, sh-format
 msgid "Cancel"
 msgstr ""
@@ -147,32 +147,32 @@ msgstr ""
 msgid "Please select your time zone..."
 msgstr ""
 
-#: clocksetup:234
-#, sh-format
-msgid "Warning"
-msgstr ""
-
-#: clocksetup:236
-#, sh-format
-msgid "You are already using the ntpd service and clock should be correct."
-msgstr ""
-
-#: clocksetup:240
+#: clocksetup:238
 #, sh-format
 msgid "Error"
 msgstr ""
 
-#: clocksetup:242
+#: clocksetup:240
 #, sh-format
 msgid "Something went wrong. Time was not adjusted."
 msgstr ""
 
-#: clocksetup:262
+#: clocksetup:244
+#, sh-format
+msgid "Warning"
+msgstr ""
+
+#: clocksetup:246
+#, sh-format
+msgid "You are already using the ntpd service and clock should be correct."
+msgstr ""
+
+#: clocksetup:264
 #, sh-format
 msgid "Hardware clock set to UTC?"
 msgstr ""
 
-#: clocksetup:264
+#: clocksetup:266
 #, sh-format
 msgid ""
 "Is the hardware clock set to Coordinated Universal Time (UTC/GMT)? If it is, "
@@ -181,22 +181,22 @@ msgid ""
 "what this is, you should answer NO here."
 msgstr ""
 
-#: clocksetup:265
+#: clocksetup:267
 #, sh-format
 msgid "No"
 msgstr ""
 
-#: clocksetup:265
+#: clocksetup:267
 #, sh-format
 msgid "Hardware clock is set to local time"
 msgstr ""
 
-#: clocksetup:266
+#: clocksetup:268
 #, sh-format
 msgid "Yes"
 msgstr ""
 
-#: clocksetup:266
+#: clocksetup:268
 #, sh-format
 msgid "Hardware clock is set to UTC"
 msgstr ""
