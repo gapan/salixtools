@@ -72,16 +72,7 @@ usage(){
 
 checkdefaults(){
 	# Check for the current keymap
-	if [ ! -e /etc/rc.d/rc.keymap ] ; then 
-	cat << "EORC" > /etc/rc.d/rc.keymap
-#!/bin/sh
-# Load the keyboard map.  More maps are in /usr/share/kbd/keymaps.
-if [ -x /usr/bin/loadkeys ]; then
- /usr/bin/loadkeys -u us.map
-fi
-EORC
-	fi
-	keymap=$(grep "^[[:space:]]*\/usr\/bin\/loadkeys.*" /etc/rc.d/rc.keymap | sed -e 's/^.*loadkeys\([[:space:]]\+-u\)\?[[:space:]]*\(.*\)$/\2/')
+	keymap=$(grep "^[[:space:]]*\/usr\/bin\/loadkeys.*" /etc/rc.d/rc.keymap 2>/dev/null | sed -e 's/^.*loadkeys\([[:space:]]\+-u\)\?[[:space:]]*\(.*\)$/\2/')
 
 	# Check for the running numlock state
 	if [ -x /etc/rc.d/rc.numlock ]; then
@@ -357,6 +348,16 @@ applykeyboard(){
 		/usr/bin/loadkeys -u $keymap 1>&2 2>/dev/null
 		[[ $DISPLAY ]] && [ -x /usr/bin/setxkbmap ] && \
 		/usr/bin/setxkbmap -layout "$xkblayout" -variant "$xkbvariant" -option "" -option "$xkboptions" 1>&2 2>/dev/null
+	fi
+	# Create rc.keymap if it does not exist
+	if [ ! -e /etc/rc.d/rc.keymap ] ; then
+	cat << "EORC" > /etc/rc.d/rc.keymap
+#!/bin/sh
+# Load the keyboard map.  More maps are in /usr/share/kbd/keymaps.
+if [ -x /usr/bin/loadkeys ]; then
+ /usr/bin/loadkeys -u us.map
+fi
+EORC
 	fi
 	sed -i "s/\(^[ \t]*\/usr\/bin\/loadkeys\)[[:space:]].*$/\1 -u $keymap/" /etc/rc.d/rc.keymap
 	# rc.keymap only runs at boot if it is executable
