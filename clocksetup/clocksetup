@@ -155,6 +155,13 @@ gettimezones(){
 	echo $TIMEZONES
 }
 
+showerror(){
+	$dialog \
+	--title "`eval_gettext 'Error'`" \
+	--msgbox \
+	"`eval_gettext 'Something went wrong. Time was not adjusted.'`" 0 0
+}
+
 timemenu(){
 	answer=$($dialog \
 	--stdout \
@@ -165,15 +172,19 @@ timemenu(){
 	"`eval_gettext 'Please set the time...'`" \
 	0 0 $(date "+%H %M %S") )
 
+	# Do nothing if the dialog was cancelled
+	[ -z "$answer" ] && return
+
 	clock="$(echo $answer | cut -d " " -f1)"
 	hour="$(echo $clock | cut -d ":" -f1)"
 	min="$(echo $clock | cut -d ":" -f2)"
 	sec="$(echo $clock | cut -d ":" -f3)"
 
-	if [ "${hour}${min}${sec}" ]; then
-		# keep the current date
-		date -s "$(date +%Y-%m-%d) ${hour}:${min}:${sec}"
+	# keep the current date
+	if date -s "$(date +%Y-%m-%d) ${hour}:${min}:${sec}"; then
 		hwclock --systoh
+	else
+		showerror
 	fi
 }
 
@@ -187,15 +198,19 @@ datemenu(){
 	"`eval_gettext 'Please set the date...'`" \
 	0 0 $(date "+%d %m %Y") )
 
+	# Do nothing if the dialog was cancelled
+	[ -z "$answer" ] && return
+
 	date="$(echo $answer | cut -d " " -f1)"
 	day="$(echo $date | cut -d "/" -f1)"
 	month="$(echo $date | cut -d "/" -f2)"
 	year="$(echo $date | cut -d "/" -f3)"
 
-	if [ "${day}${month}${year}" ]; then
-		# keep the current time
-		date -s "${year}-${month}-${day} $(date +%H:%M:%S)"
+	# keep the current time
+	if date -s "${year}-${month}-${day} $(date +%H:%M:%S)"; then
 		hwclock --systoh
+	else
+		showerror
 	fi
 }
 
@@ -230,10 +245,7 @@ setntp(){
 		if [ $retval -eq 0 ]; then
 			/sbin/hwclock -w
 		else
-			$dialog \
-			--title "`eval_gettext 'Error'`" \
-			--msgbox \
-			"`eval_gettext 'Something went wrong. Time was not adjusted.'`" 0 0
+			showerror
 		fi
 	else
 		$dialog \
