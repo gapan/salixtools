@@ -164,7 +164,7 @@ interactive(){
 
 		# We get the corresponding current path/key.map
 		currentpathkeymap="$(ls */* \
-		| egrep "azerty|qwerty|dvorak|qwertz|olpc" \
+		| egrep "azerty|qwerty|dvorak|qwertz|olpc|fgGIod" \
 		| grep "\/$keymap" \
 		| sed -e 's/^\(.*\).gz$/\1/')"
 
@@ -176,7 +176,7 @@ interactive(){
 			grep -v "^ " | \
 			sed "s/\(.*\)|.*|.*|.*/\1/")"
 	all="$(ls */* \
-		| egrep "azerty|qwerty|dvorak|qwertz|olpc" \
+		| egrep "azerty|qwerty|dvorak|qwertz|olpc|fgGIod" \
 		| egrep 'map.gz' )"
 	
 	for k in $all; do
