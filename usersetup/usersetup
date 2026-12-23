@@ -316,6 +316,11 @@ setgroup() {
   --inputbox \
   "`eval_gettext 'Enter the main group for account'` $user...  " \
   0 0 $group)
+  if [ $? -ne 0 ]; then # Esc was pressed
+    group="$current"
+    current=""
+    return
+  fi
   [ "$group" ] && usermod -g $group $user 2>/dev/null
   current=""
 }
@@ -397,6 +402,11 @@ setshell() {
   "`eval_gettext 'Enter the shell interpreter for account'` $user...  " \
   0 0 \
   $shell)
+  if [ $? -ne 0 ]; then # Esc was pressed
+    shell="$current"
+    current=""
+    return
+  fi
   if [ "$shell" != "$current" ]; then
     usermod -s $shell $user 2>/dev/null
   fi
@@ -416,6 +426,11 @@ setmembership() {
   --inputbox "`eval_gettext 'Add some additional group to the list...'`  " \
   0 0 \
   $usermodmembership)
+  if [ $? -ne 0 ]; then # Esc was pressed
+    membership="$current"
+    current=""
+    return
+  fi
   if [ "$membership" != "$current"  ]; then
     usermodmembership="$(echo $membership | tr " " "," )"
     usermod -G "$usermodmembership" $user 2>/dev/null
@@ -442,6 +457,11 @@ setexpiry() {
   --calendar \
   "`eval_gettext 'Set the account expiry date...'`  " \
   0 0 $dialogdate)
+  case $? in
+    0) ;;
+    1) dialogdate="" ;; # Never
+    *) return ;; # Esc was pressed
+  esac
 
   # converting dialog outputs DD/MM/YYYY into YYYY-MM-DD for usermod
   expiry="$(echo "$dialogdate" | sed -e "s/^\([0-9]*\)\/\([0-9]*\)\/\([0-9]*\)/\3-\2-\1/")" # usermod date format
@@ -503,6 +523,11 @@ setrealname() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the full name of the user'` $user...  " 0 0 "$realname")
+  if [ $? -ne 0 ]; then # Esc was pressed
+    realname="$current"
+    current=""
+    return
+  fi
   if [ "$realname" != "$current" ]; then
     chfn -f "$realname" $user 2>/dev/null
   fi
@@ -517,6 +542,11 @@ setoffice() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter office information for the user'` $user...  " 0 0 "$office")
+  if [ $? -ne 0 ]; then # Esc was pressed
+    office="$current"
+    current=""
+    return
+  fi
   if [ "$office" != "$current" ]; then
     chfn -r "$office" $user 2>/dev/null
   fi
@@ -531,6 +561,11 @@ setworkphone() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the work phone number of the user'` $user...  " 0 0 "$workphone")
+  if [ $? -ne 0 ]; then # Esc was pressed
+    workphone="$current"
+    current=""
+    return
+  fi
   if [ "$workphone" != "$current" ]; then
     chfn -w "$workphone" $user 2>/dev/null
   fi
@@ -545,6 +580,11 @@ sethomephone() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the home phone number of the user'` $user...  " 0 0 "$homephone")
+  if [ $? -ne 0 ]; then # Esc was pressed
+    homephone="$current"
+    current=""
+    return
+  fi
   if [ "$homephone" != "$current" ]; then
     chfn -h "$homephone" $user 2>/dev/null
   fi
