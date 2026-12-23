@@ -98,8 +98,8 @@ locale="$(eval $dialog \
 --stdout \
 --title \"`eval_gettext 'System language configuration'`\" \
 --default-item \"${defaultlocale}\" \
---ok-label "`eval_gettext 'OK'`" \
---cancel-label "`eval_gettext 'Exit'`" \
+--ok-label \"`eval_gettext 'OK'`\" \
+--cancel-label \"`eval_gettext 'Exit'`\" \
 --menu \
 \"\\n`eval_gettext 'The current locale is $currentlocale.'` \\n\\n\
 `eval_gettext 'Please select your preferred system language:'`\" 0 0 11 \
