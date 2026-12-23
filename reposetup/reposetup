@@ -287,6 +287,15 @@ checkoptions(){
 	fi
 }
 
+# Download the mirror list from the specified repository. Succeeds only if
+# the download completed and there are valid "URL COUNTRYCODE" lines in it.
+# Anything else in the downloaded file is discarded.
+fetchmirrors(){
+	wget -q "$1/MIRRORS" -O $TEMPDIR/MIRRORS && \
+		grep "^\(https\?\|ftp\|file\)://[^[:space:]]\+ [A-Z][A-Z][[:space:]]*$" \
+		$TEMPDIR/MIRRORS > $salixtoolsdir/reposetup/repomirrors.new
+}
+
 refreshmirrors(){
 # clean up any old remnants just in case
 rm -f $salixtoolsdir/reposetup/repomirrors.new
@@ -297,7 +306,7 @@ if [[ -z $CURRENTREPO ]]; then
 else
 	message="`eval_gettext 'Refreshing mirror list from'` $CURRENTREPO/MIRRORS"
 	dialog --infobox "$message" 0 0
-	wget -q $CURRENTREPO/MIRRORS -O $salixtoolsdir/reposetup/repomirrors.new
+	fetchmirrors "$CURRENTREPO"
 	retval=$?
 	if [ $retval -eq 0 ]; then
 		REFRESH=0
@@ -318,9 +327,10 @@ if [ $REFRESH -eq 1 ]; then
 		REPO=$( echo $line | sed "s/^\(.*\) [A-Z][A-Z]/\1/" )
 		message="`eval_gettext 'Refreshing mirror list from'` $REPO/MIRRORS"
 		dialog --infobox "$message" 0 0
-		wget -q $REPO/MIRRORS -O $salixtoolsdir/reposetup/repomirrors.new
+		fetchmirrors "$REPO"
 		retval=$?
 		if [ $retval -eq 0 ]; then
+			REFRESH=0
 			break
 		else
 			message="`eval_gettext 'Getting mirror list failed'`"
@@ -328,6 +338,12 @@ if [ $REFRESH -eq 1 ]; then
 			sleep 1
 		fi
 	done < $salixtoolsdir/reposetup/repomirrors
+fi
+
+# keep the old mirror list if a new one could not be downloaded
+if [ $REFRESH -eq 1 ]; then
+	rm -f $salixtoolsdir/reposetup/repomirrors.new
+	return
 fi
 
 # compare the old and new repomirrors files
