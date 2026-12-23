@@ -655,7 +655,10 @@ while [ "1" = "1" ] ; do
 		    --yesno \
 		    "`eval_gettext 'Are you sure you want to delete user $user?'`" 0 0
 		    if [ $? -eq 0 ]; then
-                	    userdel $user 2>/dev/null
+		      # show the reason to the user, if the deletion fails
+		      if ! RES="$(userdel "$user" 2>&1)"; then
+		        $dialog --title "`eval_gettext 'Warning'`" --msgbox "\n `eval_gettext 'Failed to delete account'` \"${user}\"\n\n$RES" 0 0
+		      fi
 		    fi
 	    	fi
                 else
@@ -719,7 +722,10 @@ while [ "1" = "1" ] ; do
 		    --yesno \
 		    "`eval_gettext 'Are you sure you want to delete the $group group?'`" 0 0
 		    if [ $? -eq 0 ]; then
-	                    groupdel $group 2>/dev/null
+		      # show the reason to the user, if the deletion fails
+		      if ! RES="$(groupdel "$group" 2>&1)"; then
+		        $dialog --title "`eval_gettext 'Warning'`" --msgbox "\n `eval_gettext 'Failed to delete group'` \"${group}\"\n\n$RES" 0 0
+		      fi
 		    fi
                   fi
                 else
