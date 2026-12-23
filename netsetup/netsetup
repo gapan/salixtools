@@ -888,7 +888,7 @@ nameserver?"`" 5 80
       DNSDEFAULT="${DNSDEFAULT:-$GATEWAY6}"
     else
       DNSSAMPLE="${DNSSAMPLE:+$DNSSAMPLE or }${IP6ADDRS[0]%:*}:1"
-      DNSDEFAULT="${DNSSAMPLE:-${IP6ADDRS[0]%:*}}:"
+      DNSDEFAULT="${DNSDEFAULT:-${IP6ADDRS[0]%:*}:}"
     fi
   fi
   while [ "$NAMESERVER" = "" ]; do
