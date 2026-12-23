@@ -67,10 +67,10 @@ if [ -n "$1" ]; then
 	fi
 	if is_utf8 "$newlocale"; then
 		locale="$(normalize "$newlocale")"
-		eval_gettext "Setting locale to $locale"
+		eval_gettext 'Setting locale to $locale'
 		echo
 	else
-		eval_gettext "ERROR: $newlocale is not a valid locale"
+		eval_gettext 'ERROR: $newlocale is not a valid locale'
 		echo
 		usage
 	fi
