@@ -54,7 +54,7 @@ if [ "$UID" != "0" ]; then
 	exit 1
 fi
 
-if [ ! -z $1 ]; then
+if [ -n "$1" ]; then
 	newlocale="$1"
 	# use the utf8 equivalent of locales with other encodings
 	if ! is_utf8 "$newlocale" && is_utf8 "${newlocale%%[.@]*}.utf8"; then
