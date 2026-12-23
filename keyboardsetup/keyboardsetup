@@ -33,7 +33,7 @@ init(){
 	buffer="$(mktemp -d -p /tmp temp.XXXXXXXX)"
 
 	# remove the buffer directory on any type of exit
-	trap 'rm -rf $buffer 2>/dev/null' TERM INT EXIT
+	trap 'rm -rf $buffer 2>/dev/null' EXIT
 
 	# Path to the salixtools shared files
 	salixtoolsdir="/usr/share/salixtools/"
