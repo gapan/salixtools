@@ -182,10 +182,10 @@ getsysteminfo() {
     expiry="never"
   fi
   fingerinfo="$(grep -e "^$user:.*$" $pwfile | cut -d : -f 5 )"
-  realname="$(echo $fingerinfo | cut -d , -f 1 )"
-  office="$(echo $fingerinfo | cut -d , -f 2 )"
-  workphone="$(echo $fingerinfo | cut -d , -f 3 )"
-  homephone="$(echo $fingerinfo | cut -d , -f 4 )"
+  realname="$(echo "$fingerinfo" | cut -d , -f 1 )"
+  office="$(echo "$fingerinfo" | cut -d , -f 2 )"
+  workphone="$(echo "$fingerinfo" | cut -d , -f 3 )"
+  homephone="$(echo "$fingerinfo" | cut -d , -f 4 )"
 
 }
 
@@ -265,11 +265,11 @@ checkusername() {
     message="`eval_gettext 'The account name $user already exists, please choose another name...'`  "
   elif [ ! "$user" ]; then
     message="`eval_gettext 'The account name is empty, please correct it...'`  "
-  elif [ "$( echo $user | grep "^[0-9]" )" ]; then
+  elif [ "$( echo "$user" | grep "^[0-9]" )" ]; then
     message="`eval_gettext 'An account name cannot begin with a number, please correct it...'`  "
-  elif [ ! "$user" = "$(echo $user | tr A-Z a-z)" ]; then
+  elif [ ! "$user" = "$(echo "$user" | tr A-Z a-z)" ]; then
     message="`eval_gettext 'An account name cannot contain uppercase characters, please correct it...'`"
-  elif [ ! -z "$( echo $user | grep '\.' )" ]; then
+  elif [ ! -z "$( echo "$user" | grep '\.' )" ]; then
     message="`eval_gettext 'An account name cannot contain punctuation marks, please correct it...'`"
   fi
 }
@@ -285,7 +285,7 @@ setusername() {
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the new account name...'`  " \
   0 0 \
-  $user)
+  "$user")
   [ ! "$user" ] && user="$current"
   if [ "$current" ]; then
     if [ "$user" != "$current" ]; then
@@ -344,7 +344,7 @@ setgroup() {
   --no-cancel \
   --inputbox \
   "`eval_gettext 'Enter the main group for account'` $user...  " \
-  0 0 $group)
+  0 0 "$group")
   if [ $? -ne 0 ]; then # Esc was pressed
     group="$current"
     current=""
@@ -430,7 +430,7 @@ setshell() {
   --inputbox \
   "`eval_gettext 'Enter the shell interpreter for account'` $user...  " \
   0 0 \
-  $shell)
+  "$shell")
   if [ $? -ne 0 ]; then # Esc was pressed
     shell="$current"
     current=""
@@ -454,7 +454,7 @@ setmembership() {
   --no-cancel \
   --inputbox "`eval_gettext 'Add some additional group to the list...'`  " \
   0 0 \
-  $usermodmembership)
+  "$usermodmembership")
   if [ $? -ne 0 ]; then # Esc was pressed
     membership="$current"
     current=""
@@ -630,7 +630,7 @@ setgroupname() {
   --ok-label "`eval_gettext 'OK'`" \
   --no-cancel \
   --inputbox "`eval_gettext 'Enter the new group name'`   " \
-  0 0 $group)
+  0 0 "$group")
   if [ "$current" ]; then
     if [ "$group" ] && [ "$group" != "$current" ]; then
       if ! RES="$(groupmod -n "$group" "$current" 2>&1)"; then
