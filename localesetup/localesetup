@@ -24,6 +24,11 @@ usage(){
 	exit 1
 }
 
+# check if a locale exists and uses UTF-8
+is_utf8(){
+	LC_ALL="$1" locale -k charmap 2>/dev/null | grep -q UTF-8
+}
+
 if [ $# -gt 1 ]; then
 	gettext -s "ERROR: Too many arguments"
 	usage
@@ -37,7 +42,7 @@ fi
 
 if [ ! -z $1 ]; then
 	newlocale="$1"
-	if LANG="$newlocale" locale -k charmap 2>/dev/null|grep -q UTF-8 ; then
+	if is_utf8 "$newlocale"; then
 		locale="$newlocale"
 		eval_gettext "Setting locale to $locale"
 		echo
