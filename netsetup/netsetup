@@ -36,6 +36,12 @@ export TEXTDOMAIN="netsetup"
 export TEXTDOMAINDIR="$T_PX/usr/share/locale"
 . gettext.sh
 
+# Check for root privileges
+if [ "$UID" != "0" ]; then
+  echo "`gettext "You need root privileges to run this"`"
+  exit 1
+fi
+
 # Find out if NetworkManager is installed (nm-online is a small binary in the package)
 [ -x $T_PX/usr/bin/nm-online ] && HAS_NM=1
 
