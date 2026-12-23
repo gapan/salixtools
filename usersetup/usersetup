@@ -579,7 +579,7 @@ setoffice() {
     return
   fi
   if [ "$office" != "$current" ]; then
-    modify chfn -r "$office" "$user"
+    modify chfn -o "$office" "$user"
   fi
   current=""
 }
@@ -598,7 +598,7 @@ setworkphone() {
     return
   fi
   if [ "$workphone" != "$current" ]; then
-    modify chfn -w "$workphone" "$user"
+    modify chfn -p "$workphone" "$user"
   fi
   current=""
 }
