@@ -517,14 +517,14 @@ count=1 ; pw='_'
 while [ "${pw}" != "${password}" ]; do
 	RES=""; password="" ; pw='_'
 
-	message="`eval_gettext 'Enter password for account'` ${1}...  "
+	message="`eval_gettext 'Enter password for account'` ${user}...  "
 	[ $count -ge 2 ] && message="`eval_gettext 'Passwords do not match, please try again...'`"
 	while [ "$(echo -n "${pw}" | wc --chars)" -lt ${minlength} ]; do
 		pw="$(passbox "${message}")" || return 1
 		message="`eval_gettext 'Password is too short (${minlength} chars minimum), please try another one...'`  "		
 	done
 	password="$pw" ; pw='_'
-	message="`eval_gettext 'Enter password again for account'` ${1}...  "
+	message="`eval_gettext 'Enter password again for account'` ${user}...  "
 	pw="$(passbox "${message}")" || return 1
 	
 	if [ "${pw}" == "${password}" ]; then
