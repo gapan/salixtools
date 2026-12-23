@@ -238,8 +238,14 @@ echo "    -h,         `eval_gettext 'This help message'`"
 checkoptions(){
 	while getopts ":hm:lnp" flag
 	do
-		# if switch is unknown or if asking for help
-		if [ $flag = "?" ] || [ $flag = "h" ]; then
+		# if switch is unknown or if its argument is missing
+		if [ "$flag" = "?" ] || [ "$flag" = ":" ]; then
+			usage >&2
+			cleanup
+			exit 1
+		fi
+		# if asking for help
+		if [ "$flag" = "h" ]; then
 			usage
 			cleanup
 			exit 0
