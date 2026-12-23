@@ -26,7 +26,7 @@ configuration files, so that the selected locale becomes the system
 default. Users need to log in again for the change to take effect.
 
 **localesetup** also has a non-interactive mode that can be
-invoked by providing a locale paremeter from the
+invoked by providing a locale parameter from the
 command line.
 
 **localesetup** is part of the **salixtools** package.
