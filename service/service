@@ -57,44 +57,74 @@ waitdaemon(){
   done
 }
 
-start() {
-  chmod 755 $rcdir/rc.$servicename 
-  if [ -r $rcdir/rc.$servicename ]; then
-    echo -e "`eval_gettext '${BOLDCYAN}Starting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`" 
-    [ ! "$(getdaemon ${servicename})" ] && /bin/sh $rcdir/rc.${servicename} start 1>&2 2>/dev/null &
+# Check that the daemon of a service is running, waiting for up to 10 seconds for
+# it to show up. If there is no known daemon for the service, or if there is no
+# such program installed, there is nothing to check, so that's not a failure.
+checkdaemon(){
+  known=""
+  for d in $(sed -n "s/^${1}:.*:\(.*\)$/\1/p" $descdir/*.txt) ; do
+    (PATH="$PATH:/sbin:/usr/sbin"; command -v $d) >/dev/null 2>&1 && known="yes"
+  done
+  [ ! "$known" ] && return 0
+  count=0
+  while [ ! "$(getdaemon $1)" ]; do
+    [ $count -ge 10 ] && return 1
     sleep 1
+    count=$((count + 1))
+  done
+  return 0
+}
+
+startfailed(){
+  echo -e "`eval_gettext '${BOLDRED}Failed to start${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
+  return 1
+}
+
+start() {
+  if [ -r $rcdir/rc.$servicename ]; then
+    chmod 755 $rcdir/rc.$servicename
+    echo -e "`eval_gettext '${BOLDCYAN}Starting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`" 
+    [ "$(getdaemon ${servicename})" ] && return 0
+    /bin/sh $rcdir/rc.${servicename} start >/dev/null 2>&1 || { startfailed; return 1; }
+    # many rc scripts return 0 even if the daemon failed to start
+    sleep 1
+    checkdaemon ${servicename} || startfailed
   else
       echo -e "`eval_gettext 'No ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
+      return 1
   fi
 }
 
 stop() {
   if [ -r $rcdir/rc.${servicename} ]; then
     echo -e "`eval_gettext '${BOLDYELLOW}Stopping${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
-    /bin/sh $rcdir/rc.${servicename} stop 1>&2 2>/dev/null
+    /bin/sh $rcdir/rc.${servicename} stop >/dev/null 2>&1
     sleep 1
     chmod 644 $rcdir/rc.${servicename} 
   else
       echo -e "`eval_gettext 'No ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
+      return 1
   fi
 }
 
 restart() {
-  chmod 755 $rcdir/rc.${servicename}
   if [ -r $rcdir/rc.${servicename} ]; then
+    chmod 755 $rcdir/rc.${servicename}
     echo -e "`eval_gettext '${BOLDCYAN}Restarting${COLOR_RESET} the ${BOLDWHITE}${servicename}${COLOR_RESET} service'`" 
     # look for a case pattern that has restart as one of its alternatives
     if grep -Eq "^[[:space:]]*\(?([^#()]*\|)?[[:space:]]*['\"]?restart['\"]?[[:space:]]*(\|[^#()]*)?\)" $rcdir/rc.${servicename} ; then
-    	/bin/sh $rcdir/rc.${servicename} restart 1>&2 2>/dev/null &
-    	sleep 2
+    	/bin/sh $rcdir/rc.${servicename} restart >/dev/null 2>&1 || { startfailed; return 1; }
     else
-		/bin/sh $rcdir/rc.${servicename} stop 1>&2 2>/dev/null 
+		/bin/sh $rcdir/rc.${servicename} stop >/dev/null 2>&1 
 		sleep 2
 		waitdaemon ${servicename}
-		/bin/sh $rcdir/rc.${servicename} start 1>&2 2>/dev/null 
+		/bin/sh $rcdir/rc.${servicename} start >/dev/null 2>&1 || { startfailed; return 1; }
     fi
+    sleep 2
+    checkdaemon ${servicename} || startfailed
   else
       echo -e "`eval_gettext 'No ${BOLDWHITE}${servicename}${COLOR_RESET} service'`"
+      return 1
   fi
 }
 

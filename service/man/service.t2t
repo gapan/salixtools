@@ -46,6 +46,15 @@ get a list of available service names by running **service list**. System
 scripts that are not included in that list are not accepted.
 
 
+= EXIT STATUS =
+
+//start// and //restart// return 0 if the service was started and 1 if
+it failed to start. A failure is detected either from the exit status of
+the service script or, for services with a known daemon, by checking
+that the daemon is running. //start//, //stop// and //restart// also
+return 1 if there is no such service.
+
+
 = AUTHORS =
 
 - George Vlahavas <vlahavas~at~gmail~dot~com>
