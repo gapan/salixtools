@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:07+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: Alejandro Simón <alejandrosimon@gmx.com>\n"
 "Language-Team: Spanish (http://www.transifex.com/gapan/salixtools/language/"
@@ -19,31 +19,41 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
 msgid "-s"
 msgstr ""
 
-#: localesetup:88
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "Configurar locaización a $locale"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "ERROR: $newlocale no es una localizaqción válida"
+
+#: localesetup:118
 #, sh-format
 msgid "System language configuration"
 msgstr "Configuración del idioma del sistema"
 
-#: localesetup:90
+#: localesetup:120
 #, sh-format
 msgid "OK"
 msgstr "Aceptar"
 
-#: localesetup:91
+#: localesetup:121
 #, sh-format
 msgid "Exit"
 msgstr "Salir"
 
-#: localesetup:93
+#: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "La localización actual es $currentlocale."
 
-#: localesetup:94
+#: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Por favor seleccione su idioma preferido del sistema:"
@@ -63,11 +73,3 @@ msgstr "Por favor seleccione su idioma preferido del sistema:"
 #, sh-format
 #~ msgid "You need root privileges to run this"
 #~ msgstr "Necesita privilegios de administrador para ejecutarlo"
-
-#, sh-format
-#~ msgid "Setting locale to $locale"
-#~ msgstr "Configurar locaización a $locale"
-
-#, sh-format
-#~ msgid "ERROR: $newlocale is not a valid locale"
-#~ msgstr "ERROR: $newlocale no es una localizaqción válida"

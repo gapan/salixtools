@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:07+0200\n"
 "PO-Revision-Date: 2017-09-22 15:56+0000\n"
 "Last-Translator: GabiT. <splanckx@gmail.com>\n"
 "Language-Team: Romanian (http://www.transifex.com/gapan/salixtools/language/"
@@ -19,31 +19,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
 "2:1));\n"
 
-#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
 msgid "-s"
 msgstr ""
 
-#: localesetup:88
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "Setare localizare în $locale"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "EROARE: $newlocale nu este o localizare validă"
+
+#: localesetup:118
 #, sh-format
 msgid "System language configuration"
 msgstr "Configurare localizare sistem"
 
-#: localesetup:90
+#: localesetup:120
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: localesetup:91
+#: localesetup:121
 #, sh-format
 msgid "Exit"
 msgstr "Ieșire"
 
-#: localesetup:93
+#: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "Localizarea curentă este $currentlocale."
 
-#: localesetup:94
+#: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Vă rugăm să selectați localizarea preferată:"
@@ -63,11 +73,3 @@ msgstr "Vă rugăm să selectați localizarea preferată:"
 #, sh-format
 #~ msgid "You need root privileges to run this"
 #~ msgstr "Ai nevoie de privilegii root pentru a rula aceasta"
-
-#, sh-format
-#~ msgid "Setting locale to $locale"
-#~ msgstr "Setare localizare în $locale"
-
-#, sh-format
-#~ msgid "ERROR: $newlocale is not a valid locale"
-#~ msgstr "EROARE: $newlocale nu este o localizare validă"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:07+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: ふうせん Fu-sen. | BALLOON a.k.a. Fu-sen.\n"
 "Language-Team: Japanese (http://www.transifex.com/gapan/salixtools/language/"
@@ -20,31 +20,41 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
 msgid "-s"
 msgstr ""
 
-#: localesetup:88
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "ロケールを $locale に設定"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "エラー: $newlocale は正しいロケールではありません"
+
+#: localesetup:118
 #, sh-format
 msgid "System language configuration"
 msgstr "システム言語設定"
 
-#: localesetup:90
+#: localesetup:120
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: localesetup:91
+#: localesetup:121
 #, sh-format
 msgid "Exit"
 msgstr "終了"
 
-#: localesetup:93
+#: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "現在ロケールは $currentlocale です"
 
-#: localesetup:94
+#: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "システム言語を選択して下さい:"
@@ -64,11 +74,3 @@ msgstr "システム言語を選択して下さい:"
 #, sh-format
 #~ msgid "You need root privileges to run this"
 #~ msgstr "実行するには root 権限が必要です"
-
-#, sh-format
-#~ msgid "Setting locale to $locale"
-#~ msgstr "ロケールを $locale に設定"
-
-#, sh-format
-#~ msgid "ERROR: $newlocale is not a valid locale"
-#~ msgstr "エラー: $newlocale は正しいロケールではありません"

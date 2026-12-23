@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:07+0200\n"
 "PO-Revision-Date: 2017-09-19 09:10+0000\n"
 "Last-Translator: Yarema aka Knedlyk <yupadmin@gmail.com>\n"
 "Language-Team: Ukrainian (http://www.transifex.com/gapan/salixtools/language/"
@@ -20,31 +20,41 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: localesetup:22 localesetup:23 localesetup:28 localesetup:34
+#: localesetup:22 localesetup:23 localesetup:52 localesetup:58
 msgid "-s"
 msgstr ""
 
-#: localesetup:88
+#: localesetup:70
+#, sh-format
+msgid "Setting locale to $locale"
+msgstr "Налаштування локалі до $locale"
+
+#: localesetup:73
+#, sh-format
+msgid "ERROR: $newlocale is not a valid locale"
+msgstr "ПОМИЛКА: $newlocale не є правильною локаллю"
+
+#: localesetup:118
 #, sh-format
 msgid "System language configuration"
 msgstr "Налаштування системної мови"
 
-#: localesetup:90
+#: localesetup:120
 #, sh-format
 msgid "OK"
 msgstr "ОК"
 
-#: localesetup:91
+#: localesetup:121
 #, sh-format
 msgid "Exit"
 msgstr "Вихід"
 
-#: localesetup:93
+#: localesetup:123
 #, sh-format
 msgid "The current locale is $currentlocale."
 msgstr "Поточна локаль є $currentlocale."
 
-#: localesetup:94
+#: localesetup:124
 #, sh-format
 msgid "Please select your preferred system language:"
 msgstr "Будь ласка, виберіть Вашу улюблену системну мову:"
@@ -64,11 +74,3 @@ msgstr "Будь ласка, виберіть Вашу улюблену сист
 #, sh-format
 #~ msgid "You need root privileges to run this"
 #~ msgstr "Вам потрібно права суперкористувача для запуску цього"
-
-#, sh-format
-#~ msgid "Setting locale to $locale"
-#~ msgstr "Налаштування локалі до $locale"
-
-#, sh-format
-#~ msgid "ERROR: $newlocale is not a valid locale"
-#~ msgstr "ПОМИЛКА: $newlocale не є правильною локаллю"
