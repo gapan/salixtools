@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:20+0200\n"
 "PO-Revision-Date: 2017-09-19 09:12+0000\n"
 "Last-Translator: gapan <vlahavas@gmail.com>\n"
 "Language-Team: Finnish (http://www.transifex.com/gapan/salixtools/language/"
@@ -93,13 +93,13 @@ msgstr "Poista ryhmiä"
 msgid "Account properties"
 msgstr "Tilin ominaisuudet"
 
-#: usersetup:74 usersetup:239
+#: usersetup:74 usersetup:241
 #, sh-format
 msgid "Properties"
 msgstr "Ominaisuudet"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:240
+#: usersetup:161 usersetup:198 usersetup:242
 #, sh-format
 msgid "Back"
 msgstr "Takaisin"
@@ -114,7 +114,7 @@ msgstr "Valitse tili jonka ominaisuudet näytetään..."
 msgid "Account deletion"
 msgstr "Tilin poisto"
 
-#: usersetup:91 usersetup:160 usersetup:653 usersetup:720
+#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
 #, sh-format
 msgid "Delete"
 msgstr "Poista"
@@ -154,7 +154,7 @@ msgstr "Jäsenyydet"
 msgid "Select a group to view memberships for..."
 msgstr "Valitse ryhmä jonka jäsenyydet näytetään..."
 
-#: usersetup:141 usersetup:522
+#: usersetup:141 usersetup:629
 #, sh-format
 msgid "Group name"
 msgstr "Ryhmän nimi"
@@ -184,169 +184,192 @@ msgstr "Valitse ryhmä joka poistetaan..."
 msgid "Detailed information for account"
 msgstr "Tilin yksityiskohtaiset tiedot"
 
-#: usersetup:202 usersetup:464 usersetup:571
+#: usersetup:202 usersetup:551 usersetup:684
 #, sh-format
 msgid "Full name"
 msgstr "Koko nimi"
 
-#: usersetup:203 usersetup:262 usersetup:547
+#: usersetup:203 usersetup:284 usersetup:660
 #, sh-format
 msgid "Account name"
 msgstr "Tilin nimi"
 
-#: usersetup:204 usersetup:551
+#: usersetup:204 usersetup:664
 #, sh-format
 msgid "Main Group"
 msgstr "Pääryhmä"
 
-#: usersetup:205 usersetup:329 usersetup:555
+#: usersetup:205 usersetup:390 usersetup:668
 #, sh-format
 msgid "Home directory"
 msgstr "Kotihakemisto"
 
-#: usersetup:206 usersetup:355 usersetup:563
+#: usersetup:206 usersetup:427 usersetup:676
 #, sh-format
 msgid "Shell"
 msgstr "Tulkki"
 
-#: usersetup:207 usersetup:559
+#: usersetup:207 usersetup:672
 #, sh-format
 msgid "Other groups"
 msgstr "Muut ryhmät"
 
-#: usersetup:208 usersetup:567
+#: usersetup:208 usersetup:680
 #, sh-format
 msgid "Expiry"
 msgstr "Päättyminen"
 
-#: usersetup:209 usersetup:575
+#: usersetup:209 usersetup:688
 #, sh-format
 msgid "Office"
 msgstr "Toimisto"
 
-#: usersetup:210 usersetup:492 usersetup:579
+#: usersetup:210 usersetup:589 usersetup:692
 #, sh-format
 msgid "Work phone"
 msgstr "Puhelin (työ)"
 
-#: usersetup:211 usersetup:506 usersetup:583
+#: usersetup:211 usersetup:608 usersetup:696
 #, sh-format
 msgid "Home phone"
 msgstr "Puhelin (koti)"
 
-#: usersetup:238 usersetup:248
+#: usersetup:240 usersetup:250
 #, sh-format
 msgid "Group members"
 msgstr "Ryhmän jäsenet"
 
-#: usersetup:242
+#: usersetup:244
 #, sh-format
 msgid "Members of group"
 msgstr "Ryhmän jäsenet"
 
-#: usersetup:250
+#: usersetup:252
 #, sh-format
 msgid "There are no accounts in group"
 msgstr "Ryhmässä ei ole tilejä"
 
-#: usersetup:264
-#, sh-format
-msgid "Enter the new account name..."
-msgstr "Syötä uusi tilin nimi..."
-
-#: usersetup:273
+#: usersetup:263
 #, sh-format
 msgid "An account name cannot contain a space, please correct it..."
 msgstr "Tilin nimi ei voi sisältää välilyöntiä, ole hyvä ja korjaa se..."
 
-#: usersetup:275
+#: usersetup:265
 #, sh-format
 msgid "The account name $user already exists, please choose another name..."
 msgstr "Tili nimeltä $user on jo olemassa, ole hyvä ja valitse toinen nimi..."
 
-#: usersetup:277
+#: usersetup:267
 #, sh-format
 msgid "The account name is empty, please correct it..."
 msgstr "Tilin nimi on tyhjä, ole hyvä ja korjaa se..."
 
-#: usersetup:279
+#: usersetup:269
 #, sh-format
 msgid "An account name cannot begin with a number, please correct it..."
 msgstr "Tilin nimi ei voi alkaa numerolla, ole hyvä ja korjaa se..."
 
-#: usersetup:281
+#: usersetup:271
 #, sh-format
 msgid ""
 "An account name cannot contain uppercase characters, please correct it..."
 msgstr "Tilin nimi ei voi sisältää isoja kirjaimia, ole hyvä ja korjaa se..."
 
-#: usersetup:283
+#: usersetup:273
 #, sh-format
 msgid "An account name cannot contain punctuation marks, please correct it..."
 msgstr "Tilin nimi ei voi sisältää välimerkkejä, ole hyvä ja korjaa se..."
 
-#: usersetup:313
+#: usersetup:286
+#, sh-format
+msgid "Enter the new account name..."
+msgstr "Syötä uusi tilin nimi..."
+
+#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
+#, fuzzy, sh-format
+msgid "Failed to modify account"
+msgstr "Salasanan asettaminen tilille epäonnistui"
+
+#: usersetup:321
+#, fuzzy, sh-format
+msgid "Failed to create account"
+msgstr "Salasanan asettaminen tilille epäonnistui"
+
+#: usersetup:342
 #, sh-format
 msgid "Group membership"
 msgstr "Ryhmän jäsenyys"
 
-#: usersetup:314 usersetup:330 usersetup:356 usersetup:376 usersetup:401
-#: usersetup:465 usersetup:479 usersetup:493 usersetup:507 usersetup:523
+#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
+#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
 #, sh-format
 msgid "OK"
 msgstr "OK"
 
-#: usersetup:317
+#: usersetup:346
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "Syötä pääryhmä tilille"
 
-#: usersetup:332
+#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
+#: usersetup:831 usersetup:841
+#, sh-format
+msgid "Warning"
+msgstr "Varoitus"
+
+#: usersetup:393
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "Syötä kotihakemisto tilille"
 
-#: usersetup:359
+#: usersetup:402
+#, sh-format
+msgid ""
+"The home directory was changed, but no files were moved and file ownership "
+"was not modified."
+msgstr ""
+
+#: usersetup:431
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "Syötä komentotulkki tilille"
 
-#: usersetup:375
+#: usersetup:452
 #, sh-format
 msgid "Additional group membership"
 msgstr "Ylimääräinen ryhmän jäsenyys"
 
-#: usersetup:378
+#: usersetup:455
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "Lisää jokin ylimääräinen ryhmä listaan..."
 
-#: usersetup:400
+#: usersetup:482
 #, sh-format
 msgid "Expiry date"
 msgstr "Päättymispäivä"
 
-#: usersetup:402
+#: usersetup:484
 #, sh-format
 msgid "Never"
 msgstr "Ei koskaan"
 
-#: usersetup:405
+#: usersetup:487
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "Aseta tilin päättymispäivä..."
 
-#: usersetup:436
+#: usersetup:520
 #, sh-format
 msgid "Enter password for account"
 msgstr "Syötä salasana tilille"
 
-#: usersetup:437
+#: usersetup:521
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "Salasanat eivät sovi yhteen, ole hyvä ja yritä uudelleen..."
 
-#: usersetup:440
+#: usersetup:524
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
@@ -354,93 +377,97 @@ msgstr ""
 "Salasana on liian lyhyt (${minlength} chars minimum), ole hyvä ja kokeile "
 "toista..."
 
-#: usersetup:443
+#: usersetup:527
 #, sh-format
 msgid "Enter password again for account"
 msgstr "Syötä salasana tilille uudelleen"
 
-#: usersetup:450
+#: usersetup:535
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "Salasanan asettaminen tilille epäonnistui"
 
-#: usersetup:467
+#: usersetup:554
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "Syötä käyttäjän koko nimi"
 
-#: usersetup:478
+#: usersetup:570
 #, sh-format
 msgid "Office information"
 msgstr "Toimiston tiedot"
 
-#: usersetup:481
+#: usersetup:573
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "Syötä toimiston tiedot käyttäjälle"
 
-#: usersetup:495
+#: usersetup:592
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "Syötä käyttäjän puhelinnumero (työ)"
 
-#: usersetup:509
+#: usersetup:611
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "Syötä käyttäjän puhelinnumero (koti)"
 
-#: usersetup:525
+#: usersetup:632
 #, sh-format
 msgid "Enter the new group name"
 msgstr "Syötä uusi ryhmän nimi"
 
-#: usersetup:620 usersetup:641 usersetup:650 usersetup:660 usersetup:717
-#: usersetup:727
-#, sh-format
-msgid "Warning"
-msgstr "Varoitus"
+#: usersetup:637
+#, fuzzy, sh-format
+msgid "Failed to rename group"
+msgstr "Poista ryhmiä"
 
-#: usersetup:650
+#: usersetup:642
+#, fuzzy, sh-format
+msgid "Failed to create group"
+msgstr "Poista ryhmiä"
+
+#: usersetup:763
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "Et voi poistaa tiliä"
 
-#: usersetup:652
+#: usersetup:765
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "Vahvista käyttäjän poisto"
 
-#: usersetup:654 usersetup:721
+#: usersetup:767 usersetup:835
 #, sh-format
 msgid "Cancel"
 msgstr "Peruuta"
 
-#: usersetup:656
+#: usersetup:769
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "Oletko varma että haluat poistaa käyttäjän $user?"
 
-#: usersetup:660
+#: usersetup:773
 #, fuzzy, sh-format
 msgid "Failed to delete account"
 msgstr "Salasanan asettaminen tilille epäonnistui"
 
-#: usersetup:717
+#: usersetup:831
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "Et voi poistaa ryhmää"
 
-#: usersetup:719
+#: usersetup:833
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "Vahvista ryhmän poisto"
 
-#: usersetup:723
+#: usersetup:837
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "Oletko varma että haluat poistaa ryhmän $group?"
 
-#: usersetup:727
+#: usersetup:841
 #, fuzzy, sh-format
 msgid "Failed to delete group"
 msgstr "Poista ryhmiä"

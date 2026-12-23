@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 12:33+0200\n"
+"POT-Creation-Date: 2026-12-23 13:20+0200\n"
 "PO-Revision-Date: 2020-06-26 14:53+0000\n"
 "Last-Translator: Panwar108 <caspian7pena@gmail.com>\n"
 "Language-Team: Hindi (India) (http://www.transifex.com/gapan/salixtools/"
@@ -94,13 +94,13 @@ msgstr "समूह हटाएँ"
 msgid "Account properties"
 msgstr "अकाउंट विशेषताएँ"
 
-#: usersetup:74 usersetup:239
+#: usersetup:74 usersetup:241
 #, sh-format
 msgid "Properties"
 msgstr "विशेषताएँ"
 
 #: usersetup:75 usersetup:92 usersetup:109 usersetup:126 usersetup:143
-#: usersetup:161 usersetup:198 usersetup:240
+#: usersetup:161 usersetup:198 usersetup:242
 #, sh-format
 msgid "Back"
 msgstr "वापस"
@@ -115,7 +115,7 @@ msgstr "विशेषताएँ देखने हेतु अकाउं
 msgid "Account deletion"
 msgstr "अकाउंट हटाना"
 
-#: usersetup:91 usersetup:160 usersetup:653 usersetup:720
+#: usersetup:91 usersetup:160 usersetup:766 usersetup:834
 #, sh-format
 msgid "Delete"
 msgstr "हटाएँ"
@@ -155,7 +155,7 @@ msgstr "सदस्यताएँ"
 msgid "Select a group to view memberships for..."
 msgstr "सदस्यताएँ देखने हेतु समूह चयनित करें ..."
 
-#: usersetup:141 usersetup:522
+#: usersetup:141 usersetup:629
 #, sh-format
 msgid "Group name"
 msgstr "समूह नाम"
@@ -185,261 +185,288 @@ msgstr "हटाने हेतु समूह चुनें ..."
 msgid "Detailed information for account"
 msgstr "अकाउंट हेतु विस्तृत जानकारी"
 
-#: usersetup:202 usersetup:464 usersetup:571
+#: usersetup:202 usersetup:551 usersetup:684
 #, sh-format
 msgid "Full name"
 msgstr "पूर्ण नाम"
 
-#: usersetup:203 usersetup:262 usersetup:547
+#: usersetup:203 usersetup:284 usersetup:660
 #, sh-format
 msgid "Account name"
 msgstr "अकाउंट नाम"
 
-#: usersetup:204 usersetup:551
+#: usersetup:204 usersetup:664
 #, sh-format
 msgid "Main Group"
 msgstr "मुख्य समूह"
 
-#: usersetup:205 usersetup:329 usersetup:555
+#: usersetup:205 usersetup:390 usersetup:668
 #, sh-format
 msgid "Home directory"
 msgstr "होम डायरेक्टरी"
 
-#: usersetup:206 usersetup:355 usersetup:563
+#: usersetup:206 usersetup:427 usersetup:676
 #, sh-format
 msgid "Shell"
 msgstr "शैल"
 
-#: usersetup:207 usersetup:559
+#: usersetup:207 usersetup:672
 #, sh-format
 msgid "Other groups"
 msgstr "अन्य समूह"
 
-#: usersetup:208 usersetup:567
+#: usersetup:208 usersetup:680
 #, sh-format
 msgid "Expiry"
 msgstr "समापन"
 
-#: usersetup:209 usersetup:575
+#: usersetup:209 usersetup:688
 #, sh-format
 msgid "Office"
 msgstr "ऑफिस"
 
-#: usersetup:210 usersetup:492 usersetup:579
+#: usersetup:210 usersetup:589 usersetup:692
 #, sh-format
 msgid "Work phone"
 msgstr "कार्य फोन"
 
-#: usersetup:211 usersetup:506 usersetup:583
+#: usersetup:211 usersetup:608 usersetup:696
 #, sh-format
 msgid "Home phone"
 msgstr "गृह फोन"
 
-#: usersetup:238 usersetup:248
+#: usersetup:240 usersetup:250
 #, sh-format
 msgid "Group members"
 msgstr "समूह सदस्य"
 
-#: usersetup:242
+#: usersetup:244
 #, sh-format
 msgid "Members of group"
 msgstr "समूह के सदस्य"
 
-#: usersetup:250
+#: usersetup:252
 #, sh-format
 msgid "There are no accounts in group"
 msgstr "समूह में कोई अकाउंट नहीं है"
 
-#: usersetup:264
-#, sh-format
-msgid "Enter the new account name..."
-msgstr "नया अकाउंट नाम दर्ज करें ..."
-
-#: usersetup:273
+#: usersetup:263
 #, sh-format
 msgid "An account name cannot contain a space, please correct it..."
 msgstr "अकाउंट नाम में रिक्त अक्षर नहीं होना चाहिए, कृपया इसे सही करें ..."
 
-#: usersetup:275
+#: usersetup:265
 #, sh-format
 msgid "The account name $user already exists, please choose another name..."
 msgstr "अकाउंट नाम $user पहले से मौजूद है, कृपया अन्य नाम चुनें ..."
 
-#: usersetup:277
+#: usersetup:267
 #, sh-format
 msgid "The account name is empty, please correct it..."
 msgstr "अकाउंट नाम रिक्त है, कृपया इसे सही करें ..."
 
-#: usersetup:279
+#: usersetup:269
 #, sh-format
 msgid "An account name cannot begin with a number, please correct it..."
 msgstr "अकाउंट नाम संख्या से आरंभ नहीं होना चाहिए, कृपया इसे सही करें ..."
 
-#: usersetup:281
+#: usersetup:271
 #, sh-format
 msgid ""
 "An account name cannot contain uppercase characters, please correct it..."
 msgstr "अकाउंट नाम में अपरकेस अक्षर नहीं होने चाहिए, कृपया इसे सही करें ..."
 
-#: usersetup:283
+#: usersetup:273
 #, sh-format
 msgid "An account name cannot contain punctuation marks, please correct it..."
 msgstr "अकाउंट नाम में विराम चिन्ह नहीं होने चाहिए, कृपया इसे सही करें ..."
 
-#: usersetup:313
+#: usersetup:286
+#, sh-format
+msgid "Enter the new account name..."
+msgstr "नया अकाउंट नाम दर्ज करें ..."
+
+#: usersetup:297 usersetup:332 usersetup:398 usersetup:416
+#, fuzzy, sh-format
+msgid "Failed to modify account"
+msgstr "अकाउंट हेतु कूटशब्द सेट करने में विफल"
+
+#: usersetup:321
+#, fuzzy, sh-format
+msgid "Failed to create account"
+msgstr "अकाउंट हेतु कूटशब्द सेट करने में विफल"
+
+#: usersetup:342
 #, sh-format
 msgid "Group membership"
 msgstr "समूह सदस्यता"
 
-#: usersetup:314 usersetup:330 usersetup:356 usersetup:376 usersetup:401
-#: usersetup:465 usersetup:479 usersetup:493 usersetup:507 usersetup:523
+#: usersetup:343 usersetup:391 usersetup:428 usersetup:453 usersetup:483
+#: usersetup:552 usersetup:571 usersetup:590 usersetup:609 usersetup:630
 #, sh-format
 msgid "OK"
 msgstr "ठीक है"
 
-#: usersetup:317
+#: usersetup:346
 #, sh-format
 msgid "Enter the main group for account"
 msgstr "अकाउंट हेतु मुख्य समूह दर्ज करें"
 
-#: usersetup:332
+#: usersetup:360 usersetup:733 usersetup:754 usersetup:763 usersetup:773
+#: usersetup:831 usersetup:841
+#, sh-format
+msgid "Warning"
+msgstr "चेतावनी"
+
+#: usersetup:393
 #, sh-format
 msgid "Enter the home directory for account"
 msgstr "अकाउंट हेतु होम डायरेक्टरी दर्ज करें"
 
-#: usersetup:359
+#: usersetup:402
+#, sh-format
+msgid ""
+"The home directory was changed, but no files were moved and file ownership "
+"was not modified."
+msgstr ""
+
+#: usersetup:431
 #, sh-format
 msgid "Enter the shell interpreter for account"
 msgstr "अकाउंट हेतु शैल भाषांतरकार दर्ज करें"
 
-#: usersetup:375
+#: usersetup:452
 #, sh-format
 msgid "Additional group membership"
 msgstr "अतिरिक्त समूह सदस्यता"
 
-#: usersetup:378
+#: usersetup:455
 #, sh-format
 msgid "Add some additional group to the list..."
 msgstr "सूची में अतिरिक्त समूह जोड़ें ..."
 
-#: usersetup:400
+#: usersetup:482
 #, sh-format
 msgid "Expiry date"
 msgstr "समापन तिथि"
 
-#: usersetup:402
+#: usersetup:484
 #, sh-format
 msgid "Never"
 msgstr "कभी नहीं"
 
-#: usersetup:405
+#: usersetup:487
 #, sh-format
 msgid "Set the account expiry date..."
 msgstr "अकाउंट समापन दिनांक सेट करें ..."
 
-#: usersetup:436
+#: usersetup:520
 #, sh-format
 msgid "Enter password for account"
 msgstr "अकाउंट हेतु कूटशब्द करें"
 
-#: usersetup:437
+#: usersetup:521
 #, sh-format
 msgid "Passwords do not match, please try again..."
 msgstr "कूटशब्द मेल नहीं खाते, पुनः प्रयास करें ..."
 
-#: usersetup:440
+#: usersetup:524
 #, sh-format
 msgid ""
 "Password is too short (${minlength} chars minimum), please try another one..."
 msgstr "कूटशब्द काफी छोटा है (${minlength} अक्षर न्यूनतम), कृपया कोई अन्य उपयोग करें ..."
 
-#: usersetup:443
+#: usersetup:527
 #, sh-format
 msgid "Enter password again for account"
 msgstr "अकाउंट हेतु कूटशब्द पुनः दर्ज करें"
 
-#: usersetup:450
+#: usersetup:535
 #, sh-format
 msgid "Failed to set password for account"
 msgstr "अकाउंट हेतु कूटशब्द सेट करने में विफल"
 
-#: usersetup:467
+#: usersetup:554
 #, sh-format
 msgid "Enter the full name of the user"
 msgstr "उपयोक्ता का पूर्ण नाम दर्ज करें"
 
-#: usersetup:478
+#: usersetup:570
 #, sh-format
 msgid "Office information"
 msgstr "ऑफिस जानकारी"
 
-#: usersetup:481
+#: usersetup:573
 #, sh-format
 msgid "Enter office information for the user"
 msgstr "उपयोक्ता हेतु ऑफिस जानकारी दर्ज करें"
 
-#: usersetup:495
+#: usersetup:592
 #, sh-format
 msgid "Enter the work phone number of the user"
 msgstr "उपयोक्ता हेतु कार्यस्थल फोन नंबर दर्ज करें"
 
-#: usersetup:509
+#: usersetup:611
 #, sh-format
 msgid "Enter the home phone number of the user"
 msgstr "उपयोक्ता हेतु निवास गृह फोन नंबर दर्ज करें"
 
-#: usersetup:525
+#: usersetup:632
 #, sh-format
 msgid "Enter the new group name"
 msgstr "नया समूह नाम दर्ज करें"
 
-#: usersetup:620 usersetup:641 usersetup:650 usersetup:660 usersetup:717
-#: usersetup:727
-#, sh-format
-msgid "Warning"
-msgstr "चेतावनी"
+#: usersetup:637
+#, fuzzy, sh-format
+msgid "Failed to rename group"
+msgstr "समूह हटाएँ"
 
-#: usersetup:650
+#: usersetup:642
+#, fuzzy, sh-format
+msgid "Failed to create group"
+msgstr "समूह हटाएँ"
+
+#: usersetup:763
 #, sh-format
 msgid "You cannot delete the account"
 msgstr "आप अकाउंट नहीं हटा सकते हैं"
 
-#: usersetup:652
+#: usersetup:765
 #, sh-format
 msgid "Confirm user deletion"
 msgstr "उपयोक्ता हटाने को पुष्टि करें"
 
-#: usersetup:654 usersetup:721
+#: usersetup:767 usersetup:835
 #, sh-format
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: usersetup:656
+#: usersetup:769
 #, sh-format
 msgid "Are you sure you want to delete user $user?"
 msgstr "क्या आप निश्चित ही उपयोक्ता $user को हटाना चाहते हैं?"
 
-#: usersetup:660
+#: usersetup:773
 #, fuzzy, sh-format
 msgid "Failed to delete account"
 msgstr "अकाउंट हेतु कूटशब्द सेट करने में विफल"
 
-#: usersetup:717
+#: usersetup:831
 #, sh-format
 msgid "You cannot delete the group"
 msgstr "आप समूह नहीं हटा सकते हैं"
 
-#: usersetup:719
+#: usersetup:833
 #, sh-format
 msgid "Confirm group deletion"
 msgstr "समूह हटाने को पुष्टि करें"
 
-#: usersetup:723
+#: usersetup:837
 #, sh-format
 msgid "Are you sure you want to delete the $group group?"
 msgstr "क्या आप निश्चित ही $group समूह को हटाना चाहते हैं?"
 
-#: usersetup:727
+#: usersetup:841
 #, fuzzy, sh-format
 msgid "Failed to delete group"
 msgstr "समूह हटाएँ"
