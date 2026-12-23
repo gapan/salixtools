@@ -226,15 +226,17 @@ for user in $(grep -e "^.*:x:.*:$gid:.*$" $pwfile \
   esac
 done
 
-if [ "$members" ]; then
-	list=""
-	for user in $members
-	do
-		uid="$(grep -e "^$user:.*$" $pwfile | cut -d : -f 3 )"
-		list="$list
+list=""
+for user in $members
+do
+	uid="$(grep -e "^$user:.*$" $pwfile | cut -d : -f 3 )"
+	# skip members that don't have an account in the system
+	[ "$uid" ] && list="$list
 	$user $uid"
-	done
+done
+user=""
 
+if [ "$list" ]; then
 	user=$($dialog \
 	--stdout \
 	--title "`eval_gettext 'Group members'`" \
