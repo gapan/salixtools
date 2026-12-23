@@ -104,6 +104,7 @@ EORC
 
 # Check which options are used from the command line
 checkoptions(){
+	applynow=1
 	while getopts ":hk:n:i:s:z" flag
 	do
 		# if switch is unknown or if asking for help
@@ -145,8 +146,6 @@ checkoptions(){
 		fi
 		if [ $flag = "z" ]; then
 			applynow=0
-		else
-			applynow=1
 		fi
 	done
 	
