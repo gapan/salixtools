@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:06+0200\n"
 "PO-Revision-Date: 2010-11-30 12:18+0000\n"
 "Last-Translator: Gambit <gambit73@gmail.com>, 2022\n"
 "Language-Team: Dutch (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,12 +24,21 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Deze actie vereist root privileges."
 
-#: service:41 service:67 service:78 service:97
+#: service:41 service:93 service:105 service:126
 #, sh-format
 msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr "Geen ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 
-#: service:63
+#: service:79
+#, sh-format
+msgid ""
+"${BOLDRED}Failed to start${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"Het is ${BOLDRED}mislukt${COLOR_RESET} om de "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service op te starten"
+
+#: service:86
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
@@ -38,7 +47,7 @@ msgstr ""
 "De ${BOLDWHITE}${servicename}${COLOR_RESET} service wordt ${BOLDCYAN}"
 "opgestart${COLOR_RESET}"
 
-#: service:73
+#: service:100
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
@@ -47,7 +56,7 @@ msgstr ""
 "De ${BOLDWHITE}${servicename}${COLOR_RESET} service wordt ${BOLDYELLOW}"
 "gestopt${COLOR_RESET}"
 
-#: service:85
+#: service:113
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
@@ -56,12 +65,12 @@ msgstr ""
 "De ${BOLDWHITE}${servicename}${COLOR_RESET} service wordt ${BOLDCYAN}herstart"
 "${COLOR_RESET}"
 
-#: service:106
+#: service:136
 #, sh-format
 msgid "The $service service"
 msgstr "De $service service"
 
-#: service:135
+#: service:165
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr "gebruik: service start|stop|restart|list [servicenaam]"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:06+0200\n"
 "PO-Revision-Date: 2017-09-19 09:08+0000\n"
 "Last-Translator: Thorsten\n"
 "Language-Team: German (http://www.transifex.com/gapan/salixtools/language/"
@@ -24,12 +24,21 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Diese Aktion benötigt Root-Rechte."
 
-#: service:41 service:67 service:78 service:97
+#: service:41 service:93 service:105 service:126
 #, sh-format
 msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr "Kein ${BOLDWHITE}${servicename}${COLOR_RESET} Systemdienst vorhanden"
 
-#: service:63
+#: service:79
+#, sh-format
+msgid ""
+"${BOLDRED}Failed to start${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"Start des ${BOLDWHITE}${servicename}${COLOR_RESET} Systemdienstes ${BOLDRED}"
+"fehlgeschlagen${COLOR_RESET}"
+
+#: service:86
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
@@ -38,7 +47,7 @@ msgstr ""
 "${BOLDCYAN}Starte${COLOR_RESET} den ${BOLDWHITE}${servicename}${COLOR_RESET} "
 "Systemdienst"
 
-#: service:73
+#: service:100
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
@@ -47,7 +56,7 @@ msgstr ""
 "${BOLDYELLOW}Stoppe${COLOR_RESET} den "
 "${BOLDWHITE}${servicename}${COLOR_RESET} Systemdienst"
 
-#: service:85
+#: service:113
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
@@ -56,12 +65,12 @@ msgstr ""
 "${BOLDCYAN}Starte${COLOR_RESET} den ${BOLDWHITE}${servicename}${COLOR_RESET} "
 "Systemdienst ${BOLDCYAN}neu${COLOR_RESET}"
 
-#: service:106
+#: service:136
 #, sh-format
 msgid "The $service service"
 msgstr "Der $service Systemdienst"
 
-#: service:135
+#: service:165
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr "Benutzung : service start|stop|restart|list [Dienstname]"

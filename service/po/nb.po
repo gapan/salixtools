@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:31+0200\n"
+"POT-Creation-Date: 2026-12-23 22:06+0200\n"
 "PO-Revision-Date: 2026-12-23 14:31+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -22,12 +22,21 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Denne handlingen krever root-rettigheter."
 
-#: service:41 service:67 service:78 service:97
+#: service:41 service:93 service:105 service:126
 #, sh-format
 msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr "Ingen tjeneste med navnet ${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:63
+#: service:79
+#, sh-format
+msgid ""
+"${BOLDRED}Failed to start${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDRED}Klarte ikke å starte${COLOR_RESET} tjenesten "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:86
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
@@ -36,7 +45,7 @@ msgstr ""
 "${BOLDCYAN}Starter${COLOR_RESET} tjenesten "
 "${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:73
+#: service:100
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
@@ -45,7 +54,7 @@ msgstr ""
 "${BOLDYELLOW}Stopper${COLOR_RESET} tjenesten "
 "${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:85
+#: service:113
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
@@ -54,12 +63,12 @@ msgstr ""
 "${BOLDCYAN}Starter${COLOR_RESET} tjenesten "
 "${BOLDWHITE}${servicename}${COLOR_RESET} på nytt"
 
-#: service:106
+#: service:136
 #, sh-format
 msgid "The $service service"
 msgstr "Tjenesten $service"
 
-#: service:135
+#: service:165
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr "bruk : service start|stop|restart|list [tjenestenavn]"

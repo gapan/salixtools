@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: salixtools\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:03+0200\n"
+"POT-Creation-Date: 2026-12-23 22:06+0200\n"
 "PO-Revision-Date: 2017-09-19 12:11+0000\n"
 "Last-Translator: Gregory None <wolfr2@gmail.com>\n"
 "Language-Team: Russian (http://www.transifex.com/gapan/salixtools/language/"
@@ -27,12 +27,21 @@ msgstr ""
 msgid "This action requires root privileges."
 msgstr "Для этого действия требуются права суперпользователя."
 
-#: service:41 service:67 service:78 service:97
+#: service:41 service:93 service:105 service:126
 #, sh-format
 msgid "No ${BOLDWHITE}${servicename}${COLOR_RESET} service"
 msgstr "Нет такой службы ${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:63
+#: service:79
+#, sh-format
+msgid ""
+"${BOLDRED}Failed to start${COLOR_RESET} the "
+"${BOLDWHITE}${servicename}${COLOR_RESET} service"
+msgstr ""
+"${BOLDRED}Не удалось запустить${COLOR_RESET} службу "
+"${BOLDWHITE}${servicename}${COLOR_RESET}"
+
+#: service:86
 #, sh-format
 msgid ""
 "${BOLDCYAN}Starting${COLOR_RESET} the "
@@ -41,7 +50,7 @@ msgstr ""
 "${BOLDCYAN}Запускается${COLOR_RESET} служба "
 "${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:73
+#: service:100
 #, sh-format
 msgid ""
 "${BOLDYELLOW}Stopping${COLOR_RESET} the "
@@ -50,7 +59,7 @@ msgstr ""
 "${BOLDYELLOW}Останавливается${COLOR_RESET} служба "
 "${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:85
+#: service:113
 #, sh-format
 msgid ""
 "${BOLDCYAN}Restarting${COLOR_RESET} the "
@@ -59,12 +68,12 @@ msgstr ""
 "${BOLDCYAN}Перезапускается${COLOR_RESET} служба "
 "${BOLDWHITE}${servicename}${COLOR_RESET}"
 
-#: service:106
+#: service:136
 #, sh-format
 msgid "The $service service"
 msgstr "Служба $service"
 
-#: service:135
+#: service:165
 #, sh-format
 msgid "usage : service start|stop|restart|list [service_name]"
 msgstr "использование : service start|stop|restart|list [название_службы]"
