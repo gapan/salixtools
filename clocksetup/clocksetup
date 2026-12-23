@@ -23,6 +23,7 @@ init(){
 	dialog="dialog"
 
 	HWCLOCK_CONF=/etc/hardwareclock
+	ADJTIME=/etc/adjtime
 
 	if [ -L /etc/localtime ]; then
 		zone=$(ls -l /etc/localtime | sed -n 's/^.*->.*zoneinfo\/\(.*\)$/\1/p')
@@ -155,6 +156,36 @@ gettimezones(){
 	echo $TIMEZONES
 }
 
+# Print how the hardware clock time is stored, "UTC" or "localtime". Whichever
+# of the two files is newer takes precedence, same as in rc.S and rc.6.
+hwclockmode(){
+	if [ $ADJTIME -nt $HWCLOCK_CONF ]; then
+		if grep -q "^LOCAL" $ADJTIME; then
+			echo "localtime"
+		else
+			echo "UTC"
+		fi
+	else
+		grep -m 1 -o "^UTC\|^localtime" $HWCLOCK_CONF 2> /dev/null
+	fi
+}
+
+# Set the hardware clock from the system time. Without an explicit mode,
+# hwclock would use the one in /etc/adjtime, even if it is outdated.
+setrtc(){
+	case "$(hwclockmode)" in
+		UTC)
+			/sbin/hwclock --utc --systohc
+			;;
+		localtime)
+			/sbin/hwclock --localtime --systohc
+			;;
+		*)
+			/sbin/hwclock --systohc
+			;;
+	esac
+}
+
 showerror(){
 	$dialog \
 	--title "`eval_gettext 'Error'`" \
@@ -182,7 +213,7 @@ timemenu(){
 
 	# keep the current date
 	if date -s "$(date +%Y-%m-%d) ${hour}:${min}:${sec}"; then
-		hwclock --systoh
+		setrtc
 	else
 		showerror
 	fi
@@ -208,7 +239,7 @@ datemenu(){
 
 	# keep the current time
 	if date -s "${year}-${month}-${day} $(date +%H:%M:%S)"; then
-		hwclock --systoh
+		setrtc
 	else
 		showerror
 	fi
@@ -243,7 +274,7 @@ setntp(){
 		/usr/sbin/ntpd -gq
 		retval=$?
 		if [ $retval -eq 0 ]; then
-			/sbin/hwclock -w
+			setrtc
 		else
 			showerror
 		fi
