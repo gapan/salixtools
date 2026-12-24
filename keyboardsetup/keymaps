@@ -1,7 +1,7 @@
 #This is a list of keymaps used by keyboardsetup
 #The fields are: keymap|XkbLayout|XkbVariant|XkbOptions
 
-ANSI-dvorak|dvorak||
+ANSI-dvorak|us|dvorak|
 azerty|fr||
 bashkir|us,ru|,bak|grp:caps_toggle,grp_led:scroll
 be-latin1|be||
@@ -21,7 +21,7 @@ croat|hr||
 cz-cp1250|cz||
 cz-lat2-prog|cz||
 cz-lat2|cz||
-cz-us-qwertz|cz_qwerty||
+cz-us-qwertz|cz|qwerty|
 cz|cz||
 de-latin1-nodeadkeys|de|nodeadkeys|
 de-latin1|de||
@@ -31,7 +31,7 @@ dk-latin1|dk||
 dk|dk||
 dvorak-l|us|dvorak-l|
 dvorak-r|us|dvorak-r|
-dvorak|dvorak||
+dvorak|us|dvorak|
 dvp|us|dvp|
 dvpx|us|dvp|caps:swapescape
 es-cp850|es||
@@ -48,8 +48,8 @@ fr-pc|fr||
 fr_CH-latin1|ch|fr|
 fr_CH|ch|fr|
 fr|fr|oss|
-gr-pc|us,el||grp:alt_shift_toggle,grp_led:scroll
-gr|us,el||grp:alt_shift_toggle,grp_led:scroll
+gr-pc|us,gr||grp:alt_shift_toggle,grp_led:scroll
+gr|us,gr||grp:alt_shift_toggle,grp_led:scroll
 hu|hu||
 il|us,il||grp:alt_shift_toggle
 is-latin1-us|us,is||grp:alt_shift_toggle
